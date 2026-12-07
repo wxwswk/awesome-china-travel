@@ -2,13 +2,14 @@
 
 Copy this page into a private note or spreadsheet. Start with your actual arrival and departure dates, then count nights in each city. Prices go in mainland Chinese yuan (CNY), with a separate column for your home currency if you need it. Keep passport numbers, payment details, booking codes and live travel dates out of public issues and pull requests.
 
-Choose a sample route to fill in the worksheet. [Four days in Shanghai with a worked example](../itineraries/four-days-shanghai.md#example-plan-to-copy) · [Seven days in Beijing and Shanghai](../itineraries/first-week.md) · [Fourteen days in Beijing, Xi’an, Chengdu and Shanghai](../itineraries/two-weeks.md)
+Choose a sample route to fill in the worksheet. [Four days in Shanghai with a worked example](../itineraries/four-days-shanghai.md#example-plan-to-copy) · [Beijing with kids or adults only](../itineraries/beijing-with-kids-or-adults.md) · [Seven days in Beijing and Shanghai](../itineraries/first-week.md) · [Fourteen days in Beijing, Xi’an, Chengdu and Shanghai](../itineraries/two-weeks.md)
 
 ## Travel dates and entry
 
 | Item | My plan |
 | --- | --- |
 | Travelers and number of rooms |  |
+| Traveling with children or adults only, and preferred pace |  |
 | Passport nationality and document type for each traveler |  |
 | Entry basis, official source and date checked |  |
 | Mainland arrival date, local time, airport or port, and terminal |  |
@@ -33,7 +34,7 @@ Copy a row for every day, including flights, train transfers and departure.
 |  |  |  |  |  |
 |  |  | Departure | Hotel to airport or departure port |  |
 
-For each travel day, write down when you need to leave the hotel, the local transfer you will take and a fallback if it is unavailable. Add time for security, boarding, baggage and finding the pickup point. For a timed site visit, record the name of the correct gate as well as the site itself. [Transport guide](../essentials/transport.md)
+For each travel day, write down when you need to leave the hotel, the local transfer you will take and a fallback if it is unavailable. Add time for security, boarding, baggage and finding the pickup point. For a timed site visit, record the correct gate. If traveling with children, mark the lunch or rest block and pick the first stop to drop if the day is tiring. [Transport guide](../essentials/transport.md)
 
 ## Bookings
 

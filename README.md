@@ -9,9 +9,9 @@
 | Where you are | What to do |
 | --- | --- |
 | **I have no plan yet** | [Start from scratch](docs/planning/start-here.md). Check what your passport may qualify for, then compare cities by interests and usable days. |
-| **I’m comparing flights** | [Check mainland entry](docs/essentials/entry.md) for the exact passport, dates, route, and ports before paying for a nonrefundable ticket. |
+| **I’m comparing flights** | [Check visas and visa-free entry](docs/essentials/entry.md) for each passport and route. See how to count the stay, what to show at check-in, and where to go on arrival. |
 | **I want an itinerary I can adapt** | [Choose a trip case](#trip-cases), then copy the [private booking and budget worksheet](docs/planning/trip-worksheet.md). |
-| **I’m flying soon** | [Save the first 24 hours](docs/essentials/first-24-hours.md) and the [English–Chinese travel card](docs/essentials/travel-card.md) offline. |
+| **I’m flying soon** | [Set up payment and mobile data](docs/essentials/money-connectivity.md#set-up-payments-before-departure), then save the [first 24 hours](docs/essentials/first-24-hours.md) and [English–Chinese travel card](docs/essentials/travel-card.md) offline. |
 
 ## Trip cases
 
@@ -22,6 +22,10 @@
 ### Beijing and Shanghai in 7 days
 
 **Two bases · One intercity transfer.** Put the Palace Museum, a separate Great Wall outing, and Shanghai’s waterfront into one week. The case includes options for returning to Beijing to fly home. [Open the seven-day case](docs/itineraries/first-week.md)
+
+### Beijing with kids or on an adults-only trip
+
+**One base · Two three-day routes.** Choose shorter walks and child-focused stops, or spend longer on architecture, galleries, and food. Check the booking order before choosing dates. [Compare the two routes](docs/itineraries/beijing-with-kids-or-adults.md) · [Beijing attraction reservations](docs/destinations/beijing.md#book-the-sites-that-anchor-your-plans)
 
 ### Chengdu and Chongqing in 8–10 days
 
@@ -103,7 +107,7 @@
 
 - **Rules and paperwork.** Compare visas, waivers, transit and accommodation registration. [Mainland entry guide](docs/essentials/entry.md)
 - **Payments, mobile data, and maps.** Set up your phone and prepare backups. [Money and connectivity](docs/essentials/money-connectivity.md)
-- **Rail, airports, and local transport.** Find the exact station, book with your passport, and plan a backup connection. [Transport guide](docs/essentials/transport.md)
+- **Rail, metro, and rides.** Book trains with your passport, buy a single metro ticket, or book a ride with English in-app messaging. [Transport guide](docs/essentials/transport.md)
 - **Official lookup and booking links.** Find immigration, rail operators, venue reservations, holidays, and accessibility information by task. [Resource directory](docs/resources.md)
 
 ## Contribute

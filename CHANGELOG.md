@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+- Reworked the mainland entry guide with the current 30-day waiver list, separate transit procedures, date examples, and airline and border-counter steps.
+- Expanded first-arrival guidance for setting up Alipay and WeChat Pay, buying subway tickets, and finding a DiDi ride with translated messaging and offline fallbacks.
+- Added a Beijing attraction booking checklist and separate three-day Beijing routes for families with children and adults-only trips.
+
 - Replaced the Beijing preview with the Temple of Heaven and gave the homepage destination photos a consistent display size across the gallery.
 
 - Added Chongqing with a credited skyline photo, rail and airport arrivals, interest-based sightseeing, and a two-day plan with rain and queue alternatives. Added an eight-day Chengdu–Chongqing example and a comparison with continuing to Xi’an.

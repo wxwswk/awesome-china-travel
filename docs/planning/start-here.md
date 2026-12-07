@@ -21,6 +21,15 @@ Count sightseeing days after subtracting the time you need to arrive, depart, an
 
 Compare a [four-day Shanghai round trip](../itineraries/four-days-shanghai.md), a [seven-day Beijing–Shanghai route](../itineraries/first-week.md), and the [fourteen-day four-city route](../itineraries/two-weeks.md). Shorten a trip by removing a hotel change and its transfer, then recheck entry permission for the revised flights.
 
+### Choose a route for your travel group
+
+| Who is traveling | How to shape the day |
+| --- | --- |
+| **Adults with children** | Start with one main outing per half-day. Add an activity children can take part in, time for lunch and a rest, and one easy way back to the hotel. Check each child’s passport, reservation, and rail seat requirements before booking. |
+| **Adults only** | Make more time for a gallery, a longer walk, or a late meal when the group wants that experience. Plan the return transfer for the last stop and keep a shorter option if the group needs it. |
+
+Compare [three days in Beijing with kids or adults only](../itineraries/beijing-with-kids-or-adults.md) before choosing attraction slots for your group.
+
 ## 3. Book the pieces in order
 
 1. Confirm your entry basis and exact flight route. Check airport codes, terminals, dates, and the time you arrive on the local calendar.

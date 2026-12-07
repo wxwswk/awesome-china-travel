@@ -10,8 +10,13 @@ Save this page offline. Add hotel and emergency-contact details to your personal
 | Could you show me the correct entrance on the map? | 请问可以在地图上帮我标一下正确的入口吗？ |
 | Is this the right railway station for this ticket? | 请问这张票是从这个火车站出发吗？ |
 | Which counter can help travelers using a foreign passport? | 请问持外国护照的旅客可以去哪个窗口办理？ |
+| Where do I apply for 240-hour visa-free transit? | 我想申请240小时过境免签，请问在哪里办理？ |
+| What is the last date and time I can leave mainland China? | 请问我最晚需要在哪一天几点前离开中国大陆？ |
 | Is there a step-free route or a lift? | 请问有无障碍通道或电梯吗？ |
 | Could you point me to the taxi queue? | 请问出租车排队上车的地方在哪里？ |
+| Could I buy a single metro ticket to this station? | 请问可以买一张到这个站的地铁单程票吗？ |
+| Where is the ride-hailing pickup point? | 请问网约车上车点在哪里？ |
+| I’m at this terminal, floor, and pickup bay. Please message me. I don’t speak Chinese. | 我在【航站楼／楼层／上车点编号】等您。请发消息，我不会说中文。 |
 
 ## Checking in and paying
 
