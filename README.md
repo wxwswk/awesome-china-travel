@@ -55,6 +55,10 @@ Know what to expect at a crowded metro gate, when paying for a meal or taxi, and
 
 **One base for Erhai and Bai heritage.** Stay near the Old Town for a short lakeside outing with kids or a longer walk and architecture stops on an adults-only trip. [Compare the two routes](docs/destinations/dali.md#plan-two-full-days) · [Rail and hotel booking without a mainland number](docs/destinations/dali.md#book-the-train-and-hotel-without-a-mainland-number)
 
+### Lijiang in 2 full days
+
+**One base for Naxi culture and mountain scenery.** Try Dongba pictograph painting with children or spend more time on the historic lanes and a reserved mountain outing. Keep a town day available for wind, altitude concerns, or sold-out ropeways. [Compare the two routes](docs/destinations/lijiang.md#plan-two-full-days) · [Book Jade Dragon Snow Mountain](docs/destinations/lijiang.md#book-jade-dragon-snow-mountain)
+
 ### Guangzhou in 4 days
 
 **One base in southern China.** Explore Cantonese food and historic Liwan, then visit the Pearl River waterfront. The guide covers airport terminals, passport reservations and how to start planning a Hong Kong or Macao connection. [Open the four-day Guangzhou stay](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay)
@@ -126,9 +130,20 @@ Know what to expect at a crowded metro gate, when paying for a meal or taxi, and
       Erhai lake walks, Bai homes, and the Three Pagodas.
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      <a href="docs/destinations/lijiang.md"><strong>Lijiang</strong><br>
+      <img src="assets/destinations/lijiang.jpg" width="400" alt="A stone arch bridge and pavilion at Black Dragon Pool with Jade Dragon Snow Mountain beyond"></a><br>
+      Naxi old towns, canal walks, and snow peaks.
+    </td>
+    <td valign="top">
+      <p><a href="docs/destinations/hangzhou.md"><strong>Hangzhou</strong></a><br>
+      West Lake, temples, and Longjing tea.</p>
+      <p><a href="docs/destinations/suzhou.md"><strong>Suzhou</strong></a><br>
+      Classical gardens, old canals, and silk.</p>
+    </td>
+  </tr>
 </table>
-
-More city guides · [Hangzhou for West Lake, temples, and tea](docs/destinations/hangzhou.md) · [Suzhou for gardens, canals, and silk](docs/destinations/suzhou.md)
 
 [Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
 

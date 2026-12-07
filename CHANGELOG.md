@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Published Lijiang with a credited Black Dragon Pool photograph, Old Town transfers, separate family and adults-only routes, and passport, ropeway, and weather alternatives for Jade Dragon Snow Mountain.
+
 - Published a Dali guide with a credited Three Pagodas photo, passport rail and hotel booking without a mainland number, and two-day Erhai and Old Town routes for families and adults-only trips.
 
 - Published an English Kunming guide with a credited Stone Forest photo, airport and railway transfers, passport booking, distinct family and adults-only routes, and a worked China–Laos rail and visa-free transit example.
