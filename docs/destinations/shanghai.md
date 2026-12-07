@@ -45,4 +45,4 @@ The Dongjin ferry 东金线 between the Bund and Lujiazui is an option on a clea
 
 Continue to [Beijing](beijing.md) for the imperial capital or read the [money and connectivity guide](../essentials/money-connectivity.md) before setting up local payments and maps.
 
-[Four-day Shanghai case](../itineraries/four-days-shanghai.md) · [Private trip worksheet](../planning/trip-worksheet.md) · [Compare bases](../planning/start-here.md#2-choose-one-base-first)
+[Four-day Shanghai case](../itineraries/four-days-shanghai.md) · [Hangzhou day trip or overnight](hangzhou.md#pick-a-day-trip-or-an-overnight-stay) · [Private trip worksheet](../planning/trip-worksheet.md) · [Compare bases](../planning/start-here.md#2-choose-one-base-first)

@@ -27,6 +27,10 @@
 
 **Four bases · Three intercity transfers.** Follow a route through imperial landmarks, Qin archaeology, Sichuan parks and food, and the Huangpu waterfront. The case shows what to change if you decide to skip a city. [Open the fourteen-day case](docs/itineraries/two-weeks.md)
 
+### A day or overnight in Hangzhou from Shanghai
+
+**Return the same day or stay near West Lake.** Compare both options, including which stations to search and how to book Lingyin with a foreign passport. [Open the Hangzhou case](docs/destinations/hangzhou.md#pick-a-day-trip-or-an-overnight-stay)
+
 ## Destinations
 
 | Beijing | Shanghai |

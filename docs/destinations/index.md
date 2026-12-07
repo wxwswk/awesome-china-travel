@@ -14,7 +14,7 @@ Use this index to find a published guide or identify a place to research. Each r
 | Northeast | Heilongjiang 黑龙江 | Harbin 哈尔滨 |
 | East | Shanghai 上海 | [Shanghai 上海](shanghai.md) |
 | East | Jiangsu 江苏 | Suzhou 苏州, Nanjing 南京, Yangzhou 扬州 |
-| East | Zhejiang 浙江 | Hangzhou 杭州, Ningbo 宁波, Shaoxing 绍兴 |
+| East | Zhejiang 浙江 | [Hangzhou 杭州](hangzhou.md), Ningbo 宁波, Shaoxing 绍兴 |
 | East | Anhui 安徽 | Huangshan 黄山, Hefei 合肥 |
 | East | Fujian 福建 | Fuzhou 福州, Xiamen 厦门, Quanzhou 泉州 |
 | East | Jiangxi 江西 | Nanchang 南昌, Jingdezhen 景德镇 |

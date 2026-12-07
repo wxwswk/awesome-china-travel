@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added the Hangzhou destination guide, including Shanghai day-trip and overnight options, airport and railway choices, and passport booking for Lingyin and Feilai Peak.
+
 - Made the homepage and editorial guidance English throughout for travelers using a foreign passport.
 
 ## 0.2.0 · 2026-12-07
