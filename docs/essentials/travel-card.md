@@ -31,6 +31,20 @@ Save this page offline. Add hotel and emergency-contact details to your personal
 
 For allergies, prepare your exact ingredient names in Chinese and carry your usual medical plan. If staff cannot confirm the ingredients or preparation, choose a different meal.
 
+## Everyday etiquette and privacy
+
+| English | Show this in Chinese |
+| --- | --- |
+| Is this the end of the line? | 请问，这是队尾吗？ |
+| Could I order from a paper menu? | 请问可以用纸质菜单点菜吗？ |
+| Could we have serving chopsticks? | 可以给我们拿一双公筷吗？ |
+| Could I see the itemized bill? | 请给我看一下账单明细。 |
+| Is there a sit-down toilet? | 请问有坐便器吗？ |
+| Please don’t take my photo. | 请不要拍我，谢谢。 |
+| Could a staff member check my passport instead of using facial recognition? | 可以请工作人员人工核验我的护照吗？我想用刷脸以外的方式。 |
+| Could you save the camera footage from this time and place? | 可以帮忙保留这个时间、这个地点的监控录像吗？ |
+| I think there may be a camera in my room. Could you help me call the police? | 我怀疑房间里有摄像头。可以帮我报警吗？ |
+
 ## Getting emergency help in mainland China
 
 Call **110** for police, **119** for fire, or **120** for an ambulance. If you have a data-only connection or need help describing your location, ask a nearby person to call and show them your address or a map pin. [Official emergency numbers](https://english.beijing.gov.cn/travellinginbeijing/quickguideontravelservices/traveltips/202108/t20210811_2466839.html)

@@ -2,7 +2,7 @@
 
 You can start with the passport you will carry, a rough trip length, and one thing you would like to see. Open the [copyable trip worksheet](trip-worksheet.md) as you go.
 
-Get a feel for everyday travel before you choose your pace. [Cultural differences, safety, and privacy](../essentials/cultural-differences.md)
+Picture your first hotel check-in, metro ride, and meal before you choose your pace. [First-day expectations](../essentials/cultural-differences.md#picture-your-first-day) · [Offline phrases for everyday etiquette and privacy](../essentials/travel-card.md#everyday-etiquette-and-privacy)
 
 ## 1. Check your passport before you pick flights
 

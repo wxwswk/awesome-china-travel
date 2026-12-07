@@ -15,7 +15,7 @@
 
 ## Cultural differences
 
-Prepare for your first metro ride, meal, and walk. Find out how people share space, when a tip is expected, and what public cameras mean for safety and privacy. [Read the first-visit guide](docs/essentials/cultural-differences.md)
+Know what to expect at a crowded metro gate, when paying for a meal or taxi, and when you see cameras in public spaces. Get practical advice on tipping, street safety, photo consent, and hotel privacy. [Read the first-visit guide](docs/essentials/cultural-differences.md) · [Save the English–Chinese phrases](docs/essentials/travel-card.md#everyday-etiquette-and-privacy)
 
 ## Trip cases
 

@@ -6,7 +6,7 @@
 
 - Published Guilin and Yangshuo with a credited Li River photo, airport and rail arrivals, passport booking and luggage checks, and a four- or five-day itinerary with separate family and adults-only options.
 
-- Added a homepage section and first-visit guide to cultural differences, including shared space, tipping, everyday safety, and public cameras and privacy.
+- Added a homepage section and first-visit guide to cultural differences, with a first-day preview, tipping and queue etiquette, everyday safety, public cameras, face scans, and English–Chinese phrases to save offline.
 
 - Reworked the mainland entry guide with the current 30-day waiver list, separate transit procedures, date examples, and airline and border-counter steps.
 - Expanded first-arrival guidance for setting up Alipay and WeChat Pay, buying subway tickets, and finding a DiDi ride with translated messaging and offline fallbacks.
