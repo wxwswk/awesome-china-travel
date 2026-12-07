@@ -51,6 +51,6 @@ For an eligible ordinary passport, a trip such as **Hanoi → Kunming Changshui 
 
 ## Continue through Yunnan
 
-For **Dali 大理** or **Lijiang 丽江**, search both Kunming stations for your date and confirm the last transfer to your next hotel. Choose a different overnight base if you plan to spend a full day in either city. If you are using transit permission, confirm each stop against its permitted areas before booking. [English 12306 timetable](https://www.12306.cn/en/left-ticket.html) · [Rail booking and boarding](../essentials/transport.md)
+For **Dali 大理** or **Lijiang 丽江**, search both Kunming stations for your date and confirm the last transfer to your next hotel. Choose a different overnight base if you plan to spend a full day in either city. For Dali, allow time to transfer from the railway station to the Old Town. If you are using transit permission, confirm each stop against its permitted areas before booking. [Dali arrivals and where to stay](dali.md#arrive-and-choose-a-base) · [Two full days in Dali](dali.md#plan-two-full-days) · [English 12306 timetable](https://www.12306.cn/en/left-ticket.html)
 
 [Trip worksheet](../planning/trip-worksheet.md) · [Compare first-trip bases](../planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](index.md)

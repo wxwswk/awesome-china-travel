@@ -28,7 +28,7 @@ Use this index to find a published guide or identify a place to research. Each r
 | Southwest | Chongqing 重庆 | [Chongqing 重庆](chongqing.md), Dazu 大足 |
 | Southwest | Sichuan 四川 | [Chengdu 成都](chengdu.md), Leshan 乐山 |
 | Southwest | Guizhou 贵州 | Guiyang 贵阳, Anshun 安顺 |
-| Southwest | Yunnan 云南 | [Kunming 昆明](kunming.md), Dali 大理, Lijiang 丽江 |
+| Southwest | Yunnan 云南 | [Kunming 昆明](kunming.md), [Dali 大理](dali.md), Lijiang 丽江 |
 | Southwest | Tibet (Xizang) 西藏 | Lhasa 拉萨 |
 | Northwest | Shaanxi 陕西 | [Xi’an 西安](xian.md) |
 | Northwest | Gansu 甘肃 | Lanzhou 兰州, Dunhuang 敦煌, Zhangye 张掖 |

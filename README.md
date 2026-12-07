@@ -51,6 +51,10 @@ Know what to expect at a crowded metro gate, when paying for a meal or taxi, and
 
 **One base in Yunnan.** Pair Green Lake and the old streets with a full Stone Forest outing. Choose a family or adults-only plan, and verify the onward train separately if you are continuing to Laos. [Open the Kunming plan](docs/destinations/kunming.md#plan-three-full-days) · [China–Laos Railway](docs/destinations/kunming.md#continue-to-laos-by-train)
 
+### Dali in 2 full days
+
+**One base for Erhai and Bai heritage.** Stay near the Old Town for a short lakeside outing with kids or a longer walk and architecture stops on an adults-only trip. [Compare the two routes](docs/destinations/dali.md#plan-two-full-days) · [Rail and hotel booking without a mainland number](docs/destinations/dali.md#book-the-train-and-hotel-without-a-mainland-number)
+
 ### Guangzhou in 4 days
 
 **One base in southern China.** Explore Cantonese food and historic Liwan, then visit the Pearl River waterfront. The guide covers airport terminals, passport reservations and how to start planning a Hong Kong or Macao connection. [Open the four-day Guangzhou stay](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay)
@@ -117,13 +121,14 @@ Know what to expect at a crowded metro gate, when paying for a meal or taxi, and
       Green Lake, Yunnan food, and the Stone Forest.
     </td>
     <td valign="top">
-      <p><a href="docs/destinations/hangzhou.md"><strong>Hangzhou</strong></a><br>
-      West Lake, temples, and Longjing tea.</p>
-      <p><a href="docs/destinations/suzhou.md"><strong>Suzhou</strong></a><br>
-      Classical gardens, old canals, and silk.</p>
+      <a href="docs/destinations/dali.md"><strong>Dali</strong><br>
+      <img src="assets/destinations/dali.jpg" width="400" alt="The Three Pagodas of Chongsheng Temple with Cangshan and blue sky behind them"></a><br>
+      Erhai lake walks, Bai homes, and the Three Pagodas.
     </td>
   </tr>
 </table>
+
+More city guides · [Hangzhou for West Lake, temples, and tea](docs/destinations/hangzhou.md) · [Suzhou for gardens, canals, and silk](docs/destinations/suzhou.md)
 
 [Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
 
