@@ -59,6 +59,10 @@ Know what to expect at a crowded metro gate, when paying for a meal or taxi, and
 
 **One base for Naxi culture and mountain scenery.** Try Dongba pictograph painting with children or spend more time on the historic lanes and a reserved mountain outing. Keep a town day available for wind, altitude concerns, or sold-out ropeways. [Compare the two routes](docs/destinations/lijiang.md#plan-two-full-days) · [Book Jade Dragon Snow Mountain](docs/destinations/lijiang.md#book-jade-dragon-snow-mountain)
 
+### Harbin in 2 full winter days
+
+**One base for ice, snow, and historic streets.** Choose a short outdoor visit with warm breaks for children, or stay for the ice lights and spend more time on local architecture. Check the park’s operating dates before committing to travel. [Compare the two routes](docs/destinations/harbin.md#plan-two-full-winter-days) · [Check dates and book Ice and Snow World](docs/destinations/harbin.md#check-the-season-and-book-ice-and-snow-world)
+
 ### Guangzhou in 4 days
 
 **One base in southern China.** Explore Cantonese food and historic Liwan, then visit the Pearl River waterfront. The guide covers airport terminals, passport reservations and how to start planning a Hong Kong or Macao connection. [Open the four-day Guangzhou stay](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay)
@@ -137,13 +141,14 @@ Know what to expect at a crowded metro gate, when paying for a meal or taxi, and
       Naxi old towns, canal walks, and snow peaks.
     </td>
     <td valign="top">
-      <p><a href="docs/destinations/hangzhou.md"><strong>Hangzhou</strong></a><br>
-      West Lake, temples, and Longjing tea.</p>
-      <p><a href="docs/destinations/suzhou.md"><strong>Suzhou</strong></a><br>
-      Classical gardens, old canals, and silk.</p>
+      <a href="docs/destinations/harbin.md"><strong>Harbin</strong><br>
+      <img src="assets/destinations/harbin.jpg" width="400" alt="Brightly lit ice towers and avenues at an earlier Harbin Ice and Snow World"></a><br>
+      Ice towers, snow art, and old streets.
     </td>
   </tr>
 </table>
+
+More city guides · [Hangzhou for West Lake, temples, and tea](docs/destinations/hangzhou.md) · [Suzhou for gardens, canals, and silk](docs/destinations/suzhou.md)
 
 [Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
 

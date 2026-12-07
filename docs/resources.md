@@ -55,6 +55,7 @@ For setup steps and payment fallbacks, see [Payments, mobile data, and maps](ess
 | You want to visit Shanghai Museum or see the city on foot | Choose your museum branch and check its current admission rules. The city’s route directory has walking ideas. | [Shanghai Museum branch and visitor details](https://www.shanghaimuseum.cn/mu/frontend/pg/m/en/visit) · [Shanghai city routes](https://english.shanghai.gov.cn/en-CityTour/20260521/4b118b5779a0485595391c90cc457747.html) |
 | You want to visit the Terracotta Warriors in Xi’an | Find official ticketing, confirm the correct entrance, and check the shuttle between the two visitor areas. | [Emperor Qinshihuang’s Mausoleum Site Museum visit guide in Chinese](https://bmy.com.cn/guide/) |
 | You want to see giant pandas in Chengdu | Confirm which panda site you want, check available sessions, and choose your entry gate before setting out. | [Chengdu Panda Base ticketing](https://www.panda.org.cn/en/service/ticket/) · [Panda Base transport and entrance guide](https://m.panda.org.cn/en/service/transit/) |
+| You want to see the ice sculptures in Harbin | Confirm the current outdoor season, passport ticket, and any separate ride reservation before committing to a date. | [Ice and Snow World operator announcements, in Chinese](https://ice.hrbicesnow.com/post/index/30) · [Harbin winter booking steps](destinations/harbin.md#check-the-season-and-book-ice-and-snow-world) |
 
 Explore [destinations](destinations/index.md) for neighborhood choices, transfers, and alternatives when tickets sell out.
 

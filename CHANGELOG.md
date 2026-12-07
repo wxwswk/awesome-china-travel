@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Published an English Harbin guide with a credited Ice and Snow World photograph, 2026–27 presale and passport booking steps, separate family and adults-only winter plans, and warm alternatives.
+
 - Published Lijiang with a credited Black Dragon Pool photograph, Old Town transfers, separate family and adults-only routes, and passport, ropeway, and weather alternatives for Jade Dragon Snow Mountain.
 
 - Published a Dali guide with a credited Three Pagodas photo, passport rail and hotel booking without a mainland number, and two-day Erhai and Old Town routes for families and adults-only trips.

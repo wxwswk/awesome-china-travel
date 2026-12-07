@@ -11,7 +11,7 @@ Use this index to find a published guide or identify a place to research. Each r
 | North | Inner Mongolia 内蒙古 | Hohhot 呼和浩特, Hulunbuir 呼伦贝尔 |
 | Northeast | Liaoning 辽宁 | Shenyang 沈阳, Dalian 大连 |
 | Northeast | Jilin 吉林 | Changchun 长春, Yanji 延吉 |
-| Northeast | Heilongjiang 黑龙江 | Harbin 哈尔滨 |
+| Northeast | Heilongjiang 黑龙江 | [Harbin 哈尔滨](harbin.md) |
 | East | Shanghai 上海 | [Shanghai 上海](shanghai.md) |
 | East | Jiangsu 江苏 | [Suzhou 苏州](suzhou.md), Nanjing 南京, Yangzhou 扬州 |
 | East | Zhejiang 浙江 | [Hangzhou 杭州](hangzhou.md), Ningbo 宁波, Shaoxing 绍兴 |
