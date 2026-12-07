@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Published Guilin and Yangshuo with a credited Li River photo, airport and rail arrivals, passport booking and luggage checks, and a four- or five-day itinerary with separate family and adults-only options.
+
 - Added a homepage section and first-visit guide to cultural differences, including shared space, tipping, everyday safety, and public cameras and privacy.
 
 - Reworked the mainland entry guide with the current 30-day waiver list, separate transit procedures, date examples, and airline and border-counter steps.

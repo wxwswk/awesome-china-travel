@@ -43,6 +43,10 @@ Prepare for your first metro ride, meal, and walk. Find out how people share spa
 
 **One day or one night away.** Compare West Lake and Lingyin with Suzhou’s gardens and canals. Check your stations and book a timed visit that fits your trains. [Compare the side trips](docs/itineraries/shanghai-side-trips.md) · [Hangzhou guide](docs/destinations/hangzhou.md) · [Suzhou guide](docs/destinations/suzhou.md)
 
+### Guilin and Yangshuo in 4–5 days
+
+**City lakes and a countryside stay.** Plan a first night in central Guilin, then choose the Li River cruise or a road transfer to Yangshuo. The family and adults-only routes give different amounts of time to walks, rafts, and villages. [Open the countryside route](docs/itineraries/guilin-yangshuo.md) · [Guilin and Yangshuo guide](docs/destinations/guilin-yangshuo.md)
+
 ### Guangzhou in 4 days
 
 **One base in southern China.** Explore Cantonese food and historic Liwan, then visit the Pearl River waterfront. The guide covers airport terminals, passport reservations and how to start planning a Hong Kong or Macao connection. [Open the four-day Guangzhou stay](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay)
@@ -97,13 +101,14 @@ Prepare for your first metro ride, meal, and walk. Find out how people share spa
       Steep streets, river skylines, and Chongqing hotpot.
     </td>
     <td valign="top">
-      <p><a href="docs/destinations/hangzhou.md"><strong>Hangzhou</strong></a><br>
-      West Lake, Buddhist temples, and Longjing tea.</p>
-      <p><a href="docs/destinations/suzhou.md"><strong>Suzhou</strong></a><br>
-      Classical gardens, old canals, and silk.</p>
+      <a href="docs/destinations/guilin-yangshuo.md"><strong>Guilin</strong><br>
+      <img src="assets/destinations/guilin-yangshuo.jpg" width="400" alt="Tour boats on the Li River beneath the karst hills of Guilin and Yangshuo"></a><br>
+      Li River views and village walks in Yangshuo.
     </td>
   </tr>
 </table>
+
+More city guides · [Hangzhou](docs/destinations/hangzhou.md) · [Suzhou](docs/destinations/suzhou.md)
 
 [Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
 

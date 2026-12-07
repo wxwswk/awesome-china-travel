@@ -20,6 +20,7 @@ Count sightseeing days after subtracting the time you need to arrive, depart, an
 | An urban waterfront and neighborhood walks | [Shanghai 上海](../destinations/shanghai.md) | Use one hotel and build around the neighborhood you want to explore. The city has two airports, so write the airport code next to both flights. |
 | Archaeology and a compact old city | [Xi’an 西安](../destinations/xian.md) | Keep a separate day for the Terracotta Warriors and allow for the trip out of the center. |
 | Pandas, teahouses, and Sichuan food | [Chengdu 成都](../destinations/chengdu.md) | Keep the panda reservation and airport transfer separate from the slower neighborhood day. With 8–10 days, [compare Chongqing and Xi’an as second bases](../destinations/chengdu.md#choose-a-second-base-after-chengdu). |
+| Limestone hills, river views, and village walks | [Guilin and Yangshuo 桂林和阳朔](../destinations/guilin-yangshuo.md) | Use central Guilin for a late first night and compare West Street and the Yulong River for lodging. [Four- or five-day countryside route](../itineraries/guilin-yangshuo.md) |
 
 Compare a [four-day Shanghai round trip](../itineraries/four-days-shanghai.md), a [seven-day Beijing–Shanghai route](../itineraries/first-week.md), and the [fourteen-day four-city route](../itineraries/two-weeks.md). Shorten a trip by removing a hotel change and its transfer, then recheck entry permission for the revised flights.
 
