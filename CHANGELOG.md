@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Harbin pre-booking examples for 240-hour transit, Beijing domestic connections, and the permitted areas for Yabuli and China Snow Town. Clarified the first and last mainland ports in the trip worksheet.
+
 - Published an English Harbin guide with a credited Ice and Snow World photograph, 2026–27 presale and passport booking steps, separate family and adults-only winter plans, and warm alternatives.
 
 - Published Lijiang with a credited Black Dragon Pool photograph, Old Town transfers, separate family and adults-only routes, and passport, ropeway, and weather alternatives for Jade Dragon Snow Mountain.

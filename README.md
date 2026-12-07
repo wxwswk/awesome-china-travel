@@ -61,7 +61,7 @@ Know what to expect at a crowded metro gate, when paying for a meal or taxi, and
 
 ### Harbin in 2 full winter days
 
-**One base for ice, snow, and historic streets.** Choose a short outdoor visit with warm breaks for children, or stay for the ice lights and spend more time on local architecture. Check the park’s operating dates before committing to travel. [Compare the two routes](docs/destinations/harbin.md#plan-two-full-winter-days) · [Check dates and book Ice and Snow World](docs/destinations/harbin.md#check-the-season-and-book-ice-and-snow-world)
+**One base for ice, snow, and historic streets.** Choose a short outdoor visit with warm breaks for children, or stay for the ice lights and spend more time on local architecture. Check your entry route and the park’s operating dates before buying travel. [Verify entry before paying](docs/destinations/harbin.md#verify-entry-before-buying-flights) · [Compare the two routes](docs/destinations/harbin.md#plan-two-full-winter-days) · [Check dates and book Ice and Snow World](docs/destinations/harbin.md#check-the-season-and-book-ice-and-snow-world)
 
 ### Guangzhou in 4 days
 
