@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Clarified advance booking at the Palace Museum and how to verify Jingshan Park passport admission. Updated both itineraries to match.
+
 ## 0.1.0 · 2026-12-07
 
 - Published initial guides to Beijing, Shanghai, Xi’an, and Chengdu.

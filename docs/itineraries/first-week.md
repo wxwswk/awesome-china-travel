@@ -11,7 +11,7 @@ Check what your own passport and route allow before paying for flights. If you p
 | Day | Sleep in | Main plan | Keep flexible |
 | --- | --- | --- | --- |
 | 1 | Beijing | Go to your hotel, get connected and test your payment setup with a small purchase. | Take a short neighborhood walk if you arrive early. Save any timed reservation for a later day. |
-| 2 | Beijing | Visit the Palace Museum 故宫博物院 in your booked slot. | After lunch, choose Jingshan Park 景山公园 or a rest. Save the park's hilltop for clear weather and if the steps suit you. |
+| 2 | Beijing | Visit the Palace Museum 故宫博物院 in your booked slot. | After lunch, add Jingshan Park 景山公园 if you have confirmed admission. Save the hilltop for clear weather and if the steps suit you. |
 | 3 | Beijing | Make a day trip to the Mutianyu Great Wall 慕田峪长城. Arrange the outward and return trips before you leave Beijing. | Swap this day with day 2 if weather and Palace Museum tickets allow. If both days are unsuitable for the Wall, choose a Beijing museum and check its reservation rules. |
 | 4 | Shanghai | Take a daytime train and check in after arrival. | Try the Bund 外滩 in the evening if the train and hotel transfer leave enough time. |
 | 5 | Shanghai | Visit Yu Garden 豫园 and have lunch in the Old City. Walk the Bund in daylight or after sunset. | Use the public waterfront as the main outing if your garden slot changes. |
