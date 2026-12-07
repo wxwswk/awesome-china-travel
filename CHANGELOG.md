@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a worked family booking calendar for Beijing and Shanghai with the rail sale, both Beijing museum release dates, age-specific passport tickets, and a walk-in fallback when the dinosaur museum rejects an overseas number or fills up.
+
 - Published Wuhan with a credited Yellow Crane Tower photo, separate family and adults-only routes, passport museum booking, and a walk-in rainy-day alternative. Added a Wuhan–Guangzhou example to explain domestic trains under 240-hour visa-free transit.
 
 - Improved the homepage culture guide with a first-day tipping and safety preview, family crowd and photo guidance, and distinct steps for public CCTV, a suspected hotel-room device, and face scans at check-in.

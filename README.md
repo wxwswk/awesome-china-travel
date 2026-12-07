@@ -25,7 +25,7 @@ Prepare for crowded metro gates, a different tipping routine, and cameras in pub
 
 ### Beijing and Shanghai in 7 days
 
-**Two bases · One intercity transfer.** Put the Palace Museum, a separate Great Wall outing, and Shanghai’s waterfront into one week. The case includes options for returning to Beijing to fly home. [Open the seven-day case](docs/itineraries/first-week.md)
+**Two bases · One intercity transfer.** Put the Palace Museum, a separate Great Wall outing, and Shanghai’s waterfront into one week. The case includes options for returning to Beijing to fly home. [Open the seven-day case](docs/itineraries/first-week.md) · [Family booking calendar](docs/itineraries/first-week.md#booking-calendar-for-a-family)
 
 ### Beijing with kids or on an adults-only trip
 
