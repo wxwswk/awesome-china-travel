@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Expanded the eight city guides with attraction choices by interest, suggested time blocks, realistic pairings, and fallback plans. Used public traveler reports for practical insights and official sources for visit rules.
+
 - Added Guangzhou and Shenzhen photo cards and direct Hangzhou and Suzhou links under Destinations.
 
 - Added a Shenzhen guide and a six-day Guangzhou–Shenzhen itinerary with airport, museum, railway, and border transfer instructions.

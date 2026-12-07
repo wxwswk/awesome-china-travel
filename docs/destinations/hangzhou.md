@@ -19,6 +19,23 @@ Transport and Lingyin booking sources checked on 7 December 2026.
 
 [Hubin pedestrian district](https://www.ehangzhou.gov.cn/2021-04/02/c_276710.htm) · [Official visitor listings for Qinghefang and the tea hills](https://ehangzhou.gov.cn/attractions_7.html)
 
+## Choose sights by the day you want
+
+The times below are planning estimates for the activity. Add your transfers, queues, and breaks. If you have two sightseeing blocks, spend one by the lake, then choose a temple, tea, canal, or textile visit for the other.
+
+| Experience | Who will enjoy it and how to plan |
+| --- | --- |
+| **West Lake’s east and north shore · 1–3 hours** | Start at **Hubin 湖滨** for easy lakeside access, cafés, and an out-and-back walk. Continue toward **Broken Bridge 断桥** and part of **Bai Causeway 白堤** if you want a longer waterfront route. Save one return pickup point. On a busy day, pause on the east shore and turn back before the bridge if foot traffic makes it tiring. [Municipal West Lake guide](https://www.ehangzhou.gov.cn/2021-03/29/c_276780.htm) |
+| **Lingyin and Feilai Peak · half a day** | Choose this for carved Buddhist figures, wooded courtyards, and active temple life. Make it the priority if this is the reason you came. Save the original passport, booking voucher, and current drop-off directions. Start with the grottoes and main temple, then decide how much farther to walk. [Passport reservation steps below](#reserve-lingyin-and-feilai-peak-before-traveling-out) |
+| **Longjing tea hills or the tea museum · half a day** | Choose **Longjing Village 龙井村** for the landscape and a tea stop. Confirm a pickup point for the return if your group tires easily. For displays and tea history, look up the museum’s **Shuangfeng Branch 双峰馆区**, 88 Longjing Road, or the **Longjing Branch 龙井馆区**, 268 Wengjiashan. Both are separate map pins. Confirm hours and whether any class or tasting needs a booking. Ask the tea shop to quote the pot, tasting, or package separately. [Museum branches and addresses](https://www.ehangzhou.gov.cn/2022-03/08/c_279840.htm) |
+| **Leifeng Pagoda and the south shore · 1–3 hours** | Choose this shore if you want a pagoda landmark and a lake view from a different angle. Decide whether a paid tower visit fits your day after checking the ticket and approach. A short shore walk with the pagoda in view works if an uphill approach is too tiring. [Municipal pagoda overview](https://www.ehangzhou.gov.cn/2026-09/28/c_299202.htm) |
+| **China National Silk Museum · 1–2 hours indoors** | Choose this for fashion, weaving, and Silk Road textiles or when heavy rain interrupts the lake. Search **中国丝绸博物馆**, 73-1 Yuhuangshan Road 玉皇山路73-1号. The museum says individual visitors can walk in after ID check or registration and explicitly accepts passports in its visitor notice. Bring the original and check the opening day. [Individual entry](https://www.chinasilkmuseum.com/cgjyy/index_6.aspx) · [Museum passport notice](https://www.chinasilkmuseum.com/cgjyy/info_6.aspx?itemid=31249) |
+| **Gongchen Bridge and the Grand Canal · 2–3 hours** | Choose **Gongchen Bridge 拱宸桥** and **Xiaohe Straight Street 小河直街** for canal history, street photography, and slower neighborhood time. Use one bank as your main walk if steps on the bridge are a problem. Check the Grand Canal Museum’s current opening and entry separately if you want time indoors. [Canal neighborhoods](https://www.ehangzhou.gov.cn/2025-03/19/c_293059.htm) · [Museum location](https://www.ehangzhou.gov.cn/2023-09/05/c_286548.htm) |
+
+**For one rail day.** Keep West Lake and a meal near Hubin or Qinghefang. If Lingyin is the priority and you have a confirmed slot, plan around it and shorten the lakeshore walk. Leave time for a meal and the return to the station. For a slow overnight stay, do the lake after check-in and choose one west-side or canal outing the next morning. If it rains, check the silk museum before switching the outdoor block.
+
+**Traveler perspectives.** A one-day trip report describes how the lake, Lingyin and Longjing felt when squeezed into a single day. A separate discussion from someone weighing a Shanghai day trip raised the same timing tradeoff. The route here leaves room for a full meal and the station transfer. [Hangzhou trip report](https://www.reddit.com/r/travelchina/comments/1unej94/just_got_back_from_hangzhou_and_what_i_did_in_24h/) · [Day-trip and tea village discussion](https://www.reddit.com/r/chinatravel/comments/1vejkzr/day_trip_to_hangzhou_longjing_tea_village/)
+
 ## Pick a day trip or an overnight stay
 
 | Time available | Suggested plan | What to confirm |

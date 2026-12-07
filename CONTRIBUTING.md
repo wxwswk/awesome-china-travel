@@ -10,11 +10,11 @@ Open an issue with the page link, the claim that needs attention, and the date y
 
 ## Write a destination guide
 
-Use an existing city page as a model and cover the following for a first-time visitor.
+Use an existing city page as a model and cover the following for a first-time visitor. Read a few public English-language traveler reports or videos to identify which experiences interest readers and where they get stuck. Link to relevant examples and describe those experiences as individual reports. Verify booking, prices, opening days, accessibility, and transport with official sources.
 
 - Give a short description of the city and explain how many sightseeing days your route assumes.
 - Identify practical lodging areas and how to get there from the airport or station, including similarly named stations and terminals.
-- Group activities by neighborhood or a realistic day trip. Include a fallback for common closure, reservation, weather, or mobility constraints.
+- Help readers choose sights by interest, approximate time, and effort. Group activities by neighborhood or a realistic day trip, name what to reserve first, and offer a shorter walk or a backup for rain, sellouts, and closures.
 - Explain the booking process when it matters for foreign passports. Link the venue or operator and date the information you actually checked.
 - Include local food and practical access notes a visitor can act on. Describe specific steps, lifts, walking segments, or available assistance when you can verify them.
 - Link the regional index and any route that uses the guide.
