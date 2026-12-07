@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Monday–Tuesday comparison for choosing between Luoyang and Wuhan. Verified walk-up options at the Luoyang Folk Customs Museum and Wuhan’s Yellow Crane Tower exhibition hall, and clarified the Ancient Tombs Museum reservation channel.
+
 - Published a Luoyang rail stop between Xi’an and Beijing with a credited Longmen Grottoes photo, separate family and adults-only routes, foreign-passport and child admission, and indoor options during the main Luoyang Museum renovation.
 
 - Added a Guangzhou Baiyun Terminal 3 after-midnight walkthrough with the 24-hour staffed desk, foreign-card ATM, Door 75 taxi rank, Tianhe night coach, and hotel pickup and morning metro fallbacks.

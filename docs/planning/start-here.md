@@ -23,8 +23,10 @@ Count sightseeing days after subtracting the time you need to arrive, depart, an
 | Limestone hills, river views, and village walks | [Guilin and Yangshuo 桂林和阳朔](../destinations/guilin-yangshuo.md) | Use central Guilin for a late first night and compare West Street and the Yulong River for lodging. [Four- or five-day countryside route](../itineraries/guilin-yangshuo.md) |
 | A Yunnan city base, an outdoor day, and a possible cross-border train | [Kunming 昆明](../destinations/kunming.md) | Give the Stone Forest a full day. Treat the international rail leg as a separate travel day with its own border checks. |
 | Winter ice sculptures, snow art, and historic streets | [Harbin 哈尔滨](../destinations/harbin.md) | Check the park’s seasonal opening and dated ticket before buying travel. Plan short stretches outdoors and a warm alternative. [Winter dates and booking](../destinations/harbin.md#check-the-season-and-book-ice-and-snow-world) |
-| Yangtze views, ancient bronzes, and a rail stop in central China | [Wuhan 武汉](../destinations/wuhan.md) | Use one hotel and two sightseeing days between trains, with a walk-in indoor option. [Compare the two routes](../destinations/wuhan.md#plan-two-full-days) |
-| Buddhist cliff carvings, canal history, and tomb murals | [Luoyang 洛阳](../destinations/luoyang.md) | Use one hotel for two full days between Xi’an and Beijing. Book one indoor option and keep Longmen for clearer weather. [Compare the two routes](../destinations/luoyang.md#plan-two-full-days) |
+| Yangtze views, ancient bronzes, and a rail stop in central China | [Wuhan 武汉](../destinations/wuhan.md) | Fits a Beijing–Guangzhou trip. Reserve the Hubei Provincial Museum for the bronzes, or choose a walk-up fossil museum for an indoor family outing. [Compare the two routes](../destinations/wuhan.md#plan-two-full-days) |
+| Buddhist cliff carvings, canal history, and tomb murals | [Luoyang 洛阳](../destinations/luoyang.md) | Fits a trip between Xi’an and Beijing. Longmen has a staffed passport ticket window. Confirm one indoor option before setting dates. [Compare the two routes](../destinations/luoyang.md#plan-two-full-days) |
+
+If your dates include a Monday or you need a walk-up indoor option, [compare Luoyang and Wuhan before booking](#compare-luoyang-and-wuhan-on-a-monday-and-tuesday).
 
 Compare a [four-day Shanghai round trip](../itineraries/four-days-shanghai.md), a [seven-day Beijing–Shanghai route](../itineraries/first-week.md), and the [fourteen-day four-city route](../itineraries/two-weeks.md). Shorten a trip by removing a hotel change and its transfer, then recheck entry permission for the revised flights.
 
@@ -36,6 +38,17 @@ Compare a [four-day Shanghai round trip](../itineraries/four-days-shanghai.md), 
 | **Adults only** | Make more time for a gallery, a longer walk, or a late meal when the group wants that experience. Plan the return transfer for the last stop and keep a shorter option if the group needs it. |
 
 Compare [three days in Beijing with kids or adults only](../itineraries/beijing-with-kids-or-adults.md) before choosing attraction slots for your group.
+
+### Compare Luoyang and Wuhan on a Monday and Tuesday
+
+Allow three hotel nights if you arrive Sunday and continue by rail on Wednesday. Choose the city that fits your next train and has an indoor outing you can use. Save the venue’s Chinese name, address, and phone number if you will travel without a mainland phone number or a working WeChat account.
+
+| Stop | Monday | Tuesday |
+| --- | --- | --- |
+| **Luoyang for cliff carvings and early history** | In clear weather, make the Longmen Grottoes your main outing. The staffed window takes original passports for full-price tickets when available. Ask how its 1.4 m child rule applies. If it rains, ask the Yingtianmen Site Museum about passport tickets at its on-site counter. | Choose a confirmed timed visit at the Grand Canal Culture Museum for the boats or the Ancient Tombs Museum for murals. Both normally close Mondays. If neither booking works, move Longmen here when Tuesday is clearer, or ask the Folk Customs Museum about walk-up passport entry. [Longmen window and child fares](../destinations/luoyang.md#book-the-longmen-grottoes) · [Indoor sites and contact details](../destinations/luoyang.md#choose-an-indoor-or-shorter-outing) |
+| **Wuhan for a river city and an easier walk-up day** | Start at the free East Gate exhibition hall for the tower’s history. If the weather is clear, buy a ticket at the Yellow Crane Tower park window, then keep the afternoon light. The Hubei Provincial Museum normally closes Mondays. | Visit the provincial museum for ancient bronzes if both travelers have confirmed timed admissions. If you cannot book, choose the walk-up Yifu Museum for fossils and dinosaurs. Keep the bookstore or a short river walk for the other half-day. [Tower and provincial museum tickets](../destinations/wuhan.md#book-the-tower-and-provincial-museum) · [Walk-up indoor options](../destinations/wuhan.md#choose-a-rainy-day-or-shorter-outing) |
+
+If neither city’s indoor history visit is confirmed for a rainy forecast, keep bookings changeable until you have one you can use.
 
 ## 3. Book the pieces in order
 
