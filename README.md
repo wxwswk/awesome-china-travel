@@ -53,6 +53,7 @@
 
 | Guangzhou | Shenzhen |
 | --- | --- |
+| [![Canton Tower and the Pearl River at night](assets/destinations/guangzhou.jpg)](docs/destinations/guangzhou.md) | [![Shenzhen Civic Center viewed from Ping An Finance Centre](assets/destinations/shenzhen.jpg)](docs/destinations/shenzhen.md) |
 | Cantonese food, historic Liwan, and Pearl River views. [Guangzhou guide](docs/destinations/guangzhou.md) | Futian’s museums and skyline, Nanshan waterfront walks, and onward connections. [Shenzhen guide](docs/destinations/shenzhen.md) |
 
 More city guides · [Hangzhou](docs/destinations/hangzhou.md) · [Suzhou](docs/destinations/suzhou.md)

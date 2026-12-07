@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Added direct links to Guangzhou, Shenzhen, Hangzhou, and Suzhou in the homepage Destinations section.
+- Added Guangzhou and Shenzhen photo cards and direct Hangzhou and Suzhou links under Destinations.
 
 - Added a Shenzhen guide and a six-day Guangzhou–Shenzhen itinerary with airport, museum, railway, and border transfer instructions.
 - Added a four-day Guangzhou stay that connects arrival, lodging, sightseeing, and departure to the worksheet and offline checklist.
