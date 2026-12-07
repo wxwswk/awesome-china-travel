@@ -21,6 +21,7 @@ Count sightseeing days after subtracting the time you need to arrive, depart, an
 | Archaeology and a compact old city | [Xi’an 西安](../destinations/xian.md) | Keep a separate day for the Terracotta Warriors and allow for the trip out of the center. |
 | Pandas, teahouses, and Sichuan food | [Chengdu 成都](../destinations/chengdu.md) | Keep the panda reservation and airport transfer separate from the slower neighborhood day. With 8–10 days, [compare Chongqing and Xi’an as second bases](../destinations/chengdu.md#choose-a-second-base-after-chengdu). |
 | Limestone hills, river views, and village walks | [Guilin and Yangshuo 桂林和阳朔](../destinations/guilin-yangshuo.md) | Use central Guilin for a late first night and compare West Street and the Yulong River for lodging. [Four- or five-day countryside route](../itineraries/guilin-yangshuo.md) |
+| A Yunnan city base, an outdoor day, and a possible cross-border train | [Kunming 昆明](../destinations/kunming.md) | Give the Stone Forest a full day. Treat the international rail leg as a separate travel day with its own border checks. |
 
 Compare a [four-day Shanghai round trip](../itineraries/four-days-shanghai.md), a [seven-day Beijing–Shanghai route](../itineraries/first-week.md), and the [fourteen-day four-city route](../itineraries/two-weeks.md). Shorten a trip by removing a hotel change and its transfer, then recheck entry permission for the revised flights.
 
@@ -35,7 +36,7 @@ Compare [three days in Beijing with kids or adults only](../itineraries/beijing-
 
 ## 3. Book the pieces in order
 
-1. Confirm your entry basis and exact flight route. Check airport codes, terminals, dates, and the time you arrive on the local calendar.
+1. Confirm your entry basis and the exact international route. Check each airport, crossing, date, and the local time. If your entry depends on an onward rail seat that is still unavailable, keep flights and hotels changeable or choose a route with confirmed onward travel. [Transit example with an international train](../destinations/kunming.md#continue-to-laos-by-train)
 2. Choose the first hotel and confirm how to reach and contact it, especially for a late arrival. Think through how you will get to the final airport.
 3. Put intercity transport and must-see attractions on the booking calendar. For each leg, save the exact station names and record the reservation channel and fallback.
 4. Check the total for flights, beds, transfers, food, and admissions. Put a reminder next to anything still unbooked or refundable only until a particular date.

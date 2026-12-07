@@ -47,6 +47,10 @@ Prepare for your first metro ride, meal, and walk. Find out how people share spa
 
 **City lakes and a countryside stay.** Plan a first night in central Guilin, then choose the Li River cruise or a road transfer to Yangshuo. The family and adults-only routes give different amounts of time to walks, rafts, and villages. [Open the countryside route](docs/itineraries/guilin-yangshuo.md) · [Guilin and Yangshuo guide](docs/destinations/guilin-yangshuo.md)
 
+### Kunming in 3 full days
+
+**One base in Yunnan.** Pair Green Lake and the old streets with a full Stone Forest outing. Choose a family or adults-only plan, and verify the onward train separately if you are continuing to Laos. [Open the Kunming plan](docs/destinations/kunming.md#plan-three-full-days) · [China–Laos Railway](docs/destinations/kunming.md#continue-to-laos-by-train)
+
 ### Guangzhou in 4 days
 
 **One base in southern China.** Explore Cantonese food and historic Liwan, then visit the Pearl River waterfront. The guide covers airport terminals, passport reservations and how to start planning a Hong Kong or Macao connection. [Open the four-day Guangzhou stay](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay)
@@ -106,9 +110,20 @@ Prepare for your first metro ride, meal, and walk. Find out how people share spa
       Li River views and village walks in Yangshuo.
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      <a href="docs/destinations/kunming.md"><strong>Kunming</strong><br>
+      <img src="assets/destinations/kunming.jpg" width="400" alt="Limestone towers reflected in a pond at the Shilin Stone Forest near Kunming"></a><br>
+      Green Lake, Yunnan food, and the Stone Forest.
+    </td>
+    <td valign="top">
+      <p><a href="docs/destinations/hangzhou.md"><strong>Hangzhou</strong></a><br>
+      West Lake, temples, and Longjing tea.</p>
+      <p><a href="docs/destinations/suzhou.md"><strong>Suzhou</strong></a><br>
+      Classical gardens, old canals, and silk.</p>
+    </td>
+  </tr>
 </table>
-
-More city guides · [Hangzhou](docs/destinations/hangzhou.md) · [Suzhou](docs/destinations/suzhou.md)
 
 [Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
 

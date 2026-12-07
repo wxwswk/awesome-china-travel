@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Published an English Kunming guide with a credited Stone Forest photo, airport and railway transfers, passport booking, distinct family and adults-only routes, and a worked China–Laos rail and visa-free transit example.
+
 - Published Guilin and Yangshuo with a credited Li River photo, airport and rail arrivals, passport booking and luggage checks, and a four- or five-day itinerary with separate family and adults-only options.
 
 - Added a homepage section and first-visit guide to cultural differences, including shared space, tipping, everyday safety, and public cameras and privacy.

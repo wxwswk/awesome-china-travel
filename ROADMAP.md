@@ -7,7 +7,7 @@ The first release covers four city bases, arrival essentials, and two itinerarie
 | 1 | Published [Hangzhou](docs/destinations/hangzhou.md) and [Suzhou](docs/destinations/suzhou.md) | Compare [day trips and overnight stays from Shanghai](docs/itineraries/shanghai-side-trips.md). |
 | 2 | Published [Guangzhou](docs/destinations/guangzhou.md) and [Shenzhen](docs/destinations/shenzhen.md) | [Six days through both cities](docs/itineraries/guangzhou-shenzhen.md) with Hong Kong and Macao transfer options. |
 | 3 | Published [Chongqing](docs/destinations/chongqing.md) and [Guilin and Yangshuo](docs/destinations/guilin-yangshuo.md). | [Compare second bases from Chengdu](docs/destinations/chengdu.md#choose-a-second-base-after-chengdu) or plan a [four- or five-day countryside trip](docs/itineraries/guilin-yangshuo.md). |
-| 4 | Kunming, Dali, Lijiang, then Harbin | Build guides around season, distance, and the practical limits on day trips. |
+| 4 | Published [Kunming](docs/destinations/kunming.md). Next are Dali, Lijiang, and Harbin. | [Plan three days in Kunming](docs/destinations/kunming.md#plan-three-full-days) and [check a China–Laos rail connection](docs/destinations/kunming.md#continue-to-laos-by-train). |
 | 5 | Fill gaps across central, northern, northeastern, and western mainland regions | Publish province introductions as enough local guides become available. Research inland and remote trips with their own access, transport, and seasonal notes. |
 
 Dates depend on source availability. New travel areas with distinct entry procedures get their own entry pages when coverage expands.
