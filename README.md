@@ -1,8 +1,8 @@
 # Awesome China Travel
 
-**Curated routes, destination guides, and official resources for visiting mainland China on a foreign passport.**
+**English-language routes, destination guides, and official resources for visiting mainland China on a foreign passport.**
 
-[简体中文](README.zh-CN.md) · [Start here](#start-here) · [Trip cases](#trip-cases) · [Destinations](#destinations) · [Travel resources](#travel-resources) · [Contribute](#contribute)
+[Start here](#start-here) · [Trip cases](#trip-cases) · [Destinations](#destinations) · [Travel resources](#travel-resources) · [Contribute](#contribute)
 
 ## Start here
 
@@ -29,12 +29,12 @@
 
 ## Destinations
 
-| Beijing 北京 | Shanghai 上海 |
+| Beijing | Shanghai |
 | --- | --- |
 | [![Forbidden City roofs seen from Jingshan](assets/destinations/beijing.jpg)](docs/destinations/beijing.md) | [![Lujiazui skyline across the Huangpu River from the Bund](assets/destinations/shanghai.jpg)](docs/destinations/shanghai.md) |
 | Palaces, hutong lanes, and a Great Wall day. [Beijing guide](docs/destinations/beijing.md) | Waterfront, neighborhood walks, and two airports to tell apart. [Shanghai guide](docs/destinations/shanghai.md) |
 
-| Xi’an 西安 | Chengdu 成都 |
+| Xi’an | Chengdu |
 | --- | --- |
 | [![Rows of terracotta figures in Pit 1](assets/destinations/xian.jpg)](docs/destinations/xian.md) | [![Giant panda sitting on a wooden platform at the Chengdu Panda Base](assets/destinations/chengdu.jpg)](docs/destinations/chengdu.md) |
 | Qin archaeology and walks inside the city walls. [Xi’an guide](docs/destinations/xian.md) | Giant pandas, teahouses, and Sichuan food. [Chengdu guide](docs/destinations/chengdu.md) |

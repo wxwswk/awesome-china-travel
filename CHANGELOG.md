@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Made the homepage and editorial guidance English throughout for travelers using a foreign passport.
+
 ## 0.2.0 · 2026-12-07
 
 - Reorganized the project as Awesome China Travel with a bilingual case index, a destination photo gallery, a curated official resource directory, and a community case template.
