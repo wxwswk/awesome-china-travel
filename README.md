@@ -31,9 +31,13 @@
 
 **One day or one night away.** Compare West Lake and Lingyin with Suzhou’s gardens and canals. Check your stations and book a timed visit that fits your trains. [Compare the side trips](docs/itineraries/shanghai-side-trips.md) · [Hangzhou guide](docs/destinations/hangzhou.md) · [Suzhou guide](docs/destinations/suzhou.md)
 
-### Two or three days in Guangzhou
+### Guangzhou in 4 days
 
-**One base in southern China.** Explore Cantonese food and historic Liwan, then visit the Pearl River waterfront. The guide covers airport terminals, passport reservations and how to start planning a Hong Kong or Macao connection. [Open the Guangzhou guide](docs/destinations/guangzhou.md)
+**One base in southern China.** Explore Cantonese food and historic Liwan, then visit the Pearl River waterfront. The guide covers airport terminals, passport reservations and how to start planning a Hong Kong or Macao connection. [Open the four-day Guangzhou stay](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay)
+
+### Guangzhou and Shenzhen in 6 days
+
+**Two bases · One intercity move.** Combine Guangzhou’s old city with Shenzhen’s parks or coast. Use the last day to fly from Shenzhen or cross into Hong Kong or Macao. [Open the six-day route](docs/itineraries/guangzhou-shenzhen.md) · [Shenzhen guide](docs/destinations/shenzhen.md)
 
 ## Destinations
 

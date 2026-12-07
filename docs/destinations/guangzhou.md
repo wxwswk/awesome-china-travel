@@ -20,6 +20,12 @@ Airport, railway, and visitor booking sources checked on 7 December 2026.
 
 [Liwan district overview](https://www.eguangzhou.gov.cn/gzcityguide/content/post_30959.html) · [Old-city sights and addresses](https://www.eguangzhou.gov.cn/gzlatest/content/post_38721.html) · [Guangzhou visitor handbook](https://www.gz.gov.cn/attachment/7/7792/7792046/10199330.pdf#page=15)
 
+## Turn this into a four-day stay
+
+Use one hotel for three nights. On **day 1**, arrive and check in. Write down your airport terminal or rail station, the hotel’s Chinese address, and the fallback if you arrive late. Spend **days 2 and 3** on Liwan and the Pearl River using the table below. On **day 4**, go to your departure terminal or station. For Hong Kong or Macao, save the exact train or checkpoint and keep the rest of the day free for the crossing.
+
+[Trip worksheet](../planning/trip-worksheet.md) · [Offline arrival checklist](../essentials/first-24-hours.md) · [Choose an onward crossing](#continue-to-hong-kong-or-macao)
+
 ## Plan two or three sightseeing days
 
 | Day | Main plan | Fallback |
@@ -51,4 +57,4 @@ Check each destination’s entry requirements and your basis for re-entering mai
 
 Try a Cantonese morning tea meal 早茶 with dim sum, or order wonton noodles 云吞面 for a short lunch. In Liwan, compare the menu before you order a full serving of roast meat or a soup with several people. If ingredients matter, ask about fillings, broth, and sauces before ordering. [Guangzhou’s neighborhood dining guide](https://www.eguangzhou.gov.cn/gzspecialreports/139thCantonFair/content/post_42619.html) · [Offline travel card](../essentials/travel-card.md)
 
-[Regional destinations](index.md) · [Private trip worksheet](../planning/trip-worksheet.md) · [First trip planning](../planning/start-here.md)
+[Six days through Guangzhou and Shenzhen](../itineraries/guangzhou-shenzhen.md) · [Regional destinations](index.md) · [Private trip worksheet](../planning/trip-worksheet.md) · [First trip planning](../planning/start-here.md)

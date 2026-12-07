@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added a Shenzhen guide and a six-day Guangzhou–Shenzhen itinerary with airport, museum, railway, and border transfer instructions.
+- Added a four-day Guangzhou stay that connects arrival, lodging, sightseeing, and departure to the worksheet and offline checklist.
+
 - Added a Guangzhou guide covering airport terminals, old-city and riverfront routes, passport reservations, and onward connections to Hong Kong and Macao.
 - Added a staffed-airport fallback for travelers who arrive late without usable payment or mobile data, including private-host stays.
 
