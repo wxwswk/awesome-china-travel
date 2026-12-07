@@ -1,0 +1,46 @@
+# Beijing 北京
+
+Allow **three to four full days** for the imperial center, a Great Wall outing, and a walk through a neighborhood of narrow lanes called *hutong* (胡同). Beijing's north–south Central Axis gives the first visit a clear structure. The Temple of Heaven, the Forbidden City, Jingshan Hill, and the Drum and Bell Towers illustrate different roles for architecture in the imperial capital. [UNESCO's Beijing Central Axis listing](https://whc.unesco.org/en/list/1714/)
+
+Visitor information checked 7 December 2026.
+
+## Arrive and choose a base
+
+| What your ticket says | Where to go |
+| --- | --- |
+| **PEK**, Beijing Capital International Airport 首都国际机场 | The Capital Airport Express links airport terminals with city connections including Sanyuanqiao 三元桥 and Dongzhimen 东直门. Match the airport and terminal when returning. |
+| **PKX**, Beijing Daxing International Airport 北京大兴国际机场 | The Daxing Airport Express connects with the metro at Caoqiao 草桥. Check whether the service runs through your expected arrival, including time for immigration and bags. |
+| **Beijing South 北京南站**, **Beijing West 北京西站**, **Beijing Station 北京站**, **Beijing North 北京北站**, or **Qinghe 清河站** | Save the exact Chinese station name on your ticket. For a departure, search by that name and look up the rail entrance. |
+
+After a late landing, follow the terminal signs for the official taxi rank and show the driver your hotel's Chinese address. [Beijing airport transport guide](https://english.visitbeijing.com.cn/article/4JapQ3yNnZU) · [Daxing airport guide](https://english.beijing.gov.cn/livinginbeijing/transportation/airport/202005/t20200516_1899220.html) · [Train booking and boarding](../essentials/transport.md)
+
+- **Dongsi 东四 or Wangfujing 王府井** works for a first stay with food and metro access. Map the walk from your chosen station exit to the hotel door.
+- **Qianmen 前门** puts the southern part of the Central Axis and the older shopping streets within easy reach. For a car transfer, ask the hotel where cars can stop near pedestrian lanes.
+- **Dongzhimen 东直门** works well for the Capital Airport Express and travelers who prefer to start each day from a major transport interchange.
+
+## Book the sites that anchor your plans
+
+1. **Palace Museum 故宫博物院.** Select the English interface of the museum's own ticket site and book with the passport you will bring. Save your booking and use the staffed check at the Meridian Gate 午门, on the south side. Follow the museum's directions for reaching the gate and check the calendar for your chosen day. Use the north exit, 神武门, to continue toward Jingshan. [Palace Museum ticket site](https://bookingticket.dpm.org.cn/) · [Palace Museum visitor guide](https://intl.dpm.org.cn/visit.html) · [Beijing 12345 visitor FAQs](https://english.beijing.gov.cn/12345hotline/faqs/index.html)
+2. **Tiananmen Square 天安门广场.** Check the square's reservation, session and checkpoint separately from your museum plan. The city FAQ directs international phone users to the WeChat mini program 天安门广场预约参观 and explains which other reservations may qualify for square access. Carry your original passport and allow time for security. [Beijing 12345 visitor FAQs](https://english.beijing.gov.cn/12345hotline/faqs/index.html) · [Square management guidance](https://english.beijing.gov.cn/latest/news/202409/t20240923_3903395.html)
+3. **Mutianyu Great Wall 慕田峪长城.** Confirm the round trip into Huairou district before booking. The site checks the identity document used for booking. Review which transfers and lifts your ticket covers. The scenic-area shuttle, enclosed cable car, chairlift and slide have distinct boarding points or ticketing. [Mutianyu visitor notice](https://en.mutianyugreatwall.com/article/4DlCYuBZ75h) · [Mutianyu cable car guide](https://en.mutianyugreatwall.com/article/4HihM4jA8Hk)
+
+## Plan three or four days
+
+| Day | Route | How to pace it |
+| --- | --- | --- |
+| **1. Imperial center** | Palace Museum 故宫博物院 → Jingshan Park 景山公园 | Start at the Meridian Gate and cross the palace's main courtyards. Choose one set of side halls if you want a shorter visit. At Jingshan choose the hilltop for the palace roof view or stay in the lower garden to avoid the climb. Add Tiananmen Square only if the reserved session and security queues give you enough time. |
+| **2. Great Wall** | Hotel → Mutianyu 慕田峪 → hotel | Plan an early departure and hold the whole day for the outing. A round-trip shuttle or a driver with a confirmed pickup point makes the return predictable. Choose a short out-and-back from your lift so you return to its station. Expect steps and uneven surfaces on the wall itself. |
+| **3. Temple and hutong** | Temple of Heaven 天坛 → Qianmen 前门 and Dashilan 大栅栏, or Shichahai 什刹海 and the Drum Tower 鼓楼 | See the Hall of Prayer for Good Harvests 祈年殿, then choose one lane district. For a quieter pace, stop at the lake edge at Shichahai and limit time on the shopping streets. |
+| **4. Imperial garden** | Summer Palace 颐和园 in Haidian → dinner near your hotel | Set aside a half-day for Kunming Lake 昆明湖 and the Long Corridor 长廊. Ask staff about the easiest gate and lakeside path if you want fewer steps. |
+
+[Jingshan visitor routes](https://english.beijing.gov.cn/specials/parktours/guidevisitors/jingshanpark/) · [Temple of Heaven visitor guide](https://english.beijing.gov.cn/travellinginbeijing/focus/202006/t20200615_1925092.html) · [Beijing park and attraction ticketing](https://english.beijing.gov.cn/specials/ticketing/) · [UNESCO's Summer Palace listing](https://whc.unesco.org/en/list/880/)
+
+With **two days**, make the palace and the Wall your anchors. Keep the temple or a hutong walk as a short extra. If Palace Museum slots are gone, pair the Temple of Heaven with Jingshan and Beihai Park 北海公园. If weather or the operator interrupts Great Wall access, move the city garden day forward and recheck the Wall tomorrow. A cable car reduces the uphill approach. Ask the Mutianyu visitor center about the route from parking to the lift and which sections suit your mobility. [Beijing park ticketing](https://english.beijing.gov.cn/specials/ticketing/) · [Mutianyu accessibility guide](https://en.mutianyugreatwall.com/pdf/one-day#page=7)
+
+## At the table
+
+- **Beijing roast duck 北京烤鸭** is good to share. Ask about a half portion for a small party and reserve ahead if dinner has to fit a fixed start time.
+- **Noodles with fermented bean sauce 炸酱面** make an easy lunch between visits. Ask what's in the sauce if you avoid pork or soy.
+- **Copper-pot hotpot 铜锅涮肉** is a sit-down option for a group. If someone needs a separate broth or dipping sauce, check with the restaurant before ordering. [Beijing city guide to local dishes](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202511/t20251103_4251266.html)
+
+Continue to [Xi’an](xian.md) for early imperial archaeology or [Shanghai](shanghai.md) for riverfront architecture and museum collections.

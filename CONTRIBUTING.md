@@ -1,0 +1,22 @@
+# Contributing
+
+## Correct a travel detail
+
+Open an issue with the page link, the claim that needs attention, and the date you observed the change. Include the official notice or booking page when available. If you report a booking problem, include only the information needed to reproduce it, such as the language setting and passport category. Remove passport numbers, confirmation codes, contact details, and barcodes from public posts.
+
+## Write a destination guide
+
+Use an existing city page as a model. Write in English and give the Chinese name of each place the reader needs to find. Cover the following for a first-time visitor.
+
+- Give a short description of the city and explain how many sightseeing days your route assumes.
+- Identify practical lodging areas and how to get there from the airport or station, including similarly named stations and terminals.
+- Group activities by neighborhood or a realistic day trip. Include a fallback for common closure, reservation, weather, or mobility constraints.
+- Explain the booking process when it matters for foreign passports. Link the venue or operator and date the information you actually checked.
+- Include local food and practical access notes a visitor can act on. Describe specific steps, lifts, walking segments, or available assistance when you can verify them.
+- Link the regional index and any route that uses the guide.
+
+## Verify and submit
+
+Prefer first-party sources for entry rules, tickets, opening details, and transit. Preserve effective dates, applicability, and exceptions. Where a schedule or fee changes often, direct travelers to the operator’s lookup for their exact date. Use a clickable source next to the relevant detail. Field observations should include when and where they applied. Use original wording and submit only material you have the right to license under the [project license](LICENSE).
+
+Before opening a pull request, follow the changed links and run `python3 scripts/check_links.py` and `git diff --check`. For a new destination, update the [regional index](docs/destinations/index.md). Record public-facing changes in [the changelog](CHANGELOG.md).

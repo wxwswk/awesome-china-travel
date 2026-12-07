@@ -1,0 +1,39 @@
+# Mainland destination index
+
+Use this index to find a published guide or identify a place to research. Each row is a province-level area and the regional groupings are for navigation. A linked city has a guide. Plain-text places are research leads.
+
+| Region | Province-level area | City or area to look up |
+| --- | --- | --- |
+| North | Beijing 北京 | [Beijing 北京](beijing.md) |
+| North | Tianjin 天津 | Tianjin 天津 |
+| North | Hebei 河北 | Chengde 承德, Qinhuangdao 秦皇岛 |
+| North | Shanxi 山西 | Taiyuan 太原, Datong 大同, Pingyao 平遥 |
+| North | Inner Mongolia 内蒙古 | Hohhot 呼和浩特, Hulunbuir 呼伦贝尔 |
+| Northeast | Liaoning 辽宁 | Shenyang 沈阳, Dalian 大连 |
+| Northeast | Jilin 吉林 | Changchun 长春, Yanji 延吉 |
+| Northeast | Heilongjiang 黑龙江 | Harbin 哈尔滨 |
+| East | Shanghai 上海 | [Shanghai 上海](shanghai.md) |
+| East | Jiangsu 江苏 | Suzhou 苏州, Nanjing 南京, Yangzhou 扬州 |
+| East | Zhejiang 浙江 | Hangzhou 杭州, Ningbo 宁波, Shaoxing 绍兴 |
+| East | Anhui 安徽 | Huangshan 黄山, Hefei 合肥 |
+| East | Fujian 福建 | Fuzhou 福州, Xiamen 厦门, Quanzhou 泉州 |
+| East | Jiangxi 江西 | Nanchang 南昌, Jingdezhen 景德镇 |
+| East | Shandong 山东 | Qingdao 青岛, Jinan 济南, Qufu 曲阜 |
+| Central | Henan 河南 | Luoyang 洛阳, Zhengzhou 郑州, Kaifeng 开封 |
+| Central | Hubei 湖北 | Wuhan 武汉, Yichang 宜昌 |
+| Central | Hunan 湖南 | Changsha 长沙, Zhangjiajie 张家界 |
+| South | Guangdong 广东 | Guangzhou 广州, Shenzhen 深圳, Chaozhou 潮州 |
+| South | Guangxi 广西 | Guilin 桂林, Yangshuo 阳朔, Nanning 南宁 |
+| South | Hainan 海南 | Haikou 海口, Sanya 三亚 |
+| Southwest | Chongqing 重庆 | Chongqing 重庆, Dazu 大足 |
+| Southwest | Sichuan 四川 | [Chengdu 成都](chengdu.md), Leshan 乐山 |
+| Southwest | Guizhou 贵州 | Guiyang 贵阳, Anshun 安顺 |
+| Southwest | Yunnan 云南 | Kunming 昆明, Dali 大理, Lijiang 丽江 |
+| Southwest | Tibet (Xizang) 西藏 | Lhasa 拉萨 |
+| Northwest | Shaanxi 陕西 | [Xi’an 西安](xian.md) |
+| Northwest | Gansu 甘肃 | Lanzhou 兰州, Dunhuang 敦煌, Zhangye 张掖 |
+| Northwest | Qinghai 青海 | Xining 西宁, Qinghai Lake 青海湖 |
+| Northwest | Ningxia 宁夏 | Yinchuan 银川, Zhongwei 中卫 |
+| Northwest | Xinjiang 新疆 | Ürümqi 乌鲁木齐, Kashgar 喀什, Turpan 吐鲁番 |
+
+For any route that passes through Hong Kong, Macao, or Taiwan, check the entry requirements of each stop and your permission to re-enter mainland China before booking. See the [mainland entry guide](../essentials/entry.md).
