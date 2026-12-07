@@ -35,6 +35,8 @@ Stay in **Daoli District 道里区** within a short walk of **Zhongyang Street m
 
 From Beijing, start by checking high-speed trains from **Beijing Chaoyang 北京朝阳站** in 12306. Compare Harbin and Harbin West for your date and save the full departure and arrival station names before paying. Foreign passengers can use a verified email for their ticket contact. Bring the original passport used to book and use the staffed lane **人工通道** if the gate cannot read it. [English 12306 timetable](https://www.12306.cn/en/left-ticket.html) · [Passport ticketing rules](https://www.12306.cn/en/faq.html?item=1) · [Verified-email rules, in Chinese](https://kyfw.12306.cn/otn/gonggao/contactReserve.html)
 
+Heading south after Harbin? [Compare a direct train to Beijing with a stop in Shenyang](#continue-to-beijing-by-rail).
+
 ## Get around without mobile data
 
 - **Save the first transfer before you leave.** Keep the hotel booking, Chinese street address, front desk number, road entrance, and nearest metro exit on paper or in an offline screenshot. If you arrive late, arrange check-in with reception beforehand and ask the hotel where a booked pickup would meet you. Keep small RMB notes for a ride or ticket if a payment app is unavailable. [Offline arrival checklist](../essentials/first-24-hours.md)
@@ -76,4 +78,9 @@ Harbin’s winter festival covers several venues. Check the opening and ticket c
 - **Dress for standing still.** Wear loose warm layers, a wind-resistant outer coat, insulated boots with grip, warm socks, mittens, a hat that covers your ears, and face covering. Pack a spare dry layer for a child. Start with a short outing and warm up indoors before anyone gets chilled. If you notice numbness, exposed skin pain, or persistent shivering, go indoors promptly and seek medical help if needed. [CDC advice on cold-weather travel](https://wwwnc.cdc.gov/travel/page/travel-to-cold-climates/) · [American Academy of Pediatrics winter advice](https://www.healthychildren.org/English/safety-prevention/at-play/Pages/Winter-Safety.aspx)
 - **Use staffed exits and marked routes.** Save your ticket, hotel address, and return route offline. Keep the phone and a charged battery pack in an inner pocket. Check the last metro before crossing the river, and pick an official taxi or booked car with a known pickup point if you leave late. Use designated, open areas for river ice activities and follow barriers and onsite instructions. [2026–27 city winter program, in Chinese](https://wlt.hlj.gov.cn/wlt/c114254/202611/c00_31993700.shtml) · [Getting emergency help](../essentials/travel-card.md#getting-emergency-help-in-mainland-china)
 
-[Copy the trip worksheet](../planning/trip-worksheet.md) · [Plan a Beijing stay](beijing.md) · [Browse destinations](index.md)
+## Continue to Beijing by rail
+
+- **Go straight to Beijing** if you want a single transfer day. Start with **Harbin Railway Station 哈尔滨站** or **Harbin West 哈尔滨西站** to **Beijing Chaoyang 北京朝阳站** in 12306. Check the actual Beijing arrival station and the ride to your hotel. [English 12306 train search](https://www.12306.cn/en/index.html) · [Beijing arrival and lodging](beijing.md)
+- **Stop in Shenyang 沈阳** for early Qing architecture, Middle Street, or a warm indoor day with children. Search **Harbin West 哈尔滨西站 → Shenyang North 沈阳北站** and **Shenyang North 沈阳北站 → Beijing Chaoyang 北京朝阳站** as two bookings. One night gives you a short stop across two calendar days. Allow three nights for two full sightseeing days. If using 240-hour transit, verify the exact route and planned stops with **12367** before buying. [Shenyang stations and rail booking](shenyang.md#book-the-two-rail-legs) · [Compare the one-night and longer plans](shenyang.md#plan-your-time-in-shenyang)
+
+[Copy the trip worksheet](../planning/trip-worksheet.md) · [Browse destinations](index.md)

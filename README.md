@@ -63,6 +63,10 @@ Know what to expect at a crowded metro gate, when paying for a meal or taxi, and
 
 **One base for ice, snow, and historic streets.** Choose a short outdoor visit with warm breaks for children, or stay for the ice lights and spend more time on local architecture. Check your entry route and the park’s operating dates before buying travel. [Verify entry before paying](docs/destinations/harbin.md#verify-entry-before-buying-flights) · [Compare the two routes](docs/destinations/harbin.md#plan-two-full-winter-days) · [Check dates and book Ice and Snow World](docs/destinations/harbin.md#check-the-season-and-book-ice-and-snow-world)
 
+### Shenyang between Harbin and Beijing
+
+**One overnight stop or two full sightseeing days.** Book the two rail legs separately. Choose the former Qing palace and a hands-on science museum with children, or spend longer on architecture and regional collections. [Compare the two routes](docs/destinations/shenyang.md#plan-your-time-in-shenyang) · [Book the palace with a passport](docs/destinations/shenyang.md#book-shenyang-imperial-palace)
+
 ### Guangzhou in 4 days
 
 **One base in southern China.** Explore Cantonese food and historic Liwan, then visit the Pearl River waterfront. The guide covers airport terminals, passport reservations and how to start planning a Hong Kong or Macao connection. [Open the four-day Guangzhou stay](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay)
@@ -146,9 +150,20 @@ Know what to expect at a crowded metro gate, when paying for a meal or taxi, and
       Ice towers, snow art, and old streets.
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      <a href="docs/destinations/shenyang.md"><strong>Shenyang</strong><br>
+      <img src="assets/destinations/shenyang.jpg" width="400" alt="The octagonal red Dazheng Hall in Shenyang Imperial Palace under a blue sky"></a><br>
+      Qing halls, old streets, and museums.
+    </td>
+    <td valign="top">
+      <p><a href="docs/destinations/hangzhou.md"><strong>Hangzhou</strong></a><br>
+      West Lake, temples, and Longjing tea.</p>
+      <p><a href="docs/destinations/suzhou.md"><strong>Suzhou</strong></a><br>
+      Classical gardens, old canals, and silk.</p>
+    </td>
+  </tr>
 </table>
-
-More city guides · [Hangzhou for West Lake, temples, and tea](docs/destinations/hangzhou.md) · [Suzhou for gardens, canals, and silk](docs/destinations/suzhou.md)
 
 [Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
 

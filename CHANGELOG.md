@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Published Shenyang with a credited Imperial Palace photo, a Harbin–Beijing rail connection, passport and child admission steps, and separate family and adults-only plans.
+
 - Added an offline late-arrival route for Shanghai Pudong Terminal 2 with a staffed 24-hour desk, a foreign-card ATM, taxi and night-bus directions, and bilingual hotel-pickup phrases.
 
 - Added Harbin pre-booking examples for 240-hour transit, Beijing domestic connections, and the permitted areas for Yabuli and China Snow Town. Clarified the first and last mainland ports in the trip worksheet.
