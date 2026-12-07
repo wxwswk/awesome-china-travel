@@ -45,27 +45,57 @@
 
 ## Destinations
 
-| Beijing | Shanghai |
-| --- | --- |
-| [![Forbidden City roofs seen from Jingshan](assets/destinations/beijing.jpg)](docs/destinations/beijing.md) | [![Lujiazui skyline across the Huangpu River from the Bund](assets/destinations/shanghai.jpg)](docs/destinations/shanghai.md) |
-| Palaces, hutong lanes, and a Great Wall day. [Beijing guide](docs/destinations/beijing.md) | Waterfront, neighborhood walks, and two airports to tell apart. [Shanghai guide](docs/destinations/shanghai.md) |
-
-| Xi’an | Chengdu |
-| --- | --- |
-| [![Rows of terracotta figures in Pit 1](assets/destinations/xian.jpg)](docs/destinations/xian.md) | [![Giant panda sitting on a wooden platform at the Chengdu Panda Base](assets/destinations/chengdu.jpg)](docs/destinations/chengdu.md) |
-| Qin archaeology and walks inside the city walls. [Xi’an guide](docs/destinations/xian.md) | Giant pandas, teahouses, and Sichuan food. [Chengdu guide](docs/destinations/chengdu.md) |
-
-| Guangzhou | Shenzhen |
-| --- | --- |
-| [![Canton Tower above the Pearl River with the Guangzhou skyline behind it](assets/destinations/guangzhou.jpg)](docs/destinations/guangzhou.md) | [![Shenzhen Civic Center and the Futian skyline with Ping An Finance Centre](assets/destinations/shenzhen.jpg)](docs/destinations/shenzhen.md) |
-| Cantonese food, historic Liwan, and Pearl River views. [Guangzhou guide](docs/destinations/guangzhou.md) | Futian’s museums and skyline, Nanshan waterfront walks, and onward connections. [Shenzhen guide](docs/destinations/shenzhen.md) |
-
-| Chongqing |
-| --- |
-| <a href="docs/destinations/chongqing.md"><img src="assets/destinations/chongqing.jpg" width="400" alt="Qiansimen Bridge and Hongyadong illuminated along the Jialing River at night"></a> |
-| Steep streets, river skylines, and Chongqing hotpot. [Chongqing guide](docs/destinations/chongqing.md) |
-
-More city guides · [Hangzhou](docs/destinations/hangzhou.md) · [Suzhou](docs/destinations/suzhou.md)
+<table role="presentation">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="docs/destinations/beijing.md"><strong>Beijing</strong><br>
+      <img src="assets/destinations/beijing.jpg" width="400" alt="The blue-roofed Hall of Prayer for Good Harvests above the Temple of Heaven’s marble terraces"></a><br>
+      Palaces, hutong lanes, and a Great Wall day.
+    </td>
+    <td width="50%" valign="top">
+      <a href="docs/destinations/shanghai.md"><strong>Shanghai</strong><br>
+      <img src="assets/destinations/shanghai.jpg" width="400" alt="Lujiazui skyline across the Huangpu River from the Bund"></a><br>
+      River views, lane walks, and two airports.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="docs/destinations/xian.md"><strong>Xi’an</strong><br>
+      <img src="assets/destinations/xian.jpg" width="400" alt="Rows of terracotta figures in Pit 1"></a><br>
+      Qin archaeology and walks inside the city walls.
+    </td>
+    <td valign="top">
+      <a href="docs/destinations/chengdu.md"><strong>Chengdu</strong><br>
+      <img src="assets/destinations/chengdu.jpg" width="400" alt="Giant panda sitting on a wooden platform at the Chengdu Panda Base"></a><br>
+      Giant pandas, teahouses, and Sichuan food.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="docs/destinations/guangzhou.md"><strong>Guangzhou</strong><br>
+      <img src="assets/destinations/guangzhou.jpg" width="400" alt="Canton Tower above the Pearl River with the Guangzhou skyline behind it"></a><br>
+      Cantonese food, historic Liwan, and Pearl River views.
+    </td>
+    <td valign="top">
+      <a href="docs/destinations/shenzhen.md"><strong>Shenzhen</strong><br>
+      <img src="assets/destinations/shenzhen.jpg" width="400" alt="Shenzhen Civic Center and the Futian skyline with Ping An Finance Centre"></a><br>
+      Futian’s museums and skyline, plus Nanshan’s parks and coast.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <a href="docs/destinations/chongqing.md"><strong>Chongqing</strong><br>
+      <img src="assets/destinations/chongqing.jpg" width="400" alt="Qiansimen Bridge and Hongyadong illuminated along the Jialing River at night"></a><br>
+      Steep streets, river skylines, and Chongqing hotpot.
+    </td>
+    <td valign="top">
+      <p><a href="docs/destinations/hangzhou.md"><strong>Hangzhou</strong></a><br>
+      West Lake, Buddhist temples, and Longjing tea.</p>
+      <p><a href="docs/destinations/suzhou.md"><strong>Suzhou</strong></a><br>
+      Classical gardens, old canals, and silk.</p>
+    </td>
+  </tr>
+</table>
 
 [Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
 
