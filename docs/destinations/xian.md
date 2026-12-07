@@ -35,3 +35,5 @@ If the main Shaanxi History Museum is sold out, check the Xi'an Beilin Museum �
 - **Meat-filled flatbread 肉夹馍** comes with different meats. Ask for the specific filling, and if you require halal food, look for 清真 and ask the restaurant to confirm. [China Cultural Centre's Xi'an food and heritage guide](https://www.chinaculturalcentre.my/wp-content/uploads/2021/08/xian_downloadpdf_en.pdf)
 
 Continue to [Chengdu](chengdu.md) for Sichuan cuisine and pandas or to [Beijing](beijing.md) for the Ming and Qing imperial capital.
+
+[Fourteen-day route through Xi’an](../itineraries/two-weeks.md) · [Private trip worksheet](../planning/trip-worksheet.md) · [Compare bases](../planning/start-here.md#2-choose-one-base-first)

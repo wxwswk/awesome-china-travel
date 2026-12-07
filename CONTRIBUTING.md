@@ -15,6 +15,10 @@ Use an existing city page as a model. Write in English and give the Chinese name
 - Include local food and practical access notes a visitor can act on. Describe specific steps, lifts, walking segments, or available assistance when you can verify them.
 - Link the regional index and any route that uses the guide.
 
+## Share a trip case or a resource
+
+Use the [travel case template](docs/project/travel-case-template.md) to propose a route. A case should name its intended traveler, usable sightseeing days, hotel changes, key bookings, and a smaller plan for when something falls through. For a new official resource, include the traveler task it supports, any access or language requirements, and the date you checked it. Submit photo credits with any image you contribute and state the reuse license and any crop or resize. [Photo credit format](assets/destinations/README.md)
+
 ## Verify and submit
 
 Prefer first-party sources for entry rules, tickets, opening details, and transit. Preserve effective dates, applicability, and exceptions. Where a schedule or fee changes often, direct travelers to the operator’s lookup for their exact date. Use a clickable source next to the relevant detail. Field observations should include when and where they applied. Use original wording and submit only material you have the right to license under the [project license](LICENSE).

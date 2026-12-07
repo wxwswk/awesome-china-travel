@@ -10,7 +10,7 @@ Check what your own passport and route allow before paying for flights. If you p
 
 | Day | Sleep in | Main plan | Keep flexible |
 | --- | --- | --- | --- |
-| 1 | Beijing | Go to your hotel, get connected and test your payment setup with a small purchase. | Take a short neighborhood walk if you arrive early. Save any timed reservation for a later day. |
+| 1 | Beijing | Go to your hotel, get connected and test your payment setup with a small purchase. | Take a short neighborhood walk if you arrive early. Save any timed reservation for a later day. [Offline arrival checklist](../essentials/first-24-hours.md) |
 | 2 | Beijing | Visit the Palace Museum 故宫博物院 in your booked slot. | After lunch, add Jingshan Park 景山公园 if you have confirmed admission. Save the hilltop for clear weather and if the steps suit you. |
 | 3 | Beijing | Make a day trip to the Mutianyu Great Wall 慕田峪长城. Arrange the outward and return trips before you leave Beijing. | Swap this day with day 2 if weather and Palace Museum tickets allow. If both days are unsuitable for the Wall, choose a Beijing museum and check its reservation rules. |
 | 4 | Shanghai | Take a daytime train and check in after arrival. | Try the Bund 外滩 in the evening if the train and hotel transfer leave enough time. |
@@ -34,4 +34,4 @@ Use the city guides to pick a hotel neighborhood and check transport, reservatio
 3. **Save one fallback per booking.** If the Palace Museum sells out, look for another slot that fits the Wall day or spend that day at the Temple of Heaven 天坛 and around Qianmen 前门. If your train sells out, check other departures and stations, then compare a flight. Keep the Shanghai hotel flexible until your transfer is confirmed.
 4. **Save the trip details offline.** Keep each hotel's Chinese address, the station or airport and terminal, and your confirmations. Carry the passport used to book any real-name ticket. Set up a payment backup before the first transfer. [China Railway ticketing FAQ](https://www.12306.cn/en/faq.html?item=1) · [Payments and connectivity](../essentials/money-connectivity.md)
 
-[Copy the trip and budget worksheet](../planning/trip-worksheet.md) · [See the two-week route](two-weeks.md)
+[Save the offline arrival checklist](../essentials/first-24-hours.md) · [Copy the trip and budget worksheet](../planning/trip-worksheet.md) · [See the two-week route](two-weeks.md)

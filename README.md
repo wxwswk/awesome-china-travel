@@ -1,36 +1,55 @@
-# China Travel Field Guide
+# Awesome China Travel
 
-[简体中文](README.zh-CN.md) · [Browse by region](docs/destinations/index.md)
+**Curated routes, destination guides, and official resources for visiting mainland China on a foreign passport.**
 
-An open travel guide for people visiting mainland China on a foreign passport. Find out what to prepare, choose a route you can fit into your trip, and get the Chinese place names you will need at stations, hotels, and ticket gates.
+[简体中文](README.zh-CN.md) · [Start here](#start-here) · [Trip cases](#trip-cases) · [Destinations](#destinations) · [Travel resources](#travel-resources) · [Contribute](#contribute)
 
 ## Start here
 
-1. [Check how you can enter](docs/essentials/entry.md). Confirm the rules for your passport, travel dates, route, and entry port before committing to flights.
-2. [Set up payment, mobile data, and maps](docs/essentials/money-connectivity.md). Keep a second way to pay and save your first address in Chinese.
-3. [Book and board trains](docs/essentials/transport.md). Match the passport and the exact station name before you pay.
-4. [Build your own trip](docs/planning/trip-worksheet.md). Copy the worksheet to track transfers, booking deadlines, and costs in one place.
-
-## Pick a first-trip route
-
-| Time | Route | Plan around |
-| --- | --- | --- |
-| 7 days | [Beijing → Shanghai](docs/itineraries/first-week.md) | Two city bases with one intercity move. Decide early whether to fly home from Shanghai or return to Beijing. |
-| 14 days | [Beijing → Xi’an → Chengdu → Shanghai](docs/itineraries/two-weeks.md) | Four bases with separate transfer days and a way to shorten the route. |
-
-## Explore the cities
-
-| Guide | What to plan |
+| Where you are | What to do |
 | --- | --- |
-| [Beijing 北京](docs/destinations/beijing.md) | Imperial landmarks, hutongs, and a separate day for the Great Wall. |
-| [Shanghai 上海](docs/destinations/shanghai.md) | The Bund, walkable neighborhoods, and a departure from the right airport. |
-| [Xi’an 西安](docs/destinations/xian.md) | The old city and a separate trip to the Terracotta Army. |
-| [Chengdu 成都](docs/destinations/chengdu.md) | Pandas, teahouses, Sichuan food, and options beyond the city center. |
+| **I have no plan yet** | [Start from scratch](docs/planning/start-here.md). Check what your passport may qualify for, then compare cities by interests and usable days. |
+| **I’m comparing flights** | [Check mainland entry](docs/essentials/entry.md) for the exact passport, dates, route, and ports before paying for a nonrefundable ticket. |
+| **I want an itinerary I can adapt** | [Choose a trip case](#trip-cases), then copy the [private booking and budget worksheet](docs/planning/trip-worksheet.md). |
+| **I’m flying soon** | [Save the first 24 hours](docs/essentials/first-24-hours.md) and the [English–Chinese travel card](docs/essentials/travel-card.md) offline. |
 
-The [regional index](docs/destinations/index.md) shows which parts of mainland China have guides and where coverage is planned. For help on the move, save the [English–Chinese travel card](docs/essentials/travel-card.md) offline.
+## Trip cases
 
-## Contribute a correction or a guide
+### Shanghai in 4 days
 
-For a correction, open an issue with the page, the claim, your observation date, and an official link if available. Use the [contribution guide](CONTRIBUTING.md) for a full destination page and the [roadmap](ROADMAP.md) to see upcoming coverage. Before booking or setting out, use the official sources linked in each guide to confirm date-specific rules and availability.
+**One base · Three nights · Two sightseeing days.** Start here if you fly into and out of Shanghai, want a shorter trip, or prefer to stay in one hotel. Use the Bund and the old city as your anchors, with a museum or a neighborhood day as another option. [Open the four-day case and worked plan](docs/itineraries/four-days-shanghai.md)
 
-Original guide content is available under [CC BY 4.0](LICENSE). Repository tooling uses the [BSD Zero Clause License](LICENSE-CODE).
+### Beijing and Shanghai in 7 days
+
+**Two bases · One intercity transfer.** Put the Palace Museum, a separate Great Wall outing, and Shanghai’s waterfront into one week. The case includes options for returning to Beijing to fly home. [Open the seven-day case](docs/itineraries/first-week.md)
+
+### Beijing, Xi’an, Chengdu, and Shanghai in 14 days
+
+**Four bases · Three intercity transfers.** Follow a route through imperial landmarks, Qin archaeology, Sichuan parks and food, and the Huangpu waterfront. The case shows what to change if you decide to skip a city. [Open the fourteen-day case](docs/itineraries/two-weeks.md)
+
+## Destinations
+
+| Beijing 北京 | Shanghai 上海 |
+| --- | --- |
+| [![Forbidden City roofs seen from Jingshan](assets/destinations/beijing.jpg)](docs/destinations/beijing.md) | [![Lujiazui skyline across the Huangpu River from the Bund](assets/destinations/shanghai.jpg)](docs/destinations/shanghai.md) |
+| Palaces, hutong lanes, and a Great Wall day. [Beijing guide](docs/destinations/beijing.md) | Waterfront, neighborhood walks, and two airports to tell apart. [Shanghai guide](docs/destinations/shanghai.md) |
+
+| Xi’an 西安 | Chengdu 成都 |
+| --- | --- |
+| [![Rows of terracotta figures in Pit 1](assets/destinations/xian.jpg)](docs/destinations/xian.md) | [![Giant panda sitting on a wooden platform at the Chengdu Panda Base](assets/destinations/chengdu.jpg)](docs/destinations/chengdu.md) |
+| Qin archaeology and walks inside the city walls. [Xi’an guide](docs/destinations/xian.md) | Giant pandas, teahouses, and Sichuan food. [Chengdu guide](docs/destinations/chengdu.md) |
+
+[Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
+
+## Travel resources
+
+- **Rules and paperwork.** Compare visas, waivers, transit and accommodation registration. [Mainland entry guide](docs/essentials/entry.md)
+- **Payments, mobile data, and maps.** Set up your phone and prepare backups. [Money and connectivity](docs/essentials/money-connectivity.md)
+- **Rail, airports, and local transport.** Find the exact station, book with your passport, and plan a backup connection. [Transport guide](docs/essentials/transport.md)
+- **Official lookup and booking links.** Find immigration, rail operators, venue reservations, holidays, and accessibility information by task. [Resource directory](docs/resources.md)
+
+## Contribute
+
+Suggest a local tip, correct a booking step, or share a route other travelers can use. [Contribution guide](CONTRIBUTING.md) · [Travel case template](docs/project/travel-case-template.md) · [Roadmap](ROADMAP.md) · [Updates](CHANGELOG.md)
+
+Original guides are licensed under [CC BY 4.0](LICENSE). Photos carry their [individual licenses](assets/destinations/README.md) and repository tooling uses the [BSD Zero Clause License](LICENSE-CODE).

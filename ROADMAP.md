@@ -14,9 +14,10 @@ Dates depend on source availability. New travel areas with distinct entry proced
 
 ## Maintenance cycle
 
-1. Check the current entry and rail sources for published changes, with priority given to effective dates and rules that could invalidate booked trips. Review reported corrections and spot-check the booking links for a published city.
-2. Follow the roadmap to add or improve a small, complete batch. Include Chinese names, independent transport and booking steps, and a fallback for the main activity.
-3. Review changed pages for internal links, itinerary handoffs, primary sources, and the date and scope of any volatile claims. Apply updates to all pages that rely on a changed rule.
-4. Record reader-facing changes in [the changelog](CHANGELOG.md). If an official site cannot be reached or gives conflicting instructions, describe what travelers can confirm through the operator instead of advancing the verification date.
+1. Before editing, have an independent reviewer open the currently published version as an English-speaking, first-time visitor who has neither a destination nor a booking. Start at the homepage and try to pick a trip, identify what to prepare, and reach the first hotel with an offline backup. Record the baseline commit, click path, traveler impact, and a retest for actionable gaps. The reviewer works from the published guide before seeing the proposed changes. [Initial independent audit](docs/project/audits/2026-12-07-first-time-traveler.md)
+2. Check current entry, rail, and booking sources and review public corrections. Give priority to rules that could invalidate booked trips and gaps that prevent a first-time visitor from proceeding.
+3. Follow the roadmap to add or improve a small, complete batch. Include Chinese names, independent transport and booking steps, and a fallback for the main activity.
+4. Review changed pages for internal links, itinerary handoffs, primary sources, and the date and scope of any volatile claims. Apply updates to all pages that rely on a changed rule and rerun the traveler scenario behind each fix.
+5. Record reader-facing changes in [the changelog](CHANGELOG.md). If an official site cannot be reached or gives conflicting instructions, describe what travelers can confirm through the operator instead of advancing the verification date.
 
 The [contribution guide](CONTRIBUTING.md) describes the structure of a publishable guide. The [project survey](docs/project/related-projects.md) records the references for the initial design.

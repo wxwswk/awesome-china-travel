@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## 0.2.0 · 2026-12-07
+
+- Reorganized the project as Awesome China Travel with a bilingual case index, a destination photo gallery, a curated official resource directory, and a community case template.
+- Added a first-time planning path, a four-day Shanghai case, and an offline first-24-hours checklist. Connected each city guide to a relevant itinerary and worksheet.
+- Added an independent first-time traveler walkthrough before maintenance, with an initial audit and retest scenarios.
 
 - Clarified advance booking at the Palace Museum and how to verify Jingshan Park passport admission. Updated both itineraries to match.
 

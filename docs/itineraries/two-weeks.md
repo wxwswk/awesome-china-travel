@@ -8,7 +8,7 @@ Spend four nights in Beijing, three in Xi’an, three in Chengdu and three in Sh
 
 | Day | Sleep in | Main plan | Keep flexible |
 | --- | --- | --- | --- |
-| 1 | Beijing | Arrive, check in, set up mobile data and try your payment method near your hotel. | Add only a short walk or an early dinner. |
+| 1 | Beijing | Arrive, check in, set up mobile data and try your payment method near your hotel. | Add only a short walk or an early dinner. [Offline arrival checklist](../essentials/first-24-hours.md) |
 | 2 | Beijing | Visit the Palace Museum 故宫博物院 in your booked slot. | Add Jingshan Park 景山公园 if you have confirmed admission and have time and energy. |
 | 3 | Beijing | Make a day trip to the Mutianyu Great Wall 慕田峪长城. | Keep the evening free. Use day 4 if weather or transport makes this day impractical. |
 | 4 | Beijing | Choose the Temple of Heaven 天坛 and Qianmen 前门 or make the Summer Palace 颐和园 the day's main outing. | Hold this day open until the Palace Museum and Wall dates are settled. |
@@ -52,4 +52,4 @@ Shanghai's municipal travel guide describes air and rail options between Shangha
 4. For travel near Spring Festival, May Day or National Day, check the published dates for your year and compare availability on either side of the holiday. Keep a same-city alternative for days when your preferred trip or site is full. [State Council calendar for 2027](https://english.www.gov.cn/policies/latestreleases/202611/06/content_WS6aed74dcc6d00ca5f9a0e22e.html)
 5. Save your hotel names and addresses in Chinese, confirmations and travel details offline. Keep your first and last airport transfers in the plan along with your mobile data and payment backup. [Payments and connectivity](../essentials/money-connectivity.md)
 
-[Copy the trip and budget worksheet](../planning/trip-worksheet.md) · [See the seven-day route](first-week.md)
+[Save the offline arrival checklist](../essentials/first-24-hours.md) · [Copy the trip and budget worksheet](../planning/trip-worksheet.md) · [See the seven-day route](first-week.md)

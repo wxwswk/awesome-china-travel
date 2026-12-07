@@ -44,3 +44,5 @@ If panda tickets are unavailable, move the shrine day forward and check another 
 - **Dan dan noodles 担担面** work as a snack or part of lunch. Chili heat (辣, *là*) and Sichuan pepper's tingle (麻, *má*) are distinct. To ask for neither, show 不要辣椒，也不要花椒. [UNESCO's Chengdu gastronomy profile](https://www.unesco.org/en/creative-cities/chengdu)
 
 Continue to [Xi'an](xian.md) for the Terracotta Warriors, or review the [mainland transport guide](../essentials/transport.md) if you are planning a connection.
+
+[Fourteen-day route through Chengdu](../itineraries/two-weeks.md) · [Private trip worksheet](../planning/trip-worksheet.md) · [Compare bases](../planning/start-here.md#2-choose-one-base-first)

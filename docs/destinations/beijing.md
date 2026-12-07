@@ -45,3 +45,5 @@ With **two days**, make the palace and the Wall your anchors. Keep the temple or
 - **Copper-pot hotpot 铜锅涮肉** is a sit-down option for a group. If someone needs a separate broth or dipping sauce, check with the restaurant before ordering. [Beijing city guide to local dishes](https://english.beijing.gov.cn/consuminginbeijing/onedayinbeijing/abiteofbeijing/updatesofabiteofbeijing/202511/t20251103_4251266.html)
 
 Continue to [Xi’an](xian.md) for early imperial archaeology or [Shanghai](shanghai.md) for riverfront architecture and museum collections.
+
+[Seven-day Beijing and Shanghai case](../itineraries/first-week.md) · [Private trip worksheet](../planning/trip-worksheet.md) · [Compare bases](../planning/start-here.md#2-choose-one-base-first)

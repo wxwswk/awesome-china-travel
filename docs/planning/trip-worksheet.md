@@ -2,7 +2,7 @@
 
 Copy this page into a private note or spreadsheet. Start with your actual arrival and departure dates, then count nights in each city. Prices go in mainland Chinese yuan (CNY), with a separate column for your home currency if you need it. Keep passport numbers, payment details, booking codes and live travel dates out of public issues and pull requests.
 
-Choose a sample route to fill in the worksheet. [Seven days in Beijing and Shanghai](../itineraries/first-week.md) · [Fourteen days in Beijing, Xi’an, Chengdu and Shanghai](../itineraries/two-weeks.md)
+Choose a sample route to fill in the worksheet. [Four days in Shanghai with a worked example](../itineraries/four-days-shanghai.md#example-plan-to-copy) · [Seven days in Beijing and Shanghai](../itineraries/first-week.md) · [Fourteen days in Beijing, Xi’an, Chengdu and Shanghai](../itineraries/two-weeks.md)
 
 ## Travel dates and entry
 
@@ -37,7 +37,7 @@ For each travel day, write down when you need to leave the hotel, the local tran
 
 ## Bookings
 
-Use one row per hotel, train, flight or attraction. Mark each row **to check**, **on sale**, **confirmed** or **changed**. Save booking references in your private copy.
+Use one row per hotel, train, flight or attraction. Mark each row **to check**, **on sale**, **confirmed** or **needs rebooking**. Save booking references in your private copy.
 
 | Item and date | Official source or operator | Sale opens | Exact station, terminal or entrance | Change or cancellation deadline | Price and status | Backup |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -69,6 +69,10 @@ Fill the estimate column using quotes for your dates. Multiply shared prices by 
 
 **Example with placeholder numbers.** One CNY 400 room for six nights costs CNY 2,400 for the group and CNY 1,200 per traveler if two people split it equally. Use your actual total including taxes or fees. To see how much cash flow remains, add unpaid confirmed amounts to the latest estimates for unconfirmed items and your emergency reserve. Convert the total using your chosen exchange rate on a recorded date.
 
+## Check the plan before departure
+
+Account for every night, name the first and last transfers, and mark each timed booking as confirmed or still to check. Compare your estimate with the amount already committed. If any flight or train changes, revisit entry eligibility if it affects the international route, check hotel nights and cancellation deadlines, and move any affected tickets and transfers before releasing the original bookings.
+
 ## Offline note for arrival day
 
 Save a small copy in your phone and consider a printed copy if you depend on your phone for translation.
@@ -84,4 +88,4 @@ Next booking and its exact station or entrance
 Travel companion, insurer and consular contact details
 ```
 
-[Return to the guide index](../../README.md)
+[Save the first 24 hours](../essentials/first-24-hours.md) · [Choose a route again](../../README.md#trip-cases)

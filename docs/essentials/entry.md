@@ -4,7 +4,7 @@ Official sources reviewed on 7 December 2026. Recheck your passport, route, and 
 
 ## 1. Choose your basis for entry
 
-Write down the issuing country and type of passport for **each traveller**, your purpose of travel, entry and exit ports, dates, and every region on your route. Check Hong Kong and Macao separately if you cross either border. If you return to mainland China after a side trip, verify your basis for that entry too. [Hong Kong Immigration Department](https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html) · [Macao Public Security Police Force](https://www.gov.mo/en/services/ps-1474/ps-1474b/)
+Start with the issuing country and type of passport for **each traveller**, your purpose of travel, and approximate dates. Use these facts to check possible visa waivers or whether you need time to apply for a visa. Once you have candidate flights, write down the exact entry and exit ports, dates, and every region on the route. Recheck the relevant rule against those details before paying. Check Hong Kong and Macao separately if you cross either border. If you return to mainland China after a side trip, verify your basis for that entry too. [Hong Kong Immigration Department](https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html) · [Macao Public Security Police Force](https://www.gov.mo/en/services/ps-1474/ps-1474b/)
 
 | Possible basis | What to verify |
 | --- | --- |
