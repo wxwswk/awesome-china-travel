@@ -31,6 +31,8 @@ Transport and Lingyin booking sources checked on 7 December 2026.
 
 For less walking, choose a short out-and-back section of the east-shore promenade and use the same pickup point on return. For a rainy day, check current admission at the tea museum before heading out. If your return flight departs Shanghai on the same day, compare the train, station-to-airport transfer, and flight buffer door to door. Keep the last night in Shanghai when the connection would otherwise be tight. [Shanghai airport transfer guide](shanghai.md) · [Train booking and boarding](../essentials/transport.md)
 
+If you are combining rail and Lingyin, check ticket release times for both train legs first. Book usable trains once they go on sale, then select a Lingyin session that leaves enough time for both transfers. Keep a lakeshore walk on your rail date until the temple visit is confirmed. [Train booking steps](../essentials/transport.md#book-a-china-railway-ticket) · [Book a Shanghai side trip in order](../itineraries/shanghai-side-trips.md#book-in-this-order)
+
 ## Reserve Lingyin and Feilai Peak before traveling out
 
 The Feilai Peak Scenic Area 灵隐飞来峰 contains the carved grottoes and includes Lingyin Temple 灵隐寺. Admission is free with a real-name reservation. In WeChat or Alipay, search for **杭州灵隐飞来峰**, choose a date and session, and enter each visitor’s details using the passport they will bring. Save the confirmation and carry the original passport. The temple lists bookings up to seven days ahead. [Temple notice on passports and timed admission](https://en.lingyinsi.org/detail_15105.html)

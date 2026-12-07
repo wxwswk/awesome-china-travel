@@ -4,7 +4,7 @@ The first release covers four city bases, arrival essentials, and two itinerarie
 
 | Sequence | Destination work | Planning work |
 | --- | --- | --- |
-| 1 | Suzhou after [Hangzhou](docs/destinations/hangzhou.md) | Add a Suzhou day-trip and overnight option, then compare both Shanghai extensions. |
+| 1 | Published [Hangzhou](docs/destinations/hangzhou.md) and [Suzhou](docs/destinations/suzhou.md) | Compare [day trips and overnight stays from Shanghai](docs/itineraries/shanghai-side-trips.md). |
 | 2 | Guangzhou and Shenzhen | A southern gateway route and a first look at Hong Kong and Macao border transfers. |
 | 3 | Chongqing, then Guilin and Yangshuo | Compare an urban extension from Chengdu with a separate countryside trip. |
 | 4 | Kunming, Dali, Lijiang, then Harbin | Build guides around season, distance, and the practical limits on day trips. |

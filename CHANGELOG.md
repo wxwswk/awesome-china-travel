@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added a Suzhou guide and a Shanghai side-trip comparison, with separate museum and garden reservations and exact rail stations.
+- Clarified when to book rail and Lingyin in the Hangzhou case.
+
 - Added the Hangzhou destination guide, including Shanghai day-trip and overnight options, airport and railway choices, and passport booking for Lingyin and Feilai Peak.
 
 - Made the homepage and editorial guidance English throughout for travelers using a foreign passport.
