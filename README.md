@@ -23,6 +23,10 @@
 
 **Two bases · One intercity transfer.** Put the Palace Museum, a separate Great Wall outing, and Shanghai’s waterfront into one week. The case includes options for returning to Beijing to fly home. [Open the seven-day case](docs/itineraries/first-week.md)
 
+### Chengdu and Chongqing in 8–10 days
+
+**Two bases for pandas, regional food, and a river skyline.** Keep two full days for Chengdu, take a daytime train, then give Chongqing time for its monorail and neighborhoods. Compare a round trip through Chengdu with flying home from Chongqing. [Open the route and compare second bases](docs/destinations/chengdu.md#choose-a-second-base-after-chengdu) · [Chongqing guide](docs/destinations/chongqing.md)
+
 ### Beijing, Xi’an, Chengdu, and Shanghai in 14 days
 
 **Four bases · Three intercity transfers.** Follow a route through imperial landmarks, Qin archaeology, Sichuan parks and food, and the Huangpu waterfront. The case shows what to change if you decide to skip a city. [Open the fourteen-day case](docs/itineraries/two-weeks.md)
@@ -55,6 +59,11 @@
 | --- | --- |
 | [![Canton Tower above the Pearl River with the Guangzhou skyline behind it](assets/destinations/guangzhou.jpg)](docs/destinations/guangzhou.md) | [![Shenzhen Civic Center and the Futian skyline with Ping An Finance Centre](assets/destinations/shenzhen.jpg)](docs/destinations/shenzhen.md) |
 | Cantonese food, historic Liwan, and Pearl River views. [Guangzhou guide](docs/destinations/guangzhou.md) | Futian’s museums and skyline, Nanshan waterfront walks, and onward connections. [Shenzhen guide](docs/destinations/shenzhen.md) |
+
+| Chongqing |
+| --- |
+| <a href="docs/destinations/chongqing.md"><img src="assets/destinations/chongqing.jpg" width="400" alt="Qiansimen Bridge and Hongyadong illuminated along the Jialing River at night"></a> |
+| Steep streets, river skylines, and Chongqing hotpot. [Chongqing guide](docs/destinations/chongqing.md) |
 
 More city guides · [Hangzhou](docs/destinations/hangzhou.md) · [Suzhou](docs/destinations/suzhou.md)
 

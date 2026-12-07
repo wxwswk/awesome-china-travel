@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Chongqing with a credited skyline photo, rail and airport arrivals, interest-based sightseeing, and a two-day plan with rain and queue alternatives. Added an eight-day Chengdu–Chongqing example and a comparison with continuing to Xi’an.
+
 - Expanded the eight city guides with attraction choices by interest, suggested time blocks, realistic pairings, and fallback plans. Used public traveler reports for practical insights and official sources for visit rules.
 
 - Added Guangzhou and Shenzhen photo cards and direct Hangzhou and Suzhou links under Destinations.

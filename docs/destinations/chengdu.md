@@ -59,6 +59,18 @@ These are planning estimates. Add travel and queue time, and leave room for a si
 - **Mapo tofu 麻婆豆腐** often includes minced meat. For a vegetarian meal, ask whether the kitchen can prepare yours without meat or meat stock.
 - **Dan dan noodles 担担面** work as a snack or part of lunch. Chili heat (辣, *là*) and Sichuan pepper's tingle (麻, *má*) are distinct. To ask for neither, show 不要辣椒，也不要花椒. [UNESCO's Chengdu gastronomy profile](https://www.unesco.org/en/creative-cities/chengdu)
 
-Continue to [Xi'an](xian.md) for the Terracotta Warriors, or review the [mainland transport guide](../essentials/transport.md) if you are planning a connection.
+## Choose a second base after Chengdu
+
+For an **8–10 day trip**, keep at least two full days in Chengdu. Use one for the panda base and tea, and the other for a neighborhood and Sichuan food. Allow a separate arrival day, a transfer block, and a departure day before counting time in your second city.
+
+| Choose | What you gain | What to look up on 12306 |
+| --- | --- | --- |
+| **[Chongqing 重庆](chongqing.md)** for skyline photos, street noodles, and hotpot | Budget half a day from hotel to hotel. Some nonstop trains take about an hour, leaving time for an evening in Jiefangbei. Give Chongqing two full days for the riverfront, monorail, and a neighborhood or museum. | Start with **Chengdu East 成都东 → Shapingba 沙坪坝**. Compare **Chongqing North 重庆北** if its arrival time or hotel transfer works better. |
+| **[Xi’an 西安](xian.md)** for the Terracotta Warriors, city wall, and Shaanxi food | Give the transfer most of a day. A direct train can take about four hours before city transfers. Keep two or three full days in Xi’an, including one for the Terracotta Warriors. | Start with **Chengdu East 成都东 → Xi’an North 西安北**. Save the name of the Xi’an hotel and its onward metro or taxi route. |
+| **Stay based in Chengdu** for more food, teahouses, and a day in Dujiangyan | One hotel leaves more time for late arrival, a missed panda slot, or an international flight that leaves from Chengdu. | For a Dujiangyan day trip, check **Xipu 犀浦 → Lidui Park 离堆公园** and the return. |
+
+An **eight-day Chengdu–Chongqing example** starts with arrival on day 1, pandas and tea on day 2, Chengdu food and neighborhoods on day 3, and the train on day 4. Keep days 5–6 for [Chongqing sightseeing](chongqing.md#plan-two-full-days), day 7 for a slower visit or a return to Chengdu, and day 8 for departure. If flying out of Chengdu, book the last night where you can reach your airport in time and check whether the flight leaves from **TFU** or **CTU**. With nine or ten days, add a full day in either base. [Verify entry for your flight route before paying](../essentials/entry.md)
+
+In the [English 12306 timetable](https://www.12306.cn/en/left-ticket.html), look for **Chengdudong**, **Shapingba**, **Chongqingbei**, or **Xianbei**. Open the train details to confirm its stations, running time, and availability for your date. Save the Chinese station names and train number offline, and carry the passport you booked with. [Chengdu–Shapingba rail corridor, in Chinese](https://jtj.cq.gov.cn/sy_240/bmdt/202012/t20201224_8692061.html) · [Chengdu East–Chongqing North timetable notice, in Chinese](https://3g.wuhan.gov.cn/hdjl/rdhy/202610/t20261010_2858772.shtml) · [Chengdu East–Xi’an North service example, in Chinese](https://sc.people.com.cn/n2/2025/0710/c379471-41286485.html) · [Passport rail booking steps](../essentials/transport.md#book-a-china-railway-ticket)
 
 [Fourteen-day route through Chengdu](../itineraries/two-weeks.md) · [Private trip worksheet](../planning/trip-worksheet.md) · [Compare bases](../planning/start-here.md#2-choose-one-base-first)

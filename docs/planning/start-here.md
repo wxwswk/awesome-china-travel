@@ -17,7 +17,7 @@ Count sightseeing days after subtracting the time you need to arrive, depart, an
 | Palaces, hutong lanes, and a Great Wall outing | [Beijing 北京](../destinations/beijing.md) | Give the Great Wall a separate day and check Palace Museum bookings before you set the itinerary. |
 | An urban waterfront and neighborhood walks | [Shanghai 上海](../destinations/shanghai.md) | Use one hotel and build around the neighborhood you want to explore. The city has two airports, so write the airport code next to both flights. |
 | Archaeology and a compact old city | [Xi’an 西安](../destinations/xian.md) | Keep a separate day for the Terracotta Warriors and allow for the trip out of the center. |
-| Pandas, teahouses, and Sichuan food | [Chengdu 成都](../destinations/chengdu.md) | Keep the panda reservation and airport transfer separate from the slower neighborhood day. |
+| Pandas, teahouses, and Sichuan food | [Chengdu 成都](../destinations/chengdu.md) | Keep the panda reservation and airport transfer separate from the slower neighborhood day. With 8–10 days, [compare Chongqing and Xi’an as second bases](../destinations/chengdu.md#choose-a-second-base-after-chengdu). |
 
 Compare a [four-day Shanghai round trip](../itineraries/four-days-shanghai.md), a [seven-day Beijing–Shanghai route](../itineraries/first-week.md), and the [fourteen-day four-city route](../itineraries/two-weeks.md). Shorten a trip by removing a hotel change and its transfer, then recheck entry permission for the revised flights.
 
