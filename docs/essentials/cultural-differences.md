@@ -1,0 +1,61 @@
+# Cultural differences and everyday expectations
+
+Read this before your first trip to mainland China. A busy station, a family meal, and a hotel lobby each have their own routines. The examples compare situations you may know from North America or Europe. Expect variation between cities, venues, and people.
+
+Official guidance checked **7 December 2026**.
+
+[Personal space and public transport](#personal-space-and-public-transport) · [Meals and tipping](#meals-service-and-tipping) · [Everyday logistics](#everyday-logistics) · [Street safety](#street-safety-and-getting-help) · [Cameras and privacy](#public-cameras-privacy-and-photography)
+
+## Personal space and public transport
+
+- **Queues and metro doors.** You may stand closer to other people than you do at home in a crowded station, lift, or attraction queue. Look for floor markings or a ticket-number display, keep your place calmly, and let people exit before you board. Step to the side if you need room or want to wait for a quieter train. Keep your group together before joining the line. Shanghai Metro explicitly asks riders to queue behind the safety line, let others off first, and keep audio quiet. [Shanghai Metro rules, in Chinese](https://jtw.sh.gov.cn/2025ngfxwj/20250122/e42159c205834a66bf05e85a1b91d714.html) · [Traveler accounts of crowds and personal space](https://www.reddit.com/r/travelchina/comments/1qwrpv1/my_experience_traveling_solo_in_china_for_15_days/)
+- **Bag screening.** If you are used to entering the metro through just a fare gate, allow time for a security check at systems such as Shanghai’s. If staff direct you to a scanner, put your bag on the belt and collect it at the other end. Check the operator’s rules for items such as sprays or blades before taking them with you. [Shanghai Metro security FAQ](https://english.shanghai.gov.cn/en-FAQs-TravelinShanghai/20240531/c328df3c38054bdcb66160007eb85b4f.html) · [Buying a metro ticket](transport.md#take-your-first-metro-ride)
+- **Conversations and photos.** A hello and a short request on your phone can be enough. A traveler’s report describes people offering help or striking up a conversation despite the language barrier. You can answer only the questions you are comfortable with, step back if you need space, or politely decline a photo. Ask before taking a close-up portrait, especially of a child. [First-trip account of language and everyday interactions](https://www.reddit.com/r/chinatravel/comments/1yd9qxh/tips_and_observations_from_our_first_trip_to/)
+
+## Meals, service, and tipping
+
+- **Tipping.** If you usually add a gratuity in the U.S. or check for a service charge in London, start by reading the bill in China. For a routine restaurant meal, pay the amount shown. Shanghai’s tourism authority says tips are generally unexpected at restaurants and hotels and that some venues add a service charge. Look for **服务费** and ask for the itemized bill if the charge is unclear. [Shanghai tipping FAQ](https://english.shanghai.gov.cn/en-FAQs-LivinginShanghai/20231214/6e73c9e64a174827beeb9b588af1255d.html) · [U.S. visitor tipping guide](https://www.visittheusa.com/travel-trade/faq/) · [London tipping guide](https://www.visitlondon.com/traveller-information/essential-information/money/tipping)
+- **Organized tours and private transfers.** Ask the operator what the price includes and whether it suggests an optional gratuity. China’s Tourism Law prohibits tour guides and tour leaders from soliciting tips and requires package tour contracts to specify guide service fees. [Tourism Law, Articles 41 and 60, in Chinese](https://whly.hebei.gov.cn/c/2024-04-08/576058.html)
+- **Ordering and service.** Some places use a table QR code and others take orders in person. Ask for a paper menu or staff help if the code or translation gives you trouble. Raise your hand or say **您好** to get a server’s attention, and ask for the bill with **买单**. If your group wants separate bills, ask before ordering. A report from Beijing, Xi’an, and Shanghai describes both app ordering and card-payment hiccups. [English traveler trip report](https://www.reddit.com/r/travelchina/comments/1u49pjy/trip_report_beijing_xian_shanghai_may_2026/) · [Paying at a merchant](money-connectivity.md#pay-at-a-merchant)
+- **Shared dishes and hospitality.** At a shared meal, use the serving chopsticks or spoon when provided. Ask for **公筷** if you need serving chopsticks. At a hosted meal, let the host indicate where to sit. If a toast or dish comes around, a polite “no, thank you” is enough when you want to decline. For a dietary restriction, show the exact ingredient in Chinese and ask staff to confirm the preparation before ordering. [Shanghai guide to table etiquette](https://english.shanghai.gov.cn/en-LearnChinese/20240910/e8fe407acb494a41a5836f606eedf44b.html) · [Dietary phrases](travel-card.md#checking-in-and-paying)
+
+## Everyday logistics
+
+| Situation | What to expect and how to prepare |
+| --- | --- |
+| **Restrooms** | You may find a squat toilet, a seated toilet, or both in the same facility. Carry tissues. If you need a seated or accessible stall, ask staff before a long outing and check signs for **无障碍卫生间**. [Beijing public restroom guidance](https://english.beijing.gov.cn/contactus/faqs/list/202006/t20200627_1932963.html) |
+| **Drinking water** | Use sealed bottled water or water confirmed safe to drink. The U.S. CDC advises travelers against drinking untreated tap water in China. Ask for **常温瓶装水** if you want room-temperature bottled water. [CDC advice for travelers to China](https://wwwnc.cdc.gov/travel/destinations/traveler/none/china/) |
+| **Smoking** | Follow local signs and ask for a non-smoking hotel room when booking if smoke is a concern. Rules are local. Shanghai prohibits smoking in indoor public places and on public transport. [Shanghai smoking rules](https://english.shanghai.gov.cn/en-LocalRules/20240913/d431a7d33fad4a3cbaaadda8abb273e1.html) |
+| **Language and phone use** | Keep your hotel name, street address, and destination entrances in Chinese, with screenshots you can open offline. Translate one short question at a time. Carry a backup way to pay when a QR code fails. [Offline maps and translation](money-connectivity.md#make-a-map-and-translation-backup) · [Arrival checklist](first-24-hours.md) |
+| **Holidays and pace** | Check the Chinese holiday calendar when choosing travel dates. If crowds tire you out, try an off-peak metro trip and book an early session at your busiest attraction. Keep one quieter stop in the same area if you need a break. [Holiday and venue resources](../resources.md#holidays-and-attraction-booking) |
+
+## Street safety and getting help
+
+- **Crossings and e-bikes.** Use marked crossings. Even with a walk signal, look both ways and check for turning cars and people on e-bikes, including where you cross a bike lane. Wait until traffic yields before stepping out. Keep children beside you near the curb. [China’s Road Traffic Safety Law, Article 47, in Chinese](https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/bgt/art/2023/art_79dc72ea621f4a9b8adec327abf5d0e1.html) · [Beijing e-bike guidance](https://english.beijing.gov.cn/latest/news/202512/t20251210_4332155.html)
+- **Theft, fares, and unsolicited offers.** The UK travel advisory describes serious crime against foreign nationals as relatively rare. It still advises watching your belongings in busy places and flags unsolicited tea-tasting or massage invitations that may lead to inflated bills. Keep valuables close in crowded places, check the price before accepting an offer, and use an official taxi queue or a booked car whose plate matches the app. [UK safety advice](https://www.gov.uk/foreign-travel-advice/china/safety-and-security) · [Australian travel advice](https://www.smartraveller.gov.au/destinations/asia/china) · [How to find your booked ride](transport.md#book-and-find-a-didi)
+- **If you need help.** Go to a staffed station desk, hotel front desk, or attraction service counter. In mainland China, call **110** for police, **119** for fire, or **120** for an ambulance. If you cannot make a voice call, show staff your location and the phrase you need. Before departure, check the current advisory from your own government for legal, consular, and regional risks that apply to you. [Emergency numbers and phrases](travel-card.md#getting-emergency-help-in-mainland-china) · [U.S. travel advisory](https://travel.state.gov/en/international-travel/travel-advisories/china.html)
+
+## Public cameras, privacy, and photography
+
+**Expect cameras in shared spaces.** City roads, squares, visitor sites, and transport hubs are among the places covered by China’s public-safety video rules. The rules require a public-safety purpose and prominent signs at covered installations. Footage may help staff or police reconstruct an incident. If you report a theft or injury, give staff the time and exact location and ask whether they can preserve relevant footage. Access is governed by the operator and legal procedures. For a late trip, choose a route based on lighting, street activity, and the transport still running. [State Council regulation, Articles 7–9, 13 and 20–21, in Chinese](https://www.mee.gov.cn/zcwj/gwywj/202502/t20250211_1102044.shtml) · [Official English overview](https://english.www.gov.cn/policies/latestreleases/202502/10/content_WS67a9d629c6d0868f4e8ef898.html)
+
+**A private room has different rules.** The national video rules, in force since 1 April 2025, prohibit installation inside hotel or homestay guest rooms, public restrooms, changing and fitting rooms, and other specified private spaces. If you suspect a recording device in your room, move to a staffed area, report it to management and local police, and keep the booking details and room number for the report. [State Council regulation, Article 8, in Chinese](https://www.mee.gov.cn/zcwj/gwywj/202502/t20250211_1102044.shtml)
+
+**Carry your original passport securely.** Staff may need to verify your identity at hotel check-in, while boarding a train, or during a police check. Hotels register foreign guests under accommodation rules. Keep documents in a secure place and use official counters or booking channels when you need to show them. [Accommodation registration](entry.md#7-register-your-accommodation) · [Rail boarding with a passport](transport.md#board-the-train) · [UK advice on personal ID](https://www.gov.uk/foreign-travel-advice/china/safety-and-security)
+
+**Treat digital privacy as its own decision.** A visible camera gives you little information about whether facial recognition is used. If a venue asks for a face scan, ask what verification options are available for that service. Follow separate instructions for border inspection. Foreign travel advisories also discuss monitoring of devices and communications. Before leaving, update your phone, use a screen lock, keep only the sensitive material you need, and review app permissions. Store passport copies and booking confirmations securely. [China’s facial recognition rules, in Chinese](https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm) · [U.S. advisory on privacy and devices](https://travel.state.gov/en/international-travel/travel-advisories/china.html)
+
+**Check before taking photos.** Follow signs and staff directions, especially at border and security checkpoints or near military facilities. Ask permission before photographing police or taking close-up photos of strangers. At museums or temples, check the venue’s photo and flash rules and leave room for people who are worshipping or passing through. [Military installations protection law, in Chinese](https://www.mod.gov.cn/gfbw/qwfb/16127076.html) · [Australian photography guidance](https://www.smartraveller.gov.au/destinations/asia/china)
+
+### Phrases to save
+
+| English | Show this in Chinese |
+| --- | --- |
+| Could I see the itemized bill? | 请给我看一下账单明细。 |
+| Is this the end of the line? | 请问，这是队尾吗？ |
+| Could we have serving chopsticks? | 可以给我们拿一双公筷吗？ |
+| Is there a sit-down toilet? | 请问有坐便器吗？ |
+| Please don’t take my photo. | 请不要拍我，谢谢。 |
+| I think there may be a camera in my room. Could you help me call the police? | 我怀疑房间里有摄像头。可以帮我报警吗？ |
+
+[First 24 hours](first-24-hours.md) · [English–Chinese travel card](travel-card.md) · [Back to the homepage](../../README.md)

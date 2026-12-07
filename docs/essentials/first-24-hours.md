@@ -2,6 +2,8 @@
 
 Follow this sequence for your first arrival in mainland China. Keep a copy offline. Write down your accommodation and transfer details before you fly.
 
+Get familiar with metro queues and screening, tipping, street crossings, and public cameras before your first outing. [Everyday expectations](cultural-differences.md)
+
 ## Before boarding
 
 - Keep your original passport and required visa or other entry documents in your carry-on. Save your onward or return itinerary and any required arrival-card submission. If you plan to use 240-hour transit, tell the airline at check-in and show the confirmed onward ticket. [Compare entry routes](entry.md#1-choose-your-basis-for-entry) · [Transit check-in and arrival process](entry.md#3-240-hour-visa-free-transit)

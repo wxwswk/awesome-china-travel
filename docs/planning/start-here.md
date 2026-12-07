@@ -2,6 +2,8 @@
 
 You can start with the passport you will carry, a rough trip length, and one thing you would like to see. Open the [copyable trip worksheet](trip-worksheet.md) as you go.
 
+Get a feel for everyday travel before you choose your pace. [Cultural differences, safety, and privacy](../essentials/cultural-differences.md)
+
 ## 1. Check your passport before you pick flights
 
 Find out whether your passport type may qualify for a visa waiver, whether you will likely need to apply for a visa, and how much time you should set aside. Check your reason for travel and any waiver dates. Keep a simple round trip and an open-jaw trip on your shortlist if both suit you. An open-jaw trip lands in one city and flies home from another.

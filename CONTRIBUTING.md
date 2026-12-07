@@ -4,6 +4,8 @@
 
 Write all public-facing material in English for travelers visiting mainland China on a foreign passport. Assume the reader cannot read Chinese and may be visiting for the first time. Keep Chinese names, exact interface labels, and phrases to show locally where they help someone find, book, or ask for something. When an official source is available only in Chinese, explain the steps the reader needs in English.
 
+For advice on etiquette and cultural expectations, describe the setting where a traveler may encounter a custom. Use traveler accounts for concrete experiences and official sources for safety, privacy, and venue rules.
+
 ## Correct a travel detail
 
 Open an issue with the page link, the claim that needs attention, and the date you observed the change. Include the official notice or booking page when available. If you report a booking problem, include only the information needed to reproduce it, such as the language setting and passport category. Remove passport numbers, confirmation codes, contact details, and barcodes from public posts.

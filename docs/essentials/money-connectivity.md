@@ -13,6 +13,8 @@ If a card won’t link, check whether the issuer needs you to approve the reques
 
 ## Pay at a merchant
 
+Check the restaurant bill for a service charge and ask about the total if you are unsure what is included. [Meals and tipping](cultural-differences.md#meals-service-and-tipping)
+
 At your first staffed checkout, try a small purchase, such as a bottle of water. Check the merchant, amount in RMB, and selected card before confirming. Keep the success screen handy until the cashier confirms they received the payment. [Shanghai mobile payments guide](https://english.shanghai.gov.cn/en-Individuals-BankingandPayments-Payments/20260920/4fc94c2f0e6b47e7939969415e5feb04.html) · [Payment buttons and screenshots](https://english.shanghai.gov.cn/en-BankingServices/20231215/fe3a293d065f40e0a7f740aa88edb050.html)
 
 | At checkout | What to do |

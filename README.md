@@ -2,7 +2,7 @@
 
 **English-language routes, destination guides, and official resources for visiting mainland China on a foreign passport.**
 
-[Start here](#start-here) · [Trip cases](#trip-cases) · [Destinations](#destinations) · [Travel resources](#travel-resources) · [Contribute](#contribute)
+[Start here](#start-here) · [Cultural differences](docs/essentials/cultural-differences.md) · [Trip cases](#trip-cases) · [Destinations](#destinations) · [Travel resources](#travel-resources) · [Contribute](#contribute)
 
 ## Start here
 
@@ -12,6 +12,10 @@
 | **I’m comparing flights** | [Check visas and visa-free entry](docs/essentials/entry.md) for each passport and route. See how to count the stay, what to show at check-in, and where to go on arrival. |
 | **I want an itinerary I can adapt** | [Choose a trip case](#trip-cases), then copy the [private booking and budget worksheet](docs/planning/trip-worksheet.md). |
 | **I’m flying soon** | [Set up payment and mobile data](docs/essentials/money-connectivity.md#set-up-payments-before-departure), then save the [first 24 hours](docs/essentials/first-24-hours.md) and [English–Chinese travel card](docs/essentials/travel-card.md) offline. |
+
+## Cultural differences
+
+Prepare for your first metro ride, meal, and walk. Find out how people share space, when a tip is expected, and what public cameras mean for safety and privacy. [Read the first-visit guide](docs/essentials/cultural-differences.md)
 
 ## Trip cases
 

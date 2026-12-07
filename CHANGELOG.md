@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a homepage section and first-visit guide to cultural differences, including shared space, tipping, everyday safety, and public cameras and privacy.
+
 - Reworked the mainland entry guide with the current 30-day waiver list, separate transit procedures, date examples, and airline and border-counter steps.
 - Expanded first-arrival guidance for setting up Alipay and WeChat Pay, buying subway tickets, and finding a DiDi ride with translated messaging and offline fallbacks.
 - Added a Beijing attraction booking checklist and separate three-day Beijing routes for families with children and adults-only trips.
