@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Published a Luoyang rail stop between Xi’an and Beijing with a credited Longmen Grottoes photo, separate family and adults-only routes, foreign-passport and child admission, and indoor options during the main Luoyang Museum renovation.
+
 - Added a Guangzhou Baiyun Terminal 3 after-midnight walkthrough with the 24-hour staffed desk, foreign-card ATM, Door 75 taxi rank, Tianhe night coach, and hotel pickup and morning metro fallbacks.
 
 - Added a worked family booking calendar for Beijing and Shanghai with the rail sale, both Beijing museum release dates, age-specific passport tickets, and a walk-in fallback when the dinosaur museum rejects an overseas number or fills up.

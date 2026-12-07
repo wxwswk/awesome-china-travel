@@ -19,7 +19,7 @@ Use this index to find a published guide or identify a place to research. Each r
 | East | Fujian 福建 | Fuzhou 福州, Xiamen 厦门, Quanzhou 泉州 |
 | East | Jiangxi 江西 | Nanchang 南昌, Jingdezhen 景德镇 |
 | East | Shandong 山东 | Qingdao 青岛, Jinan 济南, Qufu 曲阜 |
-| Central | Henan 河南 | Luoyang 洛阳, Zhengzhou 郑州, Kaifeng 开封 |
+| Central | Henan 河南 | [Luoyang 洛阳](luoyang.md), Zhengzhou 郑州, Kaifeng 开封 |
 | Central | Hubei 湖北 | [Wuhan 武汉](wuhan.md), Yichang 宜昌 |
 | Central | Hunan 湖南 | Changsha 长沙, Zhangjiajie 张家界 |
 | South | Guangdong 广东 | [Guangzhou 广州](guangzhou.md), [Shenzhen 深圳](shenzhen.md), Chaozhou 潮州 |

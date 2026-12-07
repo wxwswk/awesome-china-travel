@@ -49,6 +49,10 @@ Times are planning estimates for each stop. Allow separate time for Lintong tran
 - **Wide belt noodles 油泼扯面** are an easy lunch order. Ask for 少辣 for less chili and confirm broth and toppings if you have dietary restrictions.
 - **Meat-filled flatbread 肉夹馍** comes with different meats. Ask for the specific filling, and if you require halal food, look for 清真 and ask the restaurant to confirm. [China Cultural Centre's Xi'an food and heritage guide](https://www.chinaculturalcentre.my/wp-content/uploads/2021/08/xian_downloadpdf_en.pdf)
 
+## Continue from Xi’an
+
 Continue to [Chengdu](chengdu.md) for Sichuan cuisine and pandas or to [Beijing](beijing.md) for the Ming and Qing imperial capital.
+
+If you have two sightseeing days between Xi’an and Beijing, [stop in Luoyang for Longmen’s cliff carvings, canal history, or tomb murals](luoyang.md). Book both rail legs and check the child and passport rules before choosing your museum day.
 
 [Fourteen-day route through Xi’an](../itineraries/two-weeks.md) · [Private trip worksheet](../planning/trip-worksheet.md) · [Compare bases](../planning/start-here.md#2-choose-one-base-first)

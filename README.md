@@ -39,6 +39,10 @@ Prepare for crowded metro gates, a different tipping routine, and cameras in pub
 
 **Four bases · Three intercity transfers.** Follow a route through imperial landmarks, Qin archaeology, Sichuan parks and food, and the Huangpu waterfront. The case shows what to change if you decide to skip a city. [Open the fourteen-day case](docs/itineraries/two-weeks.md)
 
+### Luoyang between Xi’an and Beijing
+
+**Three nights for two full sightseeing days.** See Longmen’s Buddhist cliff carvings, then choose historic canal boats with children or tomb murals and the palace gate. Check both trains and book the indoor visit separately. [Compare the two routes](docs/destinations/luoyang.md#plan-two-full-days) · [Find the exact rail stations](docs/destinations/luoyang.md#book-the-two-rail-legs)
+
 ### Hangzhou or Suzhou from Shanghai
 
 **One day or one night away.** Compare West Lake and Lingyin with Suzhou’s gardens and canals. Check your stations and book a timed visit that fits your trains. [Compare the side trips](docs/itineraries/shanghai-side-trips.md) · [Hangzhou guide](docs/destinations/hangzhou.md) · [Suzhou guide](docs/destinations/suzhou.md)
@@ -166,9 +170,20 @@ Prepare for crowded metro gates, a different tipping routine, and cameras in pub
       Yangtze views, Hubei bronzes, and lakeside walks.
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      <a href="docs/destinations/luoyang.md"><strong>Luoyang</strong><br>
+      <img src="assets/destinations/luoyang.jpg" width="400" alt="The seated Vairocana Buddha and attendant figures carved from limestone at Longmen’s Fengxian Temple"></a><br>
+      Buddhist grottoes, canal boats, and tomb murals.
+    </td>
+    <td valign="top">
+      <p><a href="docs/destinations/hangzhou.md"><strong>Hangzhou</strong></a><br>
+      West Lake, temples, and Longjing tea.</p>
+      <p><a href="docs/destinations/suzhou.md"><strong>Suzhou</strong></a><br>
+      Classical gardens, old canals, and silk.</p>
+    </td>
+  </tr>
 </table>
-
-More city guides · [Hangzhou for West Lake, temples, and Longjing tea](docs/destinations/hangzhou.md) · [Suzhou for gardens, canals, and silk](docs/destinations/suzhou.md)
 
 [Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
 
