@@ -50,8 +50,12 @@ For allergies, prepare your exact ingredient names in Chinese and carry your usu
 | Excuse me, may I pass? | 不好意思，借过一下。 |
 | Could I order from a paper menu? | 请问可以用纸质菜单点菜吗？ |
 | Could we have serving chopsticks? | 可以给我们拿一双公筷吗？ |
+| Can we take the leftovers with us? | 请问剩下的菜可以打包吗？ |
+| Thank you, I don’t drink alcohol. | 谢谢，我不喝酒。 |
+| I’d rather not talk about that. | 不好意思，我不太想聊这个。 |
 | Could I see the itemized bill? | 请给我看一下账单明细。 |
 | Is there a sit-down toilet? | 请问有坐便器吗？ |
+| Could I have a non-smoking room? | 请问可以给我安排一间无烟房吗？ |
 | Please don’t take my photo. | 请不要拍我，谢谢。 |
 | Please don’t photograph or film my child. | 请不要拍摄我的孩子，谢谢。 |
 | Could a staff member check my passport instead of using facial recognition? | 可以请工作人员人工核验我的护照吗？我想用刷脸以外的方式。 |
@@ -68,5 +72,6 @@ Call **110** for police, **119** for fire, or **120** for an ambulance. If you h
 | Please call an ambulance. I am at this location. | 请帮我叫救护车，打120。我在这个位置。 |
 | I got separated from my child. This is where we were last together. Please help me find them. | 我和孩子走散了。这里是我们最后在一起的地方。请帮我找孩子。 |
 | I lost my passport. Could you show me where to report it? | 我的护照丢了。请问我可以去哪里报失？ |
+| Could you notify my embassy or consulate? I would like to speak to a lawyer. | 请问可以通知我的使馆或领事馆吗？我想和律师谈一谈。 |
 
 [Back to the guide](../../README.md) · [Trip worksheet](../planning/trip-worksheet.md)
