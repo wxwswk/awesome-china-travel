@@ -46,11 +46,13 @@ For allergies, prepare your exact ingredient names in Chinese and carry your usu
 | English | Show this in Chinese |
 | --- | --- |
 | Is this the end of the line? | 请问，这是队尾吗？ |
+| Excuse me, may I pass? | 不好意思，借过一下。 |
 | Could I order from a paper menu? | 请问可以用纸质菜单点菜吗？ |
 | Could we have serving chopsticks? | 可以给我们拿一双公筷吗？ |
 | Could I see the itemized bill? | 请给我看一下账单明细。 |
 | Is there a sit-down toilet? | 请问有坐便器吗？ |
 | Please don’t take my photo. | 请不要拍我，谢谢。 |
+| Please don’t photograph or film my child. | 请不要拍摄我的孩子，谢谢。 |
 | Could a staff member check my passport instead of using facial recognition? | 可以请工作人员人工核验我的护照吗？我想用刷脸以外的方式。 |
 | Could you save the camera footage from this time and place? | 可以帮忙保留这个时间、这个地点的监控录像吗？ |
 | I think there may be a camera in my room. Could you help me call the police? | 我怀疑房间里有摄像头。可以帮我报警吗？ |
@@ -63,6 +65,7 @@ Call **110** for police, **119** for fire, or **120** for an ambulance. If you h
 | --- | --- |
 | Please call the police. | 请帮我报警，打110。 |
 | Please call an ambulance. I am at this location. | 请帮我叫救护车，打120。我在这个位置。 |
+| I got separated from my child. This is where we were last together. Please help me find them. | 我和孩子走散了。这里是我们最后在一起的地方。请帮我找孩子。 |
 | I lost my passport. Could you show me where to report it? | 我的护照丢了。请问我可以去哪里报失？ |
 
 [Back to the guide](../../README.md) · [Trip worksheet](../planning/trip-worksheet.md)

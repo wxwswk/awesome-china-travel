@@ -6,6 +6,8 @@ Visitor information checked 7 December 2026.
 
 ## With school-age children
 
+Before your first metro ride, agree where to ask a staff member for help if you get separated. Save the phrases for asking for help or declining a photo of your child. [Crowds and photos with children](../essentials/cultural-differences.md#crowds-and-photos-with-children) · [Offline travel card](../essentials/travel-card.md#everyday-etiquette-and-privacy)
+
 ### Day 1 · Palace courtyards and a quiet afternoon
 
 - **Morning.** Book the Palace Museum 故宫博物院, use the staffed entrance at Meridian Gate 午门 and follow the main courtyards past the Hall of Supreme Harmony toward the Imperial Garden and the north exit, 神武门. Give the children something to look for, such as the rows of creatures on the roofs. Allow about 90 minutes to two hours inside, plus the approach and security checks. [Palace Museum entrance and visitor trails](https://intl.dpm.org.cn/visit.html)

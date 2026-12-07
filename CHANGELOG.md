@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Improved the homepage culture guide with a first-day tipping and safety preview, family crowd and photo guidance, and distinct steps for public CCTV, a suspected hotel-room device, and face scans at check-in.
+
 - Published Shenyang with a credited Imperial Palace photo, a Harbin–Beijing rail connection, passport and child admission steps, and separate family and adults-only plans.
 
 - Added an offline late-arrival route for Shanghai Pudong Terminal 2 with a staffed 24-hour desk, a foreign-card ATM, taxi and night-bus directions, and bilingual hotel-pickup phrases.

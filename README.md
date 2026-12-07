@@ -15,7 +15,7 @@
 
 ## Cultural differences
 
-Know what to expect at a crowded metro gate, when paying for a meal or taxi, and when you see cameras in public spaces. Get practical advice on tipping, street safety, photo consent, and hotel privacy. [Read the first-visit guide](docs/essentials/cultural-differences.md) · [Save the English–Chinese phrases](docs/essentials/travel-card.md#everyday-etiquette-and-privacy)
+Prepare for crowded metro gates, a different tipping routine, and cameras in public spaces. See how to handle a service charge, decline a photo of your child, or ask for a manual passport check. [First-day preview](docs/essentials/cultural-differences.md#picture-your-first-day) · [Cameras and privacy](docs/essentials/cultural-differences.md#public-cameras-privacy-and-photography) · [Offline English–Chinese phrases](docs/essentials/travel-card.md#everyday-etiquette-and-privacy)
 
 ## Trip cases
 

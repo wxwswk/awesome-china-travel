@@ -38,4 +38,6 @@ Save this section and the [airport help phrases](travel-card.md#airport-help-wit
 
 Show your passport at check-in and ask reception to confirm accommodation registration. At a private home or rental, arrange registration with your host within 24 hours of checking in. If the online process fails, complete registration at the local police station within the deadline. The next morning, make a small test purchase with your wallet at a staffed merchant, confirm your booking and exact entrance, and keep your arrival note accessible. [Accommodation registration](entry.md#7-register-your-accommodation) · [First merchant payment](money-connectivity.md#pay-at-a-merchant)
 
+If reception asks for a face scan, you can ask for a manual passport check. [What to ask at reception](cultural-differences.md#passport-checks-and-face-scans) · [Offline phrase to show staff](travel-card.md#everyday-etiquette-and-privacy)
+
 [Start planning](../planning/start-here.md) · [Trip worksheet](../planning/trip-worksheet.md)
