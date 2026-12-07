@@ -21,7 +21,7 @@ Use an existing city page as a model and cover the following for a first-time vi
 
 ## Share a trip case or a resource
 
-Use the [travel case template](docs/project/travel-case-template.md) to propose a route. A case should name its intended traveler, usable sightseeing days, hotel changes, key bookings, and a smaller plan for when something falls through. For a new official resource, include the traveler task it supports, any access or language requirements, and the date you checked it. Submit photo credits with any image you contribute and state the reuse license and any crop or resize. [Photo credit format](assets/destinations/README.md)
+Use the [travel case template](docs/project/travel-case-template.md) to propose a route. A case should name its intended traveler, usable sightseeing days, hotel changes, key bookings, and a smaller plan for when something falls through. For a new official resource, include the traveler task it supports, any access or language requirements, and the date you checked it. For a homepage photo, choose a recognizable landmark, streetscape, or landscape that represents the city. Check that the subject is still easy to see at card size. Credit the photographer, link the license, and note any crop or resize. [Photo credit format](assets/destinations/README.md)
 
 ## Verify and submit
 
