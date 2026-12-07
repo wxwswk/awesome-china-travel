@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Published Wuhan with a credited Yellow Crane Tower photo, separate family and adults-only routes, passport museum booking, and a walk-in rainy-day alternative. Added a Wuhan–Guangzhou example to explain domestic trains under 240-hour visa-free transit.
+
 - Improved the homepage culture guide with a first-day tipping and safety preview, family crowd and photo guidance, and distinct steps for public CCTV, a suspected hotel-room device, and face scans at check-in.
 
 - Published Shenyang with a credited Imperial Palace photo, a Harbin–Beijing rail connection, passport and child admission steps, and separate family and adults-only plans.

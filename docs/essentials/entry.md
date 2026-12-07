@@ -51,7 +51,9 @@ The NIA’s current policy includes ordinary passports from **57 countries** and
 
 For an international-to-domestic flight connection, identify the airport where you clear mainland immigration and apply there before boarding the domestic leg. Check the actual departure port and the allowed area for every stop or side trip. [Worked examples via Beijing and Harbin](../destinations/harbin.md#verify-entry-before-buying-flights)
 
-For a train, identify the official border checkpoint as well as the station where you board. If the international seats have yet to open for sale, keep flights and hotels changeable while you wait or choose a confirmed alternate route. [Worked example via Kunming and the Mohan railway crossing](../destinations/kunming.md#continue-to-laos-by-train)
+For travel **within mainland China**, the NIA allows cross-province trips within the permitted areas. Check the full route for each domestic train, including any intermediate stops or detours. Use the actual international entry and exit ports for the transit application. [NIA cross-province rule](https://en.nia.gov.cn/n147413/c178106/content.html) · [Worked example through Wuhan and Guangzhou](../destinations/wuhan.md#check-entry-before-buying-flights)
+
+For an **international train**, identify the official border checkpoint as well as the station where you board. If the international seats have yet to open for sale, keep flights and hotels changeable while you wait or choose a confirmed alternate route. [Worked example via Kunming and the Mohan railway crossing](../destinations/kunming.md#continue-to-laos-by-train)
 
 ### Apply on arrival and record your deadline
 

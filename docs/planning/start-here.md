@@ -23,6 +23,7 @@ Count sightseeing days after subtracting the time you need to arrive, depart, an
 | Limestone hills, river views, and village walks | [Guilin and Yangshuo 桂林和阳朔](../destinations/guilin-yangshuo.md) | Use central Guilin for a late first night and compare West Street and the Yulong River for lodging. [Four- or five-day countryside route](../itineraries/guilin-yangshuo.md) |
 | A Yunnan city base, an outdoor day, and a possible cross-border train | [Kunming 昆明](../destinations/kunming.md) | Give the Stone Forest a full day. Treat the international rail leg as a separate travel day with its own border checks. |
 | Winter ice sculptures, snow art, and historic streets | [Harbin 哈尔滨](../destinations/harbin.md) | Check the park’s seasonal opening and dated ticket before buying travel. Plan short stretches outdoors and a warm alternative. [Winter dates and booking](../destinations/harbin.md#check-the-season-and-book-ice-and-snow-world) |
+| Yangtze views, ancient bronzes, and a rail stop in central China | [Wuhan 武汉](../destinations/wuhan.md) | Use one hotel and two sightseeing days between trains, with a walk-in indoor option. [Compare the two routes](../destinations/wuhan.md#plan-two-full-days) |
 
 Compare a [four-day Shanghai round trip](../itineraries/four-days-shanghai.md), a [seven-day Beijing–Shanghai route](../itineraries/first-week.md), and the [fourteen-day four-city route](../itineraries/two-weeks.md). Shorten a trip by removing a hotel change and its transfer, then recheck entry permission for the revised flights.
 

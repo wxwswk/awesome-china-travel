@@ -67,6 +67,10 @@ Prepare for crowded metro gates, a different tipping routine, and cameras in pub
 
 **One overnight stop or two full sightseeing days.** Book the two rail legs separately. Choose the former Qing palace and a hands-on science museum with children, or spend longer on architecture and regional collections. [Compare the two routes](docs/destinations/shenyang.md#plan-your-time-in-shenyang) · [Book the palace with a passport](docs/destinations/shenyang.md#book-shenyang-imperial-palace)
 
+### Wuhan between Beijing and Guangzhou
+
+**Three nights for two sightseeing days on the Yangtze.** See Yellow Crane Tower, then choose fossils with children or spend longer on ancient bronzes and East Lake. Check the exact rail stations and the Hubei Provincial Museum’s passport reservation before setting dates. [Compare the two routes](docs/destinations/wuhan.md#plan-two-full-days) · [Wuhan–Guangzhou visa-free transit example](docs/destinations/wuhan.md#check-entry-before-buying-flights)
+
 ### Guangzhou in 4 days
 
 **One base in southern China.** Explore Cantonese food and historic Liwan, then visit the Pearl River waterfront. The guide covers airport terminals, passport reservations and how to start planning a Hong Kong or Macao connection. [Open the four-day Guangzhou stay](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay)
@@ -157,13 +161,14 @@ Prepare for crowded metro gates, a different tipping routine, and cameras in pub
       Qing halls, old streets, and museums.
     </td>
     <td valign="top">
-      <p><a href="docs/destinations/hangzhou.md"><strong>Hangzhou</strong></a><br>
-      West Lake, temples, and Longjing tea.</p>
-      <p><a href="docs/destinations/suzhou.md"><strong>Suzhou</strong></a><br>
-      Classical gardens, old canals, and silk.</p>
+      <a href="docs/destinations/wuhan.md"><strong>Wuhan</strong><br>
+      <img src="assets/destinations/wuhan.jpg" width="400" alt="The golden roofs of Yellow Crane Tower rising above green trees in Wuhan"></a><br>
+      Yangtze views, Hubei bronzes, and lakeside walks.
     </td>
   </tr>
 </table>
+
+More city guides · [Hangzhou for West Lake, temples, and Longjing tea](docs/destinations/hangzhou.md) · [Suzhou for gardens, canals, and silk](docs/destinations/suzhou.md)
 
 [Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
 
