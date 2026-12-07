@@ -51,7 +51,7 @@ Allow the time below for each visit, plus transfers and queues. For one sightsee
 - For a land crossing, look up the exact control point and the transport on both sides. The Lo Wu and Lok Ma Chau Spur Line crossings connect to Hong Kong’s East Rail Line. Save the control point’s hours and stop name rather than relying on the last connection. [Hong Kong crossing hours](https://www.immd.gov.hk/eng/contactus/control_points.html) · [Transport to land crossings](https://www.td.gov.hk/en/transport_in_hong_kong/land_based_cross_boundary_transport/index.html)
 - For Macao by ferry, check sailings from **Shekou Cruise Homeport 蛇口邮轮母港** and the exact arrival pier. Check your date in the operator’s WeChat channel 招商蛇口邮轮母港 before heading to the port. Keep a buffer for weather disruptions. If a sailing is cancelled, compare a later confirmed departure or a route via Zhuhai that still fits your entry permissions. [Shekou ferry terminal](https://www.sz.gov.cn/en_szgov/life/transport/shekou/content/post_7381218.html) · [Macao ferry routes](https://www.macaotourism.gov.mo/en/travelessential/before-you-travel/travelling-to-macao?tab=by-sea) · [Shekou ticket channels](https://jtys.sz.gov.cn/ydmh/ywzsk/bsl/gksy_277/content/post_12116848.html)
 
-Check entry for your passport at each border, including your basis for mainland re-entry if you return. [Foreign-passport entry and crossings](../essentials/entry.md)
+Check entry for your passport at each border, including your basis for mainland re-entry if you return. [West Kowloon booking and mainland re-entry example](../itineraries/guangzhou-shenzhen.md#use-visa-free-transit-by-train-to-hong-kong) · [Foreign-passport entry and crossings](../essentials/entry.md)
 
 ## At the table
 

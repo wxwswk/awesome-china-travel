@@ -53,7 +53,7 @@ For an international-to-domestic flight connection, identify the airport where y
 
 For travel **within mainland China**, the NIA allows cross-province trips within the permitted areas. Check the full route for each domestic train, including any intermediate stops or detours. Use the actual international entry and exit ports for the transit application. [NIA cross-province rule](https://en.nia.gov.cn/n147413/c178106/content.html) · [Worked example through Wuhan and Guangzhou](../destinations/wuhan.md#check-entry-before-buying-flights)
 
-For an **international train**, identify the official border checkpoint as well as the station where you board. If the international seats have yet to open for sale, keep flights and hotels changeable while you wait or choose a confirmed alternate route. [Worked example via Kunming and the Mohan railway crossing](../destinations/kunming.md#continue-to-laos-by-train)
+For an **international train**, identify the official border checkpoint as well as the station where you board. If the international seats have yet to open for sale, keep flights and hotels changeable while you wait or choose a confirmed alternate route. [Guangzhou and Shenzhen to Hong Kong via West Kowloon](../itineraries/guangzhou-shenzhen.md#use-visa-free-transit-by-train-to-hong-kong) · [Kunming to Laos via the Mohan railway crossing](../destinations/kunming.md#continue-to-laos-by-train)
 
 ### Apply on arrival and record your deadline
 
