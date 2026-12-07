@@ -51,6 +51,12 @@
 | [![Rows of terracotta figures in Pit 1](assets/destinations/xian.jpg)](docs/destinations/xian.md) | [![Giant panda sitting on a wooden platform at the Chengdu Panda Base](assets/destinations/chengdu.jpg)](docs/destinations/chengdu.md) |
 | Qin archaeology and walks inside the city walls. [Xi’an guide](docs/destinations/xian.md) | Giant pandas, teahouses, and Sichuan food. [Chengdu guide](docs/destinations/chengdu.md) |
 
+| Guangzhou | Shenzhen |
+| --- | --- |
+| Cantonese food, historic Liwan, and Pearl River views. [Guangzhou guide](docs/destinations/guangzhou.md) | Futian’s museums and skyline, Nanshan waterfront walks, and onward connections. [Shenzhen guide](docs/destinations/shenzhen.md) |
+
+More city guides · [Hangzhou](docs/destinations/hangzhou.md) · [Suzhou](docs/destinations/suzhou.md)
+
 [Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
 
 ## Travel resources
