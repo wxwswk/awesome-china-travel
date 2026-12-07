@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+- Added a Guangzhou guide covering airport terminals, old-city and riverfront routes, passport reservations, and onward connections to Hong Kong and Macao.
+- Added a staffed-airport fallback for travelers who arrive late without usable payment or mobile data, including private-host stays.
+
 - Added a Suzhou guide and a Shanghai side-trip comparison, with separate museum and garden reservations and exact rail stations.
 - Clarified when to book rail and Lingyin in the Hangzhou case.
 

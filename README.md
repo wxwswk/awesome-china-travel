@@ -31,6 +31,10 @@
 
 **One day or one night away.** Compare West Lake and Lingyin with Suzhou’s gardens and canals. Check your stations and book a timed visit that fits your trains. [Compare the side trips](docs/itineraries/shanghai-side-trips.md) · [Hangzhou guide](docs/destinations/hangzhou.md) · [Suzhou guide](docs/destinations/suzhou.md)
 
+### Two or three days in Guangzhou
+
+**One base in southern China.** Explore Cantonese food and historic Liwan, then visit the Pearl River waterfront. The guide covers airport terminals, passport reservations and how to start planning a Hong Kong or Macao connection. [Open the Guangzhou guide](docs/destinations/guangzhou.md)
+
 ## Destinations
 
 | Beijing | Shanghai |
