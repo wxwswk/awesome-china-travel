@@ -8,7 +8,7 @@ Visitor information checked 7 December 2026.
 
 | What your ticket says | How to plan it |
 | --- | --- |
-| **PVG**, Pudong International Airport 浦东国际机场 | Metro Line 2 reaches central stops such as People's Square 人民广场. The maglev runs to Longyang Road 龙阳路, where you change for the metro. Compare the whole journey to your hotel, including transfers. |
+| **PVG**, Pudong International Airport 浦东国际机场 | Metro Line 2 reaches central stops such as People's Square 人民广场. The maglev runs to Longyang Road 龙阳路, where you change for the metro. After rail service ends, use the [offline Pudong T2 arrival steps](../essentials/first-24-hours.md#shanghai-pudong-t2-after-midnight) to find staffed help and choose a ride. |
 | **SHA**, Hongqiao International Airport 虹桥国际机场 | Check your terminal and its own metro options. Hongqiao Railway Station is in the same transport hub. Allow walking and rail-security time when connecting. |
 | **Shanghai Hongqiao Railway Station 上海虹桥站**, **Shanghai Railway Station 上海站**, **Shanghai South Railway Station 上海南站**, or **Shanghai Songjiang Railway Station 上海松江站** | Search for the exact station on your railway ticket. Check the trip from your hotel to the rail entrance, especially for an early departure. |
 

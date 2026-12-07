@@ -18,6 +18,16 @@ Save this page offline. Add hotel and emergency-contact details to your personal
 | Where is the ride-hailing pickup point? | 请问网约车上车点在哪里？ |
 | I’m at this terminal, floor, and pickup bay. Please message me. I don’t speak Chinese. | 我在【航站楼／楼层／上车点编号】等您。请发消息，我不会说中文。 |
 
+## Airport help without data
+
+| English | Show this in Chinese |
+| --- | --- |
+| Where is the staffed airport information desk? | 请问，机场人工问讯台在哪里？ |
+| Where can I withdraw RMB with this foreign debit card? | 请问，哪里有可以用这张境外借记卡取人民币的自动取款机？ |
+| Is there a taxi that accepts this physical bank card? | 请问，有可以刷这张实体银行卡的出租车吗？ |
+| Could you help me call this hotel and ask if it can arrange pickup? | 可以帮我打电话给这家酒店，问一下能不能安排接机吗？ |
+| Where should I meet the driver, and how can I pay? | 请问，我在哪里和司机碰面？可以怎么付款？ |
+
 ## Checking in and paying
 
 | English | Show this in Chinese |
