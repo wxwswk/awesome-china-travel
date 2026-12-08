@@ -25,7 +25,7 @@ Use this index to find a published guide or identify a place to research. Each r
 | South | Guangdong 广东 | [Guangzhou 广州](guangzhou.md), [Shenzhen 深圳](shenzhen.md), Chaozhou 潮州 |
 | South | Guangxi 广西 | [Guilin and Yangshuo 桂林和阳朔](guilin-yangshuo.md), Nanning 南宁 |
 | South | Hainan 海南 | Haikou 海口, Sanya 三亚 |
-| Southwest | Chongqing 重庆 | [Chongqing 重庆](chongqing.md), Dazu 大足 |
+| Southwest | Chongqing 重庆 | [Chongqing 重庆](chongqing.md), [Dazu 大足](dazu.md) |
 | Southwest | Sichuan 四川 | [Chengdu 成都](chengdu.md), [Leshan 乐山](leshan.md) |
 | Southwest | Guizhou 贵州 | Guiyang 贵阳, Anshun 安顺 |
 | Southwest | Yunnan 云南 | [Kunming 昆明](kunming.md), [Dali 大理](dali.md), [Lijiang 丽江](lijiang.md) |

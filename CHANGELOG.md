@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Dazu as a day trip from Chongqing, with a credited Baodingshan photo, rail and coach options, passport and child ticket steps, and separate family and adults-only routes.
+
 - Added a Shenzhen Bao’an T3 arrival plan for travelers without data, a wallet, or RMB. It gives the 24-hour help desk, card-compatible ATM options, passport Wi-Fi, and late-night and morning routes to Futian.
 
 - Added a first-outing shortlist with visual cues on the homepage, representative cover photos in all destination guides, and credited photos of Mutianyu, Yu Garden, Guangzhou dim sum, and Dafen’s painting studios.
