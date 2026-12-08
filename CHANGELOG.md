@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a phone-plan comparison, checks for Instagram DMs and other app features, and an airport fallback for travelers whose data works but whose bank verification text never arrives.
+
 - Added a Beijing Daxing arrival walkthrough for travelers without working data, a wallet, or RMB. It gives the 24-hour help desk, ATM, licensed taxi queue, night bus counter, and a morning metro route to Qianmen.
 
 - Broadened the phone setup guide to cover Telegram, WhatsApp, Messenger, Signal, LINE, Instagram, Facebook, and Google services. Added checks for messages, calls, email, and uploads on a traveler’s actual data plan.

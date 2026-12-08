@@ -18,6 +18,8 @@ Get familiar with metro queues and screening, tipping, street crossings, and pub
 2. After baggage, open your saved accommodation address, then switch off Wi-Fi briefly to test the intended cellular line. Check a fresh map search. Use the app you plan to rely on, such as Telegram or WhatsApp, to send a message and confirm that a reply comes through. Test voice or video calls separately if your plans depend on them. [Arrival connection test and fallback](money-connectivity.md#check-your-connection-after-you-land)
 3. Confirm the transfer from your actual terminal and the time of the last connection. For a train that is still running, show the station name at the service counter and buy a single-journey ticket. Beijing and Shanghai Metro also support tap-in and tap-out with eligible cards. If ordering a ride, use the terminal’s designated pickup bay and match the plate before boarding. [Walk-up metro tickets and card gates](transport.md#take-your-first-metro-ride) · [Find your booked ride](transport.md#book-and-find-a-didi)
 
+If mobile data works but the wallet is waiting for a bank text, check your home line and use a confirmed way to pay for the transfer. [Recover a missing bank text](money-connectivity.md#if-data-works-but-your-bank-text-never-arrives)
+
 ## If you land late with no data and your wallet fails
 
 1. If the airport train and connections are still running, show the destination station at the service counter and pay with cash or an accepted physical card. In Beijing, Shanghai, and Guangzhou, the same eligible contactless card may also work at supported metro entry and exit gates. Confirm the destination and last connection with staff. [Metro ticket and card options](transport.md#take-your-first-metro-ride)

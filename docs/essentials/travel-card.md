@@ -26,6 +26,7 @@ Save this page offline. Add hotel and emergency-contact details to your personal
 | Where can I withdraw RMB with this foreign debit card? | 请问，哪里有可以用这张境外借记卡取人民币的自动取款机？ |
 | Is there a taxi that accepts this physical bank card? | 请问，有可以刷这张实体银行卡的出租车吗？ |
 | Could you help me call this hotel and ask if it can arrange pickup? | 可以帮我打电话给这家酒店，问一下能不能安排接机吗？ |
+| Could you help me call this number, including the country code, to let someone know I’ve arrived? | 可以帮我拨打这个号码（包括国家区号），告诉对方我已经到了吗？ |
 | I cannot make calls and have no RMB cash. Could you help me contact my hotel and confirm pickup and payment? | 我的手机打不了电话，我也没有人民币现金。能帮我联系酒店前台，确认能否接机、怎么付款吗？ |
 | Where should I meet the driver, and how can I pay? | 请问，我在哪里和司机碰面？可以怎么付款？ |
 

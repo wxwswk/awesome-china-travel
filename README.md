@@ -15,7 +15,7 @@
 - **Before paying for flights** · [Check how you can enter](docs/essentials/entry.md) with your passport and exact route. Compare tourist visas, visa waivers, and visa-free transit.
 - **If you have no plan yet** · [Start from scratch](docs/planning/start-here.md) and [compare cities by interests and days available](docs/planning/start-here.md#2-choose-one-base-first).
 - **When you’re ready to book** · [Choose a trip case](#trip-cases), then copy the [private booking and budget worksheet](docs/planning/trip-worksheet.md) for tickets and reservations.
-- **Set up your phone before you fly** · [Check Telegram, Instagram, WhatsApp, and other apps](docs/essentials/money-connectivity.md#use-your-usual-apps-in-mainland-china), choose a data plan, and [keep access to bank verification texts](docs/essentials/money-connectivity.md#set-up-data-calls-and-bank-texts-before-departure).
+- **Set up your phone before you fly** · [Check Telegram, Instagram, WhatsApp, and other apps](docs/essentials/money-connectivity.md#use-your-usual-apps-in-mainland-china), [compare roaming and travel eSIMs](docs/essentials/money-connectivity.md#choose-a-plan-for-your-phone), and [keep access to bank verification texts](docs/essentials/money-connectivity.md#set-up-data-calls-and-bank-texts-before-departure).
 - **Prepare to pay and get to your hotel** · [Set up Alipay or WeChat Pay](docs/essentials/money-connectivity.md#set-up-payments-before-departure). Save the [first 24 hours](docs/essentials/first-24-hours.md) and [English–Chinese travel card](docs/essentials/travel-card.md) offline.
 
 ## Cultural differences
