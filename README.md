@@ -33,7 +33,7 @@ Know what to expect at crowded metro gates, at a shared meal, and around cameras
 
 ### Chengdu and Chongqing in 8–10 days
 
-**Two bases for pandas, regional food, and a river skyline.** Keep two full days for Chengdu, take a daytime train, then give Chongqing time for its monorail and neighborhoods. Compare a round trip through Chengdu with flying home from Chongqing. [Open the route and compare second bases](docs/destinations/chengdu.md#choose-a-second-base-after-chengdu) · [Chongqing guide](docs/destinations/chongqing.md)
+**Two bases for pandas, regional food, and a river skyline.** Keep two full days for Chengdu, take a daytime train, then give Chongqing time for its monorail and neighborhoods. Compare a round trip through Chengdu with flying home from Chongqing. [Open the route and compare second bases](docs/destinations/chengdu.md#choose-a-second-base-after-chengdu) · [Panda tickets for families](docs/destinations/chengdu.md#reserve-from-abroad-with-passports) · [Chongqing guide](docs/destinations/chongqing.md)
 
 ### Beijing, Xi’an, Chengdu, and Shanghai in 14 days
 

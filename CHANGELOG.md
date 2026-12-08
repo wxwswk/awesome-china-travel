@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added overseas passport booking, a worked family ticket example, winter sessions, and gate-specific routes for the Chengdu Panda Base. Split the first two days in Chengdu into family and adults-only routes with sold-out and rain options.
+
 - Added a Guangzhou Baiyun to Hong Kong rail example for 240-hour transit. It explains what to book before train sales open, the West Kowloon arrival and departure checkpoints, and which entry checks apply to a later trip back to Shenzhen.
 
 - Expanded the first-trip culture guide with personal boundaries, shared meals, local restroom and smoking guidance, public footage retention, possible border device checks, and additional offline phrases.

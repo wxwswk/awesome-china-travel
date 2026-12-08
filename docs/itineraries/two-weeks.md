@@ -16,7 +16,7 @@ Spend four nights in Beijing, three in Xi’an, three in Chengdu and three in Sh
 | 6 | Xi’an | Give the Terracotta Warriors 兵马俑 and the trip to Lintong 临潼 most of the day. | Decide whether to add Lishan Garden 丽山园 after checking the museum's current site and shuttle information. |
 | 7 | Xi’an | Visit a stretch of the City Wall 西安城墙 and one neighborhood inside the walls. | Use this day to move the Terracotta Warriors reservation. If you want to avoid the wall stairs, plan a street-level walk around the South Gate 南门. |
 | 8 | Chengdu | Take a daytime train and check in. | Take a short walk and try a Sichuan dinner near your hotel. |
-| 9 | Chengdu | Visit the Chengdu Research Base of Giant Panda Breeding 成都大熊猫繁育研究基地 in your booked slot. | Choose a short route through the grounds and leave room for a slow afternoon. |
+| 9 | Chengdu | Visit the Chengdu Research Base of Giant Panda Breeding 成都大熊猫繁育研究基地 in your booked slot. | Confirm each passport ticket and pick a gate before you set out. [Booking, child tickets, and gates](../destinations/chengdu.md#book-the-panda-visit-and-check-the-gates) |
 | 10 | Chengdu | Pair People's Park 人民公园 and a teahouse, or visit the Wuhou Shrine 武侯祠 and nearby Jinli 锦里. | Use this day for the panda base if your day 9 slot is unavailable. |
 | 11 | Shanghai | Fly or take the train to Shanghai. Check in after arrival. | Reserve the whole day for a train. If a flight arrives early, make an evening Bund walk optional. |
 | 12 | Shanghai | Explore Yu Garden 豫园, the Old City and the Bund 外滩. | Spread the garden and the waterfront across two days if you want more time. |
