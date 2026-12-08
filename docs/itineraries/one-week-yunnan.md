@@ -23,12 +23,14 @@ On a **9 December 2026** sample, faster direct services from Kunming took roughl
 
 | Day | Plan | Sleep that night |
 | --- | --- | --- |
-| **1 · Land at 20:30** | Allow time for immigration if arriving from abroad, baggage and the ride into town. Confirm late check-in. Take Line 6 if the airport train and any connecting line still run when you clear arrivals. Otherwise use the airport’s signed taxi queue. Show the Chinese hotel address and confirm payment before boarding. | **Kunming · Night 1** |
+| **1 · Land at 20:30** | Allow time for immigration if arriving from abroad, baggage and the ride into town. Take Line 6 if the airport train and your connection still run. If either train has stopped or your wallet fails, use the [T1 help desk, ATM and taxi directions](../essentials/first-24-hours.md#kunming-changshui-t1-after-midnight). | **Kunming · Night 1** |
 | **2 · Sightsee in Kunming** | Set aside one full day. Keep the activity near Green Lake or make a confirmed museum your main outing. | **Kunming · Night 2** |
 | **3 · Train west** | Take a daytime train to Dali or Lijiang. Check the exact stations and the last ride or walk to your hotel. Leave dinner as the only fixed plan after check-in. | **Dali or Lijiang · Night 3** |
 | **4–5 · Explore one base** | Use two full sightseeing days. Swap the days if weather or tickets change. | **Same hotel · Nights 4–5** |
 | **6 · Return to Kunming** | Take a daytime train early enough to try a later departure if service changes. Continue to your airport-area hotel and reconfirm the morning ride you booked in advance. | **Near KMG · Night 6** |
 | **7 · Fly at 09:00** | Use the confirmed early transfer and go to your operating airline’s check-in area. | **Departure day** |
+
+**If Day 1 slips past midnight**, keep the reservation that began on Day 1. Ask reception to hold that night’s room and confirm the exact branch and late entrance. If you have to wait for the first metro, keep Day 2 to a meal and a short Old Street or Green Lake walk after you rest. That leaves Day 3 for the planned daytime train to Dali or Lijiang and Day 6 for the return. [Kunming’s short outings and indoor alternatives](../destinations/kunming.md#plan-three-full-days)
 
 If the round-trip trains do not fit, keep **one sightseeing base in Kunming**. With all six nights at a central hotel, Days 2–6 give you five full sightseeing days. Confirm an early car from that hotel or leave time to move near the airport on Day 6. [Kunming arrival and sightseeing options](../destinations/kunming.md)
 
