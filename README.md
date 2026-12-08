@@ -1,6 +1,6 @@
 # Awesome China Travel
 
-**An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 19 destination guides, then find the booking steps and local details to make the trip happen.
+**An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 20 destination guides, then find the booking steps and local details to make the trip happen.
 
 [🗺️ Choose a city](#destinations) · [🧭 Compare itineraries](#itineraries) · [🛂 Check entry before paying](docs/essentials/entry.md)
 
@@ -67,6 +67,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 - **[Dazu](docs/destinations/dazu.md)** · Carved cliff reliefs and a reclining Buddha. Keep your Chongqing hotel and [compare a family visit with a longer adults-only day](docs/destinations/dazu.md#plan-a-family-or-adults-only-day).
 - **[Kunming](docs/destinations/kunming.md)** · Green Lake, Yunnan food, and the Stone Forest. [Check the onward train to Laos](docs/destinations/kunming.md#continue-to-laos-by-train) if it is part of your route.
 - **[Dali](docs/destinations/dali.md)** · Erhai lake, Bai heritage, and the Three Pagodas. Choose a base for either a lakeside break or an old-town walk.
+- **[Shaxi](docs/destinations/shaxi.md)** · A Tea Horse Road market square, a stone bridge, and a quiet evening between Dali and Lijiang. Confirm both rides before you stop.
 - **[Lijiang](docs/destinations/lijiang.md)** · Naxi old towns, canals, and mountain views. [Check Jade Dragon Snow Mountain tickets and access](docs/destinations/lijiang.md#book-jade-dragon-snow-mountain) before setting aside the day.
 
 <details>
@@ -116,7 +117,8 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 
 <p>
   <a href="docs/destinations/dazu.md"><img src="assets/destinations/dazu.jpg" width="31%" alt="Reclining Buddha and attendants carved into the cliff at Baodingshan in Dazu"></a>
-  <br><sub>Dazu</sub>
+  <a href="docs/destinations/shaxi.md"><img src="assets/destinations/shaxi.jpg" width="31%" alt="A wooden boat beneath Yujin Bridge’s stone arch in Shaxi"></a>
+  <br><sub>Dazu · Shaxi</sub>
 </p>
 
 [Photographers, original files, and licenses](assets/destinations/README.md)
@@ -155,6 +157,7 @@ Count from the day you land in mainland China through the day you depart. [Compa
 - **From Shanghai** · [Compare Hangzhou and Suzhou](docs/itineraries/shanghai-side-trips.md) for West Lake and temples or classical gardens and canals. [Check venue bookings without a mainland number](docs/itineraries/shanghai-side-trips.md#compare-bookings-without-a-mainland-phone-number).
 - **From Chengdu** · [Choose a day at the Leshan Giant Buddha](docs/destinations/leshan.md), or compare it with [Dujiangyan’s irrigation works and old town](docs/destinations/chengdu.md#plan-two-to-four-days).
 - **From Chongqing** · [Walk past the cliff carvings at Dazu](docs/destinations/dazu.md), with staffed passport tickets, a short family visit, and an optional Beishan stop.
+- **Between Dali and Lijiang** · [Spend one night in Shaxi](docs/destinations/shaxi.md#decide-whether-to-stop) for the Tea Horse Road market and a river walk, or continue by direct train.
 - **Between major cities** · Stop for [Shenyang’s Imperial Palace](docs/destinations/shenyang.md#plan-your-time-in-shenyang) between Harbin and Beijing, [Luoyang’s grottoes](docs/destinations/luoyang.md#book-the-two-rail-legs) between Xi’an and Beijing, or [Wuhan’s museums](docs/destinations/wuhan.md#book-the-two-rail-legs) between Beijing and Guangzhou.
 - **Across a border** · Check the passport and transfer steps for [Hong Kong or Macao from the Pearl River Delta](docs/itineraries/guangzhou-shenzhen.md#choose-the-final-leg) or [Laos by train from Kunming](docs/destinations/kunming.md#continue-to-laos-by-train).
 
