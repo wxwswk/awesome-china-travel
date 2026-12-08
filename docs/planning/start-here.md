@@ -49,6 +49,8 @@ Write down the local dates on each flight, including the date you get home. For 
 
 From one Shanghai hotel, [choose a Suzhou garden or a Nanjing museum and wall day](../itineraries/shanghai-side-trips.md#choose-suzhou-or-nanjing-for-one-day). Check both rail legs and the venue calendar, and keep a rainy Monday in Shanghai.
 
+For four full days with shorter walks and regular seated breaks, [compare one-hotel plans for Shanghai and Guangzhou](../itineraries/shanghai-or-guangzhou-short-walks.md) before choosing flights and a hotel.
+
 For two cities, try laying out the [Beijing–Shanghai itinerary](../itineraries/first-week.md#day-by-day) from the date you actually land. It needs **seven days in China**, including the transfer. If your flights give you six, either drop one sightseeing day or choose one base. Before paying, verify the revised flights against your [passport and entry rules](../essentials/entry.md). For 240-hour transit, changing a flight can change the last region before mainland entry or the first one after mainland departure. [Compare route structures](../essentials/entry.md#3-240-hour-visa-free-transit)
 
 ### Compare Yangshuo and Yunnan

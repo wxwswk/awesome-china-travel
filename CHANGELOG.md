@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a five-night Shanghai or Guangzhou comparison for travelers who need shorter walks and seated breaks, with separate family and adult plans, museum entrances, and a Wednesday rain alternative.
+
 - Added a Suzhou-to-Hangzhou rail plan with exact stations, passport and child-seat booking, a sold-out fallback, offline West Lake transfers, and separate family and adults-only transfer days.
 
 - Added a Nanjing Lukou T2 night-arrival route to Xinjiekou with offline airport help, foreign-card ATMs, the official taxi queue, a conditional coach, public overnight seating, and a morning metro connection.

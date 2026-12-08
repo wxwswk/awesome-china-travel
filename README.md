@@ -151,6 +151,8 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 
 Count from the day you land in mainland China through the day you depart. [Plan one calendar week including flights](docs/planning/start-here.md#if-you-have-one-calendar-week) · [Compare Yangshuo and Yunnan for river walks and old towns](docs/planning/start-here.md#compare-yangshuo-and-yunnan) · [Compare Harbin and Guangzhou for four full winter days](docs/planning/start-here.md#choose-a-winter-base-for-four-full-days)
 
+🪑 **Need shorter walks and regular seated breaks?** [Compare five-night stays in Shanghai and Guangzhou](docs/itineraries/shanghai-or-guangzhou-short-walks.md) by hotel location, museum entry, skyline walks, and rain alternatives.
+
 🏮 **Traveling during the 5–13 February 2027 holiday?** [Compare one-hotel plans for Spring Festival in Guangzhou and Shanghai](docs/itineraries/spring-festival-2027.md).
 
 🚉 **Traveling during the 1–5 May 2027 holiday?** [Plan five full days from one Shanghai hotel](docs/itineraries/may-day-2027-shanghai.md) with a family route, an adults-only route, and one optional rail day.

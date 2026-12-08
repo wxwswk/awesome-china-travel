@@ -64,6 +64,8 @@ Times are planning estimates for each stop, before transfers and queues. A famil
 
 ### When you need to change the plan
 
+For a five-night stay with regular seated breaks, [plan a short Bund outing and a walk-in museum day](../itineraries/shanghai-or-guangzhou-short-walks.md#four-days-in-shanghai).
+
 - **Rain or a Tuesday closure at Museum East.** On Tuesday through Sunday, try the walk-in Shanghai History Museum 上海市历史博物馆 at 325 West Nanjing Road. Choose its Modern Shanghai display and lunch nearby. On Mondays, Museum East is generally open and both People's Square museums usually close. Check holiday notices. [Shanghai History Museum hours and walk-in guidance](https://www.meet-in-shanghai.net/en/news/hai-guide-walk-in-and-explore-shanghais-museums-without-reservations-616746/) · [Shanghai Museum branch calendar](https://www.shanghaimuseum.cn/mu/frontend/pg/m/en/visit)
 - **Less walking in Pudong.** Use a street-level drop-off near Museum East's Dingxiang Road entrance. Ask the staff for the accessible route to one gallery and take a break in the first-floor café. The museum lists lifts and loan wheelchairs. Keep a brief ground-level visit to 陆家嘴滨江大道 for later if conditions suit. [Museum East facilities and floor plan](https://www.shanghaimuseum.cn/mu/frontend/pg/m/en/service/visit-east)
 
