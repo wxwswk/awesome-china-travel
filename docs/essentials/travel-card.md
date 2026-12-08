@@ -38,6 +38,7 @@ Save this page offline. Add hotel and emergency-contact details to your personal
 | Can I pay in cash or with this foreign bank card? | 可以付现金，或者刷这张境外银行卡吗？ |
 | Could you tell me the total in yuan? | 请问一共多少人民币？ |
 | Does this dish contain ____? Can you ask the kitchen? | 这道菜里有____吗？可以帮我问一下厨房吗？ |
+| Could you check if this contains meat stock, lard, or oyster sauce? | 请帮我问一下厨房，这道菜里有没有肉汤、猪油或蚝油？ |
 | I have a serious allergy to ____. Is there a risk of cross-contact in the kitchen? | 我对____严重过敏。厨房里会不会有交叉接触？ |
 
 For allergies, prepare your exact ingredient names in Chinese and carry your usual medical plan. If staff cannot confirm the ingredients or preparation, choose a different meal.
@@ -53,6 +54,11 @@ For allergies, prepare your exact ingredient names in Chinese and carry your usu
 | Can we take the leftovers with us? | 请问剩下的菜可以打包吗？ |
 | Thank you, I don’t drink alcohol. | 谢谢，我不喝酒。 |
 | I’d rather not talk about that. | 不好意思，我不太想聊这个。 |
+| Is the price per 500 grams, per kilogram, or per item? | 请问，这是按斤、按公斤，还是按件算？ |
+| Is there any room on the price? | 请问，这个价格还能商量吗？ |
+| May visitors go in here, or should we wait outside? | 请问游客可以进去参观吗？还是要在外面等？ |
+| Are you open on [date]? Do we need to reserve a table? | 请问【日期】营业吗？要提前订位吗？ |
+| What time is the last seating? | 请问最晚几点可以入座？ |
 | Could I see the itemized bill? | 请给我看一下账单明细。 |
 | Is there a sit-down toilet? | 请问有坐便器吗？ |
 | Could I have a non-smoking room? | 请问可以给我安排一间无烟房吗？ |

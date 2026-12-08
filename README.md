@@ -19,7 +19,7 @@
 
 ## Cultural differences
 
-The [culture guide](docs/essentials/cultural-differences.md) prepares you for queues and personal space, shared meals and tipping, street safety, and cameras in public spaces. [Picture your first day](docs/essentials/cultural-differences.md#picture-your-first-day) · [Street safety](docs/essentials/cultural-differences.md#street-safety-and-getting-help) · [Cameras and privacy](docs/essentials/cultural-differences.md#public-cameras-privacy-and-photography) · [Phrases to save offline](docs/essentials/travel-card.md#everyday-etiquette-and-privacy)
+The [culture guide](docs/essentials/cultural-differences.md) covers queues and personal space, tipping, dietary needs, home visits, and places of worship. [Picture your first day](docs/essentials/cultural-differences.md#picture-your-first-day) · [Markets and prices](docs/essentials/cultural-differences.md#markets-and-prices) · [Spring Festival](docs/essentials/cultural-differences.md#travel-during-spring-festival) · [Street safety](docs/essentials/cultural-differences.md#street-safety-and-getting-help) · [Cameras and privacy](docs/essentials/cultural-differences.md#public-cameras-privacy-and-photography) · [Phrases to save offline](docs/essentials/travel-card.md#everyday-etiquette-and-privacy)
 
 ## Trip cases
 
