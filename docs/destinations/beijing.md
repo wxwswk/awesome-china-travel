@@ -12,7 +12,7 @@ Visitor information checked 7 December 2026.
 | **PKX**, Beijing Daxing International Airport 北京大兴国际机场 | The Daxing Airport Express connects with the metro at Caoqiao 草桥. Check whether the service runs through your expected arrival, including time for immigration and bags. |
 | **Beijing South 北京南站**, **Beijing West 北京西站**, **Beijing Station 北京站**, **Beijing North 北京北站**, or **Qinghe 清河站** | Save the exact Chinese station name on your ticket. For a departure, search by that name and look up the rail entrance. |
 
-After a late landing, follow the terminal signs for the official taxi rank and show the driver your hotel's Chinese address. [Beijing airport transport guide](https://english.visitbeijing.com.cn/article/4JapQ3yNnZU) · [Daxing airport guide](https://english.beijing.gov.cn/livinginbeijing/transportation/airport/202005/t20200516_1899220.html) · [Train booking and boarding](../essentials/transport.md)
+After a late landing, follow the terminal signs for the official taxi rank and show the driver your hotel’s Chinese address. At PKX, save the staffed desk, taxi or night bus, and morning metro options in case your wallet or mobile data fails. [Beijing airport transport guide](https://english.visitbeijing.com.cn/article/4JapQ3yNnZU) · [Daxing after midnight](../essentials/first-24-hours.md#beijing-daxing-after-midnight) · [Train booking and boarding](../essentials/transport.md)
 
 - **Dongsi 东四 or Wangfujing 王府井** works for a first stay with food and metro access. Map the walk from your chosen station exit to the hotel door.
 - **Qianmen 前门** puts the southern part of the Central Axis and the older shopping streets within easy reach. For a car transfer, ask the hotel where cars can stop near pedestrian lanes.

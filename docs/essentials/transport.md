@@ -6,7 +6,7 @@ Official sources reviewed on 7 December 2026. Confirm departure times, baggage r
 
 Compare the hotel-to-station trip, security and boarding time, scheduled journey, and final transfer. If you need to connect from an international flight to a separately booked train, allow time for border inspection, baggage, and any transfer across the city. Put the first overnight stop near your arrival airport if a diversion or delay would make your last onward connection hard to replace.
 
-Write each station’s full name in English and Chinese. **Beijing West (北京西站)** and **Beijing South (北京南站)** are different stations. At airports, check the code and terminal as well as the city. **Beijing Capital (PEK, 北京首都国际机场)** and **Beijing Daxing (PKX, 北京大兴国际机场)** are different airports. [Capital Airport transport guide](https://english.beijing.gov.cn/specials/beijingservice/pek/trafficsix/index.html) · [Daxing Airport transport guide](https://english.beijing.gov.cn/specials/beijingservice/pkx/trafficsix/index.html)
+Write each station’s full name in English and Chinese. **Beijing West (北京西站)** and **Beijing South (北京南站)** are different stations. At airports, check the code and terminal as well as the city. **Beijing Capital (PEK, 北京首都国际机场)** and **Beijing Daxing (PKX, 北京大兴国际机场)** are different airports. [Capital Airport transport guide](https://english.beijing.gov.cn/specials/beijingservice/pek/trafficsix/index.html) · [Daxing Airport transport guide](https://english.beijing.gov.cn/specials/beijingservice/pkx/trafficsix/index.html) · [Daxing after midnight](first-24-hours.md#beijing-daxing-after-midnight)
 
 ## Book a China Railway ticket
 

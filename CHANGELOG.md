@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Beijing Daxing arrival walkthrough for travelers without working data, a wallet, or RMB. It gives the 24-hour help desk, ATM, licensed taxi queue, night bus counter, and a morning metro route to Qianmen.
+
 - Broadened the phone setup guide to cover Telegram, WhatsApp, Messenger, Signal, LINE, Instagram, Facebook, and Google services. Added checks for messages, calls, email, and uploads on a traveler’s actual data plan.
 
 - Added a direct phone setup link to Start here. The connectivity guide now covers mainland access to X and YouTube, what to verify about roaming and travel eSIMs, how to keep bank texts on a dual-SIM phone, and how to test the connection on arrival.
