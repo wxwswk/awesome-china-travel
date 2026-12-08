@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Shekou-to-Hong Kong Airport guide comparing the SkyPier ferry and Shenzhen Bay land crossing, with operating-carrier checks, checked baggage and timing for a 16:00 flight.
+
 - Added a Hangzhou Xiaoshan T4 late-arrival plan for West Lake hotels, with a 24-hour ATM, official taxi pickup, a conditional night coach, public overnight seating and the morning metro.
 
 - Expanded Xi’an’s passport booking guide with a January release example for the Shaanxi History Museum, child rules for both museums, separate family and adult two-day plans, and sold-out alternatives.

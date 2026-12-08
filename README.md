@@ -181,7 +181,7 @@ Count from the day you land in mainland China through the day you depart. [Plan 
 - **Between Xi’an and Beijing** · [Stay two nights in Pingyao](docs/destinations/pingyao.md#check-your-mainland-entry-basis-first) for merchant courtyards and an evening inside the walls. Check both rail legs and your mainland entry basis before booking.
 - **Between major cities** · Stop for [Shenyang’s Imperial Palace](docs/destinations/shenyang.md#plan-your-time-in-shenyang) between Harbin and Beijing, [Luoyang’s grottoes](docs/destinations/luoyang.md#book-the-two-rail-legs) between Xi’an and Beijing, or [Wuhan’s museums](docs/destinations/wuhan.md#book-the-two-rail-legs) between Beijing and Guangzhou.
 - **Between Wuhan and Guangzhou** · [Spend two nights in Changsha](docs/destinations/changsha.md#book-both-rail-legs) for Mawangdui’s Han-dynasty collections and a Xiang River walk.
-- **Across a border** · Check the passport and transfer steps for [Hong Kong or Macao from the Pearl River Delta](docs/itineraries/guangzhou-shenzhen.md#choose-the-final-leg) or [Laos by train from Kunming](docs/destinations/kunming.md#continue-to-laos-by-train).
+- **Across a border** · Check the passport and transfer steps for [Hong Kong or Macao from the Pearl River Delta](docs/itineraries/guangzhou-shenzhen.md#choose-the-final-leg), [Hong Kong Airport from Shekou](docs/essentials/shenzhen-to-hong-kong-airport.md), or [Laos by train from Kunming](docs/destinations/kunming.md#continue-to-laos-by-train).
 
 ## Cultural differences
 
