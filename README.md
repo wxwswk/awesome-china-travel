@@ -139,7 +139,7 @@ Count from the day you land in mainland China through the day you depart. [Compa
 
 ### Add a side trip or rail stop
 
-- **From Shanghai** · [Compare Hangzhou and Suzhou](docs/itineraries/shanghai-side-trips.md) for West Lake and temples or classical gardens and canals.
+- **From Shanghai** · [Compare Hangzhou and Suzhou](docs/itineraries/shanghai-side-trips.md) for West Lake and temples or classical gardens and canals. [Check venue bookings without a mainland number](docs/itineraries/shanghai-side-trips.md#compare-bookings-without-a-mainland-phone-number).
 - **From Chengdu** · [Choose a day at the Leshan Giant Buddha](docs/destinations/leshan.md), or compare it with [Dujiangyan’s irrigation works and old town](docs/destinations/chengdu.md#plan-two-to-four-days).
 - **Between major cities** · Stop for [Shenyang’s Imperial Palace](docs/destinations/shenyang.md#plan-your-time-in-shenyang) between Harbin and Beijing, [Luoyang’s grottoes](docs/destinations/luoyang.md#book-the-two-rail-legs) between Xi’an and Beijing, or [Wuhan’s museums](docs/destinations/wuhan.md#book-the-two-rail-legs) between Beijing and Guangzhou.
 - **Across a border** · Check the passport and transfer steps for [Hong Kong or Macao from the Pearl River Delta](docs/itineraries/guangzhou-shenzhen.md#choose-the-final-leg) or [Laos by train from Kunming](docs/destinations/kunming.md#continue-to-laos-by-train).
