@@ -141,6 +141,8 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 
 Count from the day you land in mainland China through the day you depart. [Compare single-city plans if you have one calendar week including flights](docs/planning/start-here.md#if-you-have-one-calendar-week) · [Compare Harbin and Guangzhou for four full winter days](docs/planning/start-here.md#choose-a-winter-base-for-four-full-days)
 
+🏮 **Traveling during the 5–13 February 2027 holiday?** [Compare one-hotel plans for Spring Festival in Guangzhou and Shanghai](docs/itineraries/spring-festival-2027.md).
+
 | Days in China | Route | What you get |
 | --- | --- | --- |
 | **4** | [Shanghai](docs/itineraries/four-days-shanghai.md) | One hotel for the Bund, old city, and a museum or neighborhood. |

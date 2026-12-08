@@ -33,6 +33,8 @@ Compare a [four-day Shanghai round trip](../itineraries/four-days-shanghai.md), 
 
 ### If you have one calendar week
 
+If your trip falls over **5–13 February 2027**, [compare Spring Festival plans for Guangzhou and Shanghai](../itineraries/spring-festival-2027.md) before choosing a base.
+
 Write down the local dates on each flight, including the date you get home. For example, if you leave home **Saturday**, land in mainland China on **Sunday**, and fly out of China on **Friday**, you have **four full sightseeing days, Monday through Thursday**. Keep Sunday and Friday for airport transfers. A hotel change with an intercity train leaves **three full sightseeing days** plus whatever time you have after checking in. If Friday is when you need to be back home, check whether you need to depart China earlier.
 
 | Choose one base for | How to use the full days |

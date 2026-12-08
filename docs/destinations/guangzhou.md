@@ -10,6 +10,8 @@ Share a few baskets of dim sum in Liwan, then walk beneath Enning Road’s arcad
 
 Airport, railway, and visitor booking sources checked on 7 December 2026.
 
+For travel during **5–13 February 2027**, check the lantern show, flower displays, and passport access before fixing your dates. [Spring Festival 2027 plan](../itineraries/spring-festival-2027.md#choose-guangzhou-or-shanghai)
+
 ## Arrive and choose a base
 
 | Arrival | What to check |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a one-hotel Spring Festival 2027 comparison for Guangzhou and Shanghai, with announced festival dates, a free seasonal outing, indoor backups, and separate family and adult plans.
+
 - Added a two-night Changsha stop between Wuhan and Guangzhou, with both train bookings, passport options for Hunan Museum and Orange Isle, a walk-in museum backup, separate day plans for families and adults, and a credited Xiang River photo.
 
 - Added a Beijing Capital T3 after-midnight plan for travelers without data, a working wallet, or RMB. It covers the 24-hour help desk, passport Wi-Fi, foreign-card ATMs, the overnight bus, and the first rail connection to Wangfujing.

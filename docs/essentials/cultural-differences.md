@@ -59,6 +59,8 @@ If someone points a phone at your child and you prefer they stop, step closer to
 - **Confirm the meal you’re counting on.** For New Year’s Eve **除夕**, check the specific branch’s holiday notice or ask your hotel to call. Confirm the date, last seating, whether reservations are required, and whether a holiday menu suits your group. Save a second confirmed option near the hotel, so a change won’t leave you searching with tired children. [Beijing’s restaurant listings from the 2026 holiday](https://english.beijing.gov.cn/latest/news/202602/t20260219_4526516.html) · [Shanghai’s Xuhui District on New Year’s Eve reservations, in Chinese](https://www.xuhui.gov.cn/gzfw-shdt/20251216/567171.html) · [Offline phrase for holiday hours and reservations](travel-card.md#everyday-etiquette-and-privacy)
 - **Break up travel and sightseeing.** Check train availability when sales open and allow extra station time. If you cannot confirm the rail leg, keep the hotel changeable. Pick one confirmed indoor stop or outdoor walk near your hotel for the day you arrive. Use the venue’s notice for the actual date, including Mondays. [Shanghai’s example of Spring Festival rail sales](https://english.shanghai.gov.cn/en-LatestNews/20260119/50214166c9ec4d9492a780526c3a0268.html) · [Train booking with a passport](transport.md#book-a-china-railway-ticket) · [More holiday and venue resources](../resources.md#holidays-and-attraction-booking)
 
+[Compare four full days during Spring Festival 2027 in Guangzhou or Shanghai](../itineraries/spring-festival-2027.md).
+
 ## Everyday logistics
 
 | Situation | What to expect and how to prepare |

@@ -10,6 +10,8 @@ Start by the stone façades of the Bund and look across the Huangpu to Pudong’
 
 Visitor information checked 7 December 2026.
 
+For travel during **5–13 February 2027**, check the Yuyuan Lantern Festival separately from the daytime classical garden. [Spring Festival 2027 plan](../itineraries/spring-festival-2027.md#choose-guangzhou-or-shanghai)
+
 ## Arrive and choose a base
 
 | What your ticket says | How to plan it |
