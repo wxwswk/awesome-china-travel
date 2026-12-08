@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Nanjing’s museum, Ming city wall, and old-city routes with passport and family booking. The Shanghai side-trip comparison now covers Suzhou and Nanjing in one week, corrects the Suzhou Museum booking date, and gives a rainy Monday fallback.
+
 - Added a Shekou-to-Hong Kong Airport guide comparing the SkyPier ferry and Shenzhen Bay land crossing, with operating-carrier checks, checked baggage and timing for a 16:00 flight.
 
 - Added a Hangzhou Xiaoshan T4 late-arrival plan for West Lake hotels, with a 24-hour ATM, official taxi pickup, a conditional night coach, public overnight seating and the morning metro.

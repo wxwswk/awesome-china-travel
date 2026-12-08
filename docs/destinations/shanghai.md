@@ -75,4 +75,4 @@ Times are planning estimates for each stop, before transfers and queues. A famil
 
 Continue to [Beijing](beijing.md) for the imperial capital or read the [money and connectivity guide](../essentials/money-connectivity.md) before setting up local payments and maps.
 
-[Four-day Shanghai case](../itineraries/four-days-shanghai.md) · [Hangzhou and Suzhou side trips](../itineraries/shanghai-side-trips.md) · [Private trip worksheet](../planning/trip-worksheet.md) · [Compare bases](../planning/start-here.md#2-choose-one-base-first)
+[Four-day Shanghai case](../itineraries/four-days-shanghai.md) · [Hangzhou, Suzhou, and Nanjing side trips](../itineraries/shanghai-side-trips.md) · [Private trip worksheet](../planning/trip-worksheet.md) · [Compare bases](../planning/start-here.md#2-choose-one-base-first)

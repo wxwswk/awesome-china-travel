@@ -45,6 +45,8 @@ Write down the local dates on each flight, including the date you get home. For 
 | **Guangzhou for food and architectural detail** | Pair Chen Clan Academy with dim sum in Liwan. On a different day, see the opera house exterior and modern buildings around Huacheng Square. Leave the other days for a slow meal, one old neighborhood, or a rain backup. [Guangzhou’s food and design days](../destinations/guangzhou.md#plan-two-or-three-sightseeing-days) |
 | **Shanghai for waterfront architecture and neighborhood meals** | Give the historic Bund and the Pudong riverfront separate outings. Keep time for lunch and a short street walk in Xuhui or one museum, with a day you can move around. [Shanghai’s two- to four-day plan](../destinations/shanghai.md#plan-two-to-four-days) |
 
+From one Shanghai hotel, [choose a Suzhou garden or a Nanjing museum and wall day](../itineraries/shanghai-side-trips.md#choose-suzhou-or-nanjing-for-one-day). Check both rail legs and the venue calendar, and keep a rainy Monday in Shanghai.
+
 For two cities, try laying out the [Beijing–Shanghai itinerary](../itineraries/first-week.md#day-by-day) from the date you actually land. It needs **seven days in China**, including the transfer. If your flights give you six, either drop one sightseeing day or choose one base. Before paying, verify the revised flights against your [passport and entry rules](../essentials/entry.md). For 240-hour transit, changing a flight can change the last region before mainland entry or the first one after mainland departure. [Compare route structures](../essentials/entry.md#3-240-hour-visa-free-transit)
 
 ### Compare Yangshuo and Yunnan

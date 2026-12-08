@@ -4,7 +4,7 @@ The first release covers four city bases, arrival essentials, and two itinerarie
 
 | Sequence | Destination work | Planning work |
 | --- | --- | --- |
-| 1 | Published [Hangzhou](docs/destinations/hangzhou.md) and [Suzhou](docs/destinations/suzhou.md) | Compare [day trips and overnight stays from Shanghai](docs/itineraries/shanghai-side-trips.md). |
+| 1 | Published [Hangzhou](docs/destinations/hangzhou.md), [Suzhou](docs/destinations/suzhou.md), and [Nanjing](docs/destinations/nanjing.md). | Compare [day trips and overnight stays from Shanghai](docs/itineraries/shanghai-side-trips.md). |
 | 2 | Published [Guangzhou](docs/destinations/guangzhou.md) and [Shenzhen](docs/destinations/shenzhen.md) | [Six days through both cities](docs/itineraries/guangzhou-shenzhen.md) with Hong Kong and Macao transfer options. |
 | 3 | Published [Chongqing](docs/destinations/chongqing.md) and [Guilin and Yangshuo](docs/destinations/guilin-yangshuo.md). | [Compare second bases from Chengdu](docs/destinations/chengdu.md#choose-a-second-base-after-chengdu) or plan [five to seven days in Guilin and Yangshuo](docs/itineraries/guilin-yangshuo.md). |
 | 4 | Published [Kunming](docs/destinations/kunming.md), [Dali](docs/destinations/dali.md), [Lijiang](docs/destinations/lijiang.md), and [Harbin](docs/destinations/harbin.md). | Compare two-day routes in [Dali](docs/destinations/dali.md#plan-two-full-days), [Lijiang](docs/destinations/lijiang.md#plan-two-full-days), and [winter Harbin](docs/destinations/harbin.md#plan-two-full-winter-days), or [check a China–Laos rail connection](docs/destinations/kunming.md#continue-to-laos-by-train). |

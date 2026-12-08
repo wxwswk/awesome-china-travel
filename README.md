@@ -1,6 +1,6 @@
 # Awesome China Travel
 
-**An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 23 destination guides, then find the booking steps and local details to make the trip happen.
+**An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 24 destination guides, then find the booking steps and local details to make the trip happen.
 
 [🗺️ Choose a city](#destinations) · [🧭 Compare itineraries](#itineraries) · [🛂 Check entry before paying](docs/essentials/entry.md)
 
@@ -48,6 +48,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 - **[Shanghai](docs/destinations/shanghai.md)** · The Bund, neighborhood meals, gardens, and museums from one base. Match your flight to the right airport and your museum ticket to the right branch.
 - **[Hangzhou](docs/destinations/hangzhou.md)** · West Lake, hills, and temple courtyards. Choose a lake day or [reserve Lingyin and Feilai Peak](docs/destinations/hangzhou.md#reserve-lingyin-and-feilai-peak-before-traveling-out).
 - **[Suzhou](docs/destinations/suzhou.md)** · Classical gardens, canals, and a museum designed by I. M. Pei. [Choose a garden and book the museum separately](docs/destinations/suzhou.md#book-the-garden-and-museum-separately).
+- **[Nanjing](docs/destinations/nanjing.md)** · Jiangsu archaeology, the Ming city wall, and old Qinhuai lanes. [Reserve Nanjing Museum with passports](docs/destinations/nanjing.md#reserve-nanjing-museum-with-passports) or choose a short wall and lake outing.
 
 ### Central and northwest
 
@@ -174,7 +175,7 @@ Count from the day you land in mainland China through the day you depart. [Plan 
 ### Add a side trip or rail stop
 
 - **From Beijing** · [Spend two nights in Datong](docs/destinations/datong.md#get-there-and-choose-a-base) for the Yungang Grottoes, with direct trains and a short family route.
-- **From Shanghai** · [Compare Hangzhou and Suzhou](docs/itineraries/shanghai-side-trips.md) for West Lake and temples or classical gardens and canals. [Check venue bookings without a mainland number](docs/itineraries/shanghai-side-trips.md#compare-bookings-without-a-mainland-phone-number).
+- **From Shanghai** · [Compare Hangzhou, Suzhou, and Nanjing](docs/itineraries/shanghai-side-trips.md) for West Lake, classical gardens, or archaeology and city walls. [Choose one Jiangsu day with a child](docs/itineraries/shanghai-side-trips.md#choose-suzhou-or-nanjing-for-one-day) and [check bookings without a mainland number](docs/itineraries/shanghai-side-trips.md#compare-bookings-without-a-mainland-phone-number).
 - **From Chengdu** · [Choose a day at the Leshan Giant Buddha](docs/destinations/leshan.md), or compare it with [Dujiangyan’s irrigation works and old town](docs/destinations/chengdu.md#plan-two-to-four-days).
 - **From Chongqing** · [Walk past the cliff carvings at Dazu](docs/destinations/dazu.md), with staffed passport tickets, a short family visit, and an optional Beishan stop.
 - **Between Dali and Lijiang** · [Spend one night in Shaxi](docs/destinations/shaxi.md#decide-whether-to-stop) for the Tea Horse Road market and a river walk, or continue by direct train.

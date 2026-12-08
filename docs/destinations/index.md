@@ -13,7 +13,7 @@ Use this index to find a published guide or identify a place to research. Each r
 | Northeast | Jilin 吉林 | Changchun 长春, Yanji 延吉 |
 | Northeast | Heilongjiang 黑龙江 | [Harbin 哈尔滨](harbin.md) |
 | East | Shanghai 上海 | [Shanghai 上海](shanghai.md) |
-| East | Jiangsu 江苏 | [Suzhou 苏州](suzhou.md), Nanjing 南京, Yangzhou 扬州 |
+| East | Jiangsu 江苏 | [Suzhou 苏州](suzhou.md), [Nanjing 南京](nanjing.md), Yangzhou 扬州 |
 | East | Zhejiang 浙江 | [Hangzhou 杭州](hangzhou.md), Ningbo 宁波, Shaoxing 绍兴 |
 | East | Anhui 安徽 | Huangshan 黄山, Hefei 合肥 |
 | East | Fujian 福建 | Fuzhou 福州, Xiamen 厦门, Quanzhou 泉州 |
