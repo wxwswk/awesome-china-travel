@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Xi’an Xianyang T5 after-midnight arrival plan with staffed help, overseas debit card options, taxi and airport bus locations, and the first metro to Bell Tower.
+
 - Expanded Chengdu Panda Base booking for foreign passports with a January example, separate child admission and bus fares, help when the seller’s student ID terms are unclear, and a bus-first West Gate route.
 
 - Added a Shanghai entry example for Australian and Indonesian passport holders traveling together. It compares a Sydney round trip with a Hong Kong departure, explains mainland connections and permitted side trips, and links the Sydney tourist visa checklist.
