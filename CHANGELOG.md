@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a U.S. passport entry example comparing a Sanya round trip, a Shanghai stop, and a Hong Kong connection on the way to Seoul. It covers the Hainan waiver, 240-hour transit, and the Sanya border steps.
+
 - Added a one-hotel Spring Festival 2027 comparison for Guangzhou and Shanghai, with announced festival dates, a free seasonal outing, indoor backups, and separate family and adult plans.
 
 - Added a two-night Changsha stop between Wuhan and Guangzhou, with both train bookings, passport options for Hunan Museum and Orange Isle, a walk-in museum backup, separate day plans for families and adults, and a credited Xiang River photo.

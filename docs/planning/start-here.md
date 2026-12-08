@@ -10,6 +10,8 @@ Find out whether your passport type may qualify for a visa waiver, whether you w
 
 A visa-free transit plan needs an eligible passport and a qualifying onward route. Check the ports, permitted places, and every flight segment before relying on it. Once you choose specific flights, verify your entry basis again against the exact route and dates before paying for nonrefundable tickets. [Mainland entry decision guide](../essentials/entry.md)
 
+Starting in Hainan? Check the island-only waiver boundary before adding a domestic flight. [Compare Hainan routes with a Shanghai stop](../essentials/hainan-entry.md)
+
 ## 2. Choose one base first
 
 Count sightseeing days after subtracting the time you need to arrive, depart, and move hotels. Pick one base for a short trip. For a longer trip, add another city when it offers something you want to spend a day or two on.
