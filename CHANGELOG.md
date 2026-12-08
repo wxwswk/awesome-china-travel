@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a five-night Xi’an transit example for a U.S. ordinary passport, covering eligible flight segments, the Shaanxi stay area, and a separate Mount Hua day with passport tickets, rail, and cableway checks.
+
 - Added a five-night Shanghai or Guangzhou comparison for travelers who need shorter walks and seated breaks, with separate family and adult plans, museum entrances, and a Wednesday rain alternative.
 
 - Added a Suzhou-to-Hangzhou rail plan with exact stations, passport and child-seat booking, a sold-out fallback, offline West Lake transfers, and separate family and adults-only transfer days.
