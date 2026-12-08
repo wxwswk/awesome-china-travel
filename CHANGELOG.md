@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Chengdu Tianfu T1 arrival plan for travelers without data, a working wallet, or RMB. It covers late check-in, foreign-card ATM and bus ticket options, the overnight bus to Chunxi Road, and a morning metro fallback.
+
 - Expanded the Xi’an guide with Terracotta Warriors passport and child booking steps, checkout help, a gate and transport timing example, one-day routes for families and adults, and a credited photo of a bronze chariot at Lishan Garden.
 
 - Added a 24-hour Shanghai transit comparison for an Indian ordinary passport, with airline and border checks before paying, a temporary permit walkthrough for switching airports, and an overnight ground transfer fallback.

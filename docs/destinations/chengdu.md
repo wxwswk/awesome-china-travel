@@ -12,11 +12,11 @@ Visitor information checked 7 December 2026.
 
 | What your ticket says | How to plan it |
 | --- | --- |
-| **TFU**, Chengdu Tianfu International Airport 成都天府国际机场 | Allow a separate airport transfer before scheduling a city attraction. Metro Line 18 connects the terminals with South Railway Station 火车南站, where you can transfer for downtown. Check the last train against your landing and immigration time. |
+| **TFU**, Chengdu Tianfu International Airport 成都天府国际机场 | Allow a separate airport transfer before scheduling a city attraction. Metro Line 18 connects Terminals 1 and 2 with South Railway Station 火车南站. [Landing at Tianfu T1 after midnight](../essentials/first-24-hours.md#chengdu-tianfu-t1-after-midnight) covers the arrivals ATM, the Chunxi Road bus, and the taxi queue. |
 | **CTU**, Chengdu Shuangliu International Airport 成都双流国际机场 | Metro Line 10 serves both terminals through separate stations. Pick your terminal when setting the route. If you need to go between CTU and TFU, check the current Line 19 service from Shuangliu Airport Terminal 2 East. |
 | **Chengdu East 成都东站**, **Chengdu South 成都南站**, or another station | Save the exact station printed on your ticket. City metro signage often spells out 火车南站 for South or 成都东客站 for East. For an intercity train, follow signs to the railway departure hall. |
 
-[Tianfu Airport rail connections, in Chinese](https://tjxzf.gov.cn/xwzx/bmxx/13248491.html) · [Shuangliu Airport metro directions, in Chinese](https://www.cdairport.com/traffic3.aspx?t=36) · [Train booking and boarding](../essentials/transport.md)
+[Tianfu airport metro station times, in Chinese](https://www.metroman.cn/cities/chengdu/stations/terminal-1-2-of-tianfu-international-airport) · [Shuangliu Airport metro directions, in Chinese](https://www.cdairport.com/traffic3.aspx?t=36) · [Train booking and boarding](../essentials/transport.md)
 
 - **Chunxi Road 春熙路** works for a first stay with central metro access, dining and shops. Look up the vehicle pickup point if your hotel is on a pedestrian street.
 - **Tianfu Square 天府广场 and People's Park 人民公园** suit a short stay with a good mix of tea, city sights and subway access.
