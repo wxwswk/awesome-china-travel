@@ -12,7 +12,7 @@ Airport, rail, and attraction guidance checked on **7 December 2026**. Confirm t
 
 | Arrival | First transfer |
 | --- | --- |
-| **CKG**, Chongqing Jiangbei International Airport 重庆江北国际机场 | Check your terminal on the airline confirmation. From **T3**, take Metro Line 10 toward Lanhualu 兰花路. For Jiefangbei near Xiaoshizi, change to Line 1 at Qixinggang 七星岗 and get off at **Xiaoshizi 小什字**. After the last train, follow the signs to the official taxi pickup and show your hotel’s address. |
+| **CKG**, Chongqing Jiangbei International Airport 重庆江北国际机场 | Check your terminal on the airline confirmation. From **T3**, take Metro Line 10 toward Lanhualu 兰花路. For Jiefangbei near Xiaoshizi, change to Line 1 at Qixinggang 七星岗 and get off at **Xiaoshizi 小什字**. After the last train, use the arrivals help desk if you need cash, a hotel call, or a way to wait for the first train. [T3A after midnight without data or RMB](../essentials/first-24-hours.md#chongqing-jiangbei-t3a-after-midnight) |
 | **Shapingba 沙坪坝**, high-speed rail from Chengdu | Compare this station first if your hotel is on Line 1. Take that line toward the center to **Jiaochangkou 较场口** or **Xiaoshizi 小什字**, whichever suits the hotel. Confirm the railway station in 12306 before paying. |
 | **Chongqing North 重庆北**, another arrival from Chengdu | Metro Line 10 serves both North and South Square. Follow the signs from the railway arrival hall for the square you reach. Use the same Qixinggang transfer for Xiaoshizi. |
 | **Chongqing West 重庆西** or **Chongqing East 重庆东** | These are separate high-speed rail stations. Look up the transfer from the station printed on your ticket and give yourself extra time for a different arrival. |

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Chongqing Jiangbei T3A after-midnight plan with international arrivals help, an overseas-card ATM, a conditional airport bus, a public waiting area, and the first metro to Jiefangbei.
+
 - Added a sold-out train guide using a Beijing–Shanghai family booking. It covers 12306 waitlist verification, prepayment and cutoff, switching before a waitlist issues, and checking every passenger’s seat.
 
 - Added a U.S. passport entry example comparing a Sanya round trip, a Shanghai stop, and a Hong Kong connection on the way to Seoul. It covers the Hainan waiver, 240-hour transit, and the Sanya border steps.
