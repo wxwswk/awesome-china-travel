@@ -46,6 +46,7 @@ The [culture guide](docs/essentials/cultural-differences.md) covers queues and p
 ### Add a side trip or rail stop
 
 - **From Shanghai** · [Hangzhou or Suzhou](docs/itineraries/shanghai-side-trips.md) compares West Lake and temples with gardens and canals for a day trip or overnight.
+- **From Chengdu** · [Leshan Giant Buddha](docs/destinations/leshan.md) compares the cliff walk and river boat, with passport tickets and a shorter family day.
 - **Between Xi’an and Beijing** · [Luoyang](docs/destinations/luoyang.md#plan-two-full-days) pairs Buddhist cliff carvings with canal boats or tomb murals. [Exact rail stations](docs/destinations/luoyang.md#book-the-two-rail-legs)
 - **Between Beijing and Guangzhou** · [Wuhan](docs/destinations/wuhan.md#plan-two-full-days) pairs Yangtze views with fossils or early bronze collections. [Transit example](docs/destinations/wuhan.md#check-entry-before-buying-flights)
 - **In the northeast** · [Harbin in winter](docs/destinations/harbin.md#plan-two-full-winter-days) for ice and snow. [Entry before paying](docs/destinations/harbin.md#verify-entry-before-buying-flights) · [Ice and Snow World tickets](docs/destinations/harbin.md#check-the-season-and-book-ice-and-snow-world). [Shenyang](docs/destinations/shenyang.md#plan-your-time-in-shenyang) fits between Harbin and Beijing. [Imperial Palace tickets](docs/destinations/shenyang.md#book-shenyang-imperial-palace)
@@ -59,7 +60,7 @@ The [culture guide](docs/essentials/cultural-differences.md) covers queues and p
 - **East** · [Shanghai](docs/destinations/shanghai.md) · [Hangzhou](docs/destinations/hangzhou.md) · [Suzhou](docs/destinations/suzhou.md)
 - **Central and northwest** · [Luoyang](docs/destinations/luoyang.md) · [Wuhan](docs/destinations/wuhan.md) · [Xi’an](docs/destinations/xian.md)
 - **South** · [Guangzhou](docs/destinations/guangzhou.md) · [Shenzhen](docs/destinations/shenzhen.md) · [Guilin and Yangshuo](docs/destinations/guilin-yangshuo.md)
-- **Southwest** · [Chengdu](docs/destinations/chengdu.md) · [Chongqing](docs/destinations/chongqing.md) · [Kunming](docs/destinations/kunming.md) · [Dali](docs/destinations/dali.md) · [Lijiang](docs/destinations/lijiang.md)
+- **Southwest** · [Chengdu](docs/destinations/chengdu.md) · [Leshan](docs/destinations/leshan.md) · [Chongqing](docs/destinations/chongqing.md) · [Kunming](docs/destinations/kunming.md) · [Dali](docs/destinations/dali.md) · [Lijiang](docs/destinations/lijiang.md)
 
 <details>
 <summary>Explore the destination photo gallery</summary>
@@ -150,10 +151,15 @@ The [culture guide](docs/essentials/cultural-differences.md) covers queues and p
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center">
+    <td valign="top">
       <a href="docs/destinations/luoyang.md"><strong>Luoyang</strong><br>
       <img src="assets/destinations/luoyang.jpg" width="400" alt="The seated Vairocana Buddha and attendant figures carved from limestone at Longmen’s Fengxian Temple"></a><br>
       Buddhist grottoes, canal boats, and tomb murals.
+    </td>
+    <td valign="top">
+      <a href="docs/destinations/leshan.md"><strong>Leshan</strong><br>
+      <img src="assets/destinations/leshan.jpg" width="400" alt="Leshan Giant Buddha’s head beside a red sandstone cliff"></a><br>
+      A Tang-dynasty cliff carving, river boats, and Sichuan food.
     </td>
   </tr>
 </table>

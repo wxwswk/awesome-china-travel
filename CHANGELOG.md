@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Leshan day trip from Chengdu with separate hill and boat tickets, winter passport and child-fare instructions, family and adults-only routes, and weather fallbacks. Added a credited Giant Buddha photo and the Dujiangyan ticket-counter option for families comparing the two outings.
+
 - Added a phone-plan comparison, checks for Instagram DMs and other app features, and an airport fallback for travelers whose data works but whose bank verification text never arrives.
 
 - Added a Beijing Daxing arrival walkthrough for travelers without working data, a wallet, or RMB. It gives the 24-hour help desk, ATM, licensed taxi queue, night bus counter, and a morning metro route to Qianmen.
