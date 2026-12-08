@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a six-night Shanghai plan for May Day 2027 with separate family and adults-only outings, one optional day trip, child rail and aquarium tickets, and a rain fallback for the holiday Monday.
+
 - Added a Kunming Changshui T1 night-arrival route to Old Street with the 24-hour visitor desk and ATM, the official taxi rank, a conditional coach, and a morning metro fallback. The seven-day Yunnan plan explains how to hold the first hotel night and keep both rail transfers after a flight delay.
 
 - Expanded the Shenzhen Bao’an night-arrival route with help for English-only hotel bookings, night coach payment checks, and staffed metro ticket purchases when a physical card cannot tap at the gate.

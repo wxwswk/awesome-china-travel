@@ -2,6 +2,8 @@
 
 Use this route if you have three nights and want to fly into and out of the same city. The first and last days are for arrival and departure. For entry planning, use both flight segments and any onward connections. A short stay alone does not establish visa-free transit eligibility. [Mainland entry](../essentials/entry.md)
 
+For dates around **1–5 May 2027**, use the [May Day Shanghai plan](may-day-2027-shanghai.md) to check holiday schedules and choose shorter outings.
+
 ## Day by day
 
 | Day | Main plan | Backup |

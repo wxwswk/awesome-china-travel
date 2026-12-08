@@ -152,6 +152,8 @@ Count from the day you land in mainland China through the day you depart. [Plan 
 
 🏮 **Traveling during the 5–13 February 2027 holiday?** [Compare one-hotel plans for Spring Festival in Guangzhou and Shanghai](docs/itineraries/spring-festival-2027.md).
 
+🚉 **Traveling during the 1–5 May 2027 holiday?** [Plan five full days from one Shanghai hotel](docs/itineraries/may-day-2027-shanghai.md) with a family route, an adults-only route, and one optional rail day.
+
 | Days in China | Route | What you get |
 | --- | --- | --- |
 | **4** | [Shanghai](docs/itineraries/four-days-shanghai.md) | One hotel for the Bund, old city, and a museum or neighborhood. |
