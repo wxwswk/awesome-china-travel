@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Expanded Xi’an’s passport booking guide with a January release example for the Shaanxi History Museum, child rules for both museums, separate family and adult two-day plans, and sold-out alternatives.
+
 - Added Shanghai cruise entry examples for U.S. passport holders comparing a Japan round trip with a fly-in and sail-out route to Busan. Includes group filing, onward cruise documents, arrival forms, and Wusongkou transfers.
 
 - Added a nine-day Beijing–Chengdu itinerary with one hotel move, a comparison with adding Xi’an, direct rail and airport choices, and separate family and adults-only days for the Great Wall and pandas.
