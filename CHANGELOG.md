@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Hangzhou Xiaoshan T4 late-arrival plan for West Lake hotels, with a 24-hour ATM, official taxi pickup, a conditional night coach, public overnight seating and the morning metro.
+
 - Expanded Xi’an’s passport booking guide with a January release example for the Shaanxi History Museum, child rules for both museums, separate family and adult two-day plans, and sold-out alternatives.
 
 - Added Shanghai cruise entry examples for U.S. passport holders comparing a Japan round trip with a fly-in and sail-out route to Busan. Includes group filing, onward cruise documents, arrival forms, and Wusongkou transfers.
