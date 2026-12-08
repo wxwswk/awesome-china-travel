@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a nine-day Beijing–Chengdu itinerary with one hotel move, a comparison with adding Xi’an, direct rail and airport choices, and separate family and adults-only days for the Great Wall and pandas.
+
 - Added two nights in Pingyao between Xi’an and Beijing, with separate entry checks, a Taiyuan South train fallback, gate pickups, passport ticket guidance, family and adult plans, and a credited market-street photo.
 
 - Added a Xi’an Xianyang T5 after-midnight arrival plan with staffed help, overseas debit card options, taxi and airport bus locations, and the first metro to Bell Tower.

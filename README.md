@@ -16,7 +16,7 @@
 
 ## Pick a first outing
 
-- 🧱 **[Walk between watchtowers at Mutianyu](docs/itineraries/beijing-with-kids-or-adults.md#adults-only).** Take the cable car for a shorter climb, then give yourself time to stop and look back along the Great Wall.
+- 🧱 **[Walk between watchtowers at Mutianyu](docs/itineraries/beijing-with-kids-or-adults.md#with-school-age-children).** Take the enclosed cable car for a short family outing, or [walk farther along the ridge](docs/itineraries/beijing-with-kids-or-adults.md#adults-only).
 - 🥟 **[Spend a morning over dim sum in Liwan](docs/destinations/guangzhou.md#plan-two-or-three-sightseeing-days).** Share a few baskets and walk the shaded arcades of Enning Road. If you book Chen Clan Academy, look up at its roof figures.
 - 🛶 **[Follow the Yulong River between the hills](docs/destinations/guilin-yangshuo.md#pick-a-yulong-river-raft-or-a-shore-walk).** Take a raft if the route suits your group, or pick a stretch of the shore and stop in a village.
 - 🎨 **[Look into the studio lanes of Dafen](docs/destinations/shenzhen.md#painting-studios-in-longgang).** Walk past the easels and framed canvases, or ask a studio about a painting session.
@@ -160,6 +160,7 @@ Count from the day you land in mainland China through the day you depart. [Plan 
 | **7** | [Beijing and Shanghai](docs/itineraries/first-week.md) | The Palace Museum and Great Wall, then a train to the Shanghai waterfront. |
 | **7** | [Yunnan round trip from Kunming](docs/itineraries/one-week-yunnan.md) | Choose Dali’s lake paths or Lijiang’s old towns, with six hotel nights and a plan for an early return flight. |
 | **8–10** | [Chengdu and Chongqing](docs/destinations/chengdu.md#choose-a-second-base-after-chengdu) | Pandas and Sichuan food, then river views and a monorail ride. |
+| **9** | [Beijing and Chengdu](docs/itineraries/beijing-chengdu.md) | The Great Wall and pandas with one hotel move. Compare adding Xi’an within the same nine days. |
 | **14** | [Beijing, Xi’an, Chengdu, and Shanghai](docs/itineraries/two-weeks.md) | Four bases for imperial sites, Qin archaeology, pandas, and city walks. |
 
 ### With children or adults only

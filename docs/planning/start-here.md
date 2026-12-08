@@ -31,7 +31,7 @@ Count sightseeing days after subtracting the time you need to arrive, depart, an
 
 If your dates include a Monday or you need a walk-up indoor option, [compare Luoyang and Wuhan before booking](#compare-luoyang-and-wuhan-on-a-monday-and-tuesday).
 
-Compare a [four-day Shanghai round trip](../itineraries/four-days-shanghai.md), a [seven-day Beijing–Shanghai route](../itineraries/first-week.md), and the [fourteen-day four-city route](../itineraries/two-weeks.md). Shorten a trip by removing a hotel change and its transfer, then recheck entry permission for the revised flights.
+Compare a [four-day Shanghai round trip](../itineraries/four-days-shanghai.md), a [seven-day Beijing–Shanghai route](../itineraries/first-week.md), [nine days for the Great Wall and pandas](../itineraries/beijing-chengdu.md), and the [fourteen-day four-city route](../itineraries/two-weeks.md). Shorten a trip by removing a hotel change and its transfer, then recheck entry permission for the revised flights.
 
 ### If you have one calendar week
 
