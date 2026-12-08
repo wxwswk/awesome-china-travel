@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a direct phone setup link to Start here. The connectivity guide now covers mainland access to X and YouTube, what to verify about roaming and travel eSIMs, how to keep bank texts on a dual-SIM phone, and how to test the connection on arrival.
+
 - Expanded the culture guide with market prices and bargaining, dietary questions, home visits and worship etiquette, and Spring Festival planning. Added offline phrases for checking prices, visitor access, and holiday restaurant hours.
 
 - Redesigned the GitHub homepage with a photo preview, a shorter first-trip checklist, routes by duration and travel group, and direct destination links above the expandable gallery.
