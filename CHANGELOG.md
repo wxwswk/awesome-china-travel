@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Expanded the Xi’an guide with Terracotta Warriors passport and child booking steps, checkout help, a gate and transport timing example, one-day routes for families and adults, and a credited photo of a bronze chariot at Lishan Garden.
+
 - Added a 24-hour Shanghai transit comparison for an Indian ordinary passport, with airline and border checks before paying, a temporary permit walkthrough for switching airports, and an overnight ground transfer fallback.
 
 - Added a four-full-day winter comparison for one-hotel trips in Harbin and Guangzhou, with January climate averages, child-friendly warm stops, and park and museum booking checks.

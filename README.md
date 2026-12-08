@@ -49,7 +49,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 
 ### Central and northwest
 
-- **[Xi’an](docs/destinations/xian.md)** · Qin archaeology, city walls, and noodle shops. Give the Terracotta Warriors a separate day from the old city.
+- **[Xi’an](docs/destinations/xian.md)** · Qin archaeology, city walls, and noodle shops. [Book the Terracotta Warriors with passports](docs/destinations/xian.md#book-the-terracotta-warriors-with-a-passport).
 - **[Luoyang](docs/destinations/luoyang.md)** · Longmen’s Buddhist cliff carvings, Grand Canal collections, and tomb murals. [Pick an indoor backup](docs/destinations/luoyang.md#choose-an-indoor-or-shorter-outing) before choosing train dates.
 - **[Wuhan](docs/destinations/wuhan.md)** · Yangtze riverfront, ancient bronzes, and a walk-up fossil museum. [Compare the ticketed and walk-up options](docs/destinations/wuhan.md#plan-two-full-days) for a rail stop.
 
