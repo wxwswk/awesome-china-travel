@@ -9,8 +9,8 @@ Before paying, check each traveler’s mainland entry basis against the exact ro
 | Day | Base | Main plan | What to confirm |
 | --- | --- | --- | --- |
 | 1 | Guangzhou | Arrive at CAN or a Guangzhou railway station and check in. | Record the terminal or station, hotel address, and late-arrival fallback. [Offline arrival checklist](../essentials/first-24-hours.md) |
-| 2 | Guangzhou | Visit Chen Clan Academy in a confirmed slot and walk around Yongqing Fang or Shamian. | Book the timed visit or keep the neighborhood walk as your main plan. [Liwan and museum guidance](../destinations/guangzhou.md#reserve-the-museum-or-tower-you-want) |
-| 3 | Guangzhou | See Huacheng Square and the Pearl River. Add a museum or tower visit if you have a slot. | Keep openings, ticket requirements, and the river crossing in your plan if you go up Canton Tower. |
+| 2 | Guangzhou | Visit Chen Clan Academy in a confirmed slot and walk around Yongqing Fang or Shamian. | The academy normally closes Tuesdays. [Book with passports and check child tickets](../destinations/guangzhou.md#book-two-museum-days-for-a-family). |
+| 3 | Guangzhou | See Huacheng Square and the Pearl River. Add a museum or tower visit if you have a slot. | Guangdong Museum normally closes Mondays. If you go up Canton Tower, allow time for the river crossing. [Museum and tower bookings](../destinations/guangzhou.md#reserve-the-museum-or-tower-you-want) |
 | 4 | Shenzhen | Take a daytime train, check in, and walk near your hotel if you have time. | Compare Guangzhou South to Futian or Shenzhen North on 12306. Book stations that fit your hotels. |
 | 5 | Shenzhen | Pick Futian for Civic Center and the history museum, or Nanshan for Nantou and a shorter bay walk. | Check museum admission and the time between sights. [Shenzhen two-day options](../destinations/shenzhen.md#plan-one-or-two-sightseeing-days) |
 | 6 | Depart or cross | Fly from SZX, take the confirmed train to Hong Kong, or use an available Macao ferry. | Allow time for the onward ride and any border formalities. If your international connection is tight, stay a night before that flight. |

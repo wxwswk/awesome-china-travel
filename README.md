@@ -59,7 +59,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 
 ### South
 
-- **[Guangzhou](docs/destinations/guangzhou.md)** · Dim sum, Liwan’s arcaded streets, and architecture around the Pearl River. [Plan a food and design day](docs/destinations/guangzhou.md#plan-two-or-three-sightseeing-days).
+- **[Guangzhou](docs/destinations/guangzhou.md)** · Dim sum, Liwan’s arcaded streets, and architecture around the Pearl River. [Plan a food and design day](docs/destinations/guangzhou.md#plan-two-or-three-sightseeing-days) or [book two museum days with children](docs/destinations/guangzhou.md#book-two-museum-days-for-a-family).
 - **[Shenzhen](docs/destinations/shenzhen.md)** · Futian’s skyline, Nanshan’s waterfront and galleries, and painting studios in Dafen. [Choose a crossing to Hong Kong or Macao](docs/destinations/shenzhen.md#continue-to-hong-kong-or-macao) if you are continuing south.
 - **[Guilin and Yangshuo](docs/destinations/guilin-yangshuo.md)** · Karst peaks, river views, and village walks. [Plan by travel group](docs/itineraries/guilin-yangshuo.md#four-days-by-travel-group) to choose between a short family outing and a longer countryside day.
 
