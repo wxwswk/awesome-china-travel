@@ -142,6 +142,7 @@ Count from the day you land in mainland China through the day you depart. [Compa
 | **4–5** | [Guilin and Yangshuo](docs/itineraries/guilin-yangshuo.md) | A river or countryside day with separate family and adults-only options. |
 | **6** | [Guangzhou and Shenzhen](docs/itineraries/guangzhou-shenzhen.md) | Two bases and one train, with an option to cross to Hong Kong or Macao. |
 | **7** | [Beijing and Shanghai](docs/itineraries/first-week.md) | The Palace Museum and Great Wall, then a train to the Shanghai waterfront. |
+| **7** | [Yunnan round trip from Kunming](docs/itineraries/one-week-yunnan.md) | Choose Dali’s lake paths or Lijiang’s old towns, with six hotel nights and a plan for an early return flight. |
 | **8–10** | [Chengdu and Chongqing](docs/destinations/chengdu.md#choose-a-second-base-after-chengdu) | Pandas and Sichuan food, then river views and a monorail ride. |
 | **14** | [Beijing, Xi’an, Chengdu, and Shanghai](docs/itineraries/two-weeks.md) | Four bases for imperial sites, Qin archaeology, pandas, and city walks. |
 

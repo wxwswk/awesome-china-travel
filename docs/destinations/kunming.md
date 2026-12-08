@@ -57,4 +57,6 @@ For an eligible ordinary passport, a trip such as **Hanoi → Kunming Changshui 
 
 For **Dali 大理** or **Lijiang 丽江**, search both Kunming stations for your date and confirm the last transfer to your next hotel. Choose Dali for Erhai Lake and Bai villages or Lijiang for Naxi heritage and Jade Dragon Snow Mountain. Give each city its own overnight base if you want a full sightseeing day there. If you are using transit permission, confirm each stop against its permitted areas before booking. [Dali arrival and stay](dali.md#arrive-and-choose-a-base) · [Lijiang arrival and stay](lijiang.md#arrive-and-choose-a-base) · [English 12306 timetable](https://www.12306.cn/en/left-ticket.html)
 
+Flying out of Kunming too? Use the [seven-day Yunnan round trip](../itineraries/one-week-yunnan.md) to choose one second base and plan the daytime return and morning airport transfer.
+
 [Trip worksheet](../planning/trip-worksheet.md) · [Compare first-trip bases](../planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](index.md)

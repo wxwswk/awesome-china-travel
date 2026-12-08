@@ -43,6 +43,8 @@ Write down the local dates on each flight, including the date you get home. For 
 
 For two cities, try laying out the [Beijing–Shanghai itinerary](../itineraries/first-week.md#day-by-day) from the date you actually land. It needs **seven days in China**, including the transfer. If your flights give you six, either drop one sightseeing day or choose one base. Before paying, verify the revised flights against your [passport and entry rules](../essentials/entry.md). For 240-hour transit, changing a flight can change the last region before mainland entry or the first one after mainland departure. [Compare route structures](../essentials/entry.md#3-240-hour-visa-free-transit)
 
+If both flights use Kunming, count the return train as a separate travel day. See the [seven-day Yunnan round trip](../itineraries/one-week-yunnan.md) for a choice of Dali or Lijiang, six hotel nights, and a plan for an early departure.
+
 ### Choose a route for your travel group
 
 | Who is traveling | How to shape the day |

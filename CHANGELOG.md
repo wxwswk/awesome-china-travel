@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a seven-day Yunnan round trip from Kunming that compares Dali and Lijiang, accounts for all six hotel nights and both rail legs, and works back from an early flight. Added a credited Erhai Lake photo.
+
 - Added a one-night Shaxi guide between Dali and Lijiang, with a Yujin Bridge photo, both road-booking steps, separate family and adult plans, and a fallback for a failed pickup.
 
 - Added a Chengdu Tianfu T1 arrival plan for travelers without data, a working wallet, or RMB. It covers late check-in, foreign-card ATM and bus ticket options, the overnight bus to Chunxi Road, and a morning metro fallback.
