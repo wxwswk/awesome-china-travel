@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a pre-booking visa-free transit example comparing a nonstop Shanghai–Seoul flight with an itinerary that connects back through Tokyo. The trip worksheet now records the full operating flight sequence.
+
 - Clarified how to count a week that includes international flights and added slower one-city choices for architecture and food in Beijing, Guangzhou, and Shanghai.
 
 - Added a Leshan day trip from Chengdu with separate hill and boat tickets, winter passport and child-fare instructions, family and adults-only routes, and weather fallbacks. Added a credited Giant Buddha photo and the Dujiangyan ticket-counter option for families comparing the two outings.

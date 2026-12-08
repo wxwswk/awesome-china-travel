@@ -14,14 +14,14 @@ Choose a sample route to fill in the worksheet. [Four days in Shanghai with a wo
 | Entry basis, official source and date checked |  |
 | First mainland border inspection port, terminal, local date and time |  |
 | Final mainland exit port, terminal, local date and time |  |
-| For visa-free transit, last country or region before mainland entry and first after mainland exit |  |
+| For visa-free transit, all segments and connections, including operating flight numbers and the countries or regions immediately before and after mainland China |  |
 | Authorized mainland departure deadline in local date and time, and any limits on destinations |  |
 | Onward destination and confirmed ticket if required |  |
 | First hotel address and phone in Chinese |  |
 | Payment methods, mobile data and offline backup |  |
 | Mobility or dietary needs to confirm with transport and hotels |  |
 
-Verify each traveler's entry basis before paying for bookings with restrictive terms. Pick one date format for the entire trip, such as YYYY-MM-DD, and record ticket release and cancellation reminders in the operator's stated timezone. [Mainland entry guide](../essentials/entry.md) · [Worked examples of mainland flight connections](../destinations/harbin.md#verify-entry-before-buying-flights) · [Payments and connectivity](../essentials/money-connectivity.md)
+Verify each traveler's entry basis before paying for bookings with restrictive terms. Pick one date format for the entire trip, such as YYYY-MM-DD, and record ticket release and cancellation reminders in the operator's stated timezone. [Mainland entry guide](../essentials/entry.md) · [Compare nonstop and connecting exit flights](../essentials/entry.md#compare-a-nonstop-exit-with-a-connection) · [Mainland flight connections](../destinations/harbin.md#verify-entry-before-buying-flights) · [Payments and connectivity](../essentials/money-connectivity.md)
 
 ## Daily plan
 
