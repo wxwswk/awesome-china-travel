@@ -90,4 +90,4 @@ Next booking and its exact station or entrance
 Travel companion, insurer and consular contact details
 ```
 
-[Save the first 24 hours](../essentials/first-24-hours.md) · [Choose a route again](../../README.md#trip-cases)
+[Save the first 24 hours](../essentials/first-24-hours.md) · [Choose a route again](../../README.md#itineraries)

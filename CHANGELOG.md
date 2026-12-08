@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Expanded the homepage into an annotated index of all 18 destination guides, with side-by-side itinerary choices and direct links to passport bookings, payment setup, and late-airport arrivals. Added credited photos for Hangzhou and Suzhou to the gallery.
+
 - Added a pre-booking visa-free transit example comparing a nonstop Shanghai–Seoul flight with an itinerary that connects back through Tokyo. The trip worksheet now records the full operating flight sequence.
 
 - Clarified how to count a week that includes international flights and added slower one-city choices for architecture and food in Beijing, Guangzhou, and Shanghai.
