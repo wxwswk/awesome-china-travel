@@ -17,6 +17,8 @@ Official sources checked **7 December 2026**. Check each traveler’s exact pass
 
 Check Hong Kong and Macao separately if your itinerary crosses either border. A return to mainland China is another entry with its own requirements. [Hong Kong Immigration Department](https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html) · [Macao entry rules](https://www.gov.mo/en/services/ps-1474/ps-1474b/)
 
+Traveling together on different passports? [Compare entry options for Australian and Indonesian travelers on the same Shanghai trip](mixed-passport-entry.md), including a Hong Kong departure with a mainland connection.
+
 ## 2. Ordinary-passport visa waivers
 
 ### Unilateral 30-day waiver
@@ -64,7 +66,7 @@ For this four-night U.S. passport example, the mainland unilateral waiver does n
 
 An intermediate stop on a single through flight can be treated differently from changing flights. If the fare is unclear, ask the operating airline whether you are changing flights, then give the complete sequence, operating flight numbers, and dates to Shanghai immigration at **+86 21 12367** before paying. Recheck the full flight sequence if the airline reroutes you. [Shanghai stopover example](https://english.shanghai.gov.cn/en-Visa2/20260527/b6ab555c19904837acac512ed8219d2b.html) · [Shanghai immigration contact](https://english.shanghai.gov.cn/en-Visa2/20251029/7de1d675b93d4e2f901bf81ffc3b48ea.html)
 
-For an international-to-domestic flight connection, identify the airport where you clear mainland immigration and apply there before boarding the domestic leg. Check the actual departure port and the allowed area for every stop or side trip. [Worked examples via Beijing and Harbin](../destinations/harbin.md#verify-entry-before-buying-flights)
+For an international-to-domestic flight connection, identify the airport where you clear mainland immigration and apply there before boarding the domestic leg. If your flight out of Shanghai connects at a mainland airport before Hong Kong, check the actual exit port and the allowed area for all stops and side trips. [Inbound examples via Beijing and Harbin](../destinations/harbin.md#verify-entry-before-buying-flights) · [Worked outbound connection from Shanghai](mixed-passport-entry.md#compare-the-fares-before-paying)
 
 For travel **within mainland China**, the NIA allows cross-province trips within the permitted areas. Check the full route for each domestic train, including any intermediate stops or detours. Use the actual international entry and exit ports for the transit application. [NIA cross-province rule](https://en.nia.gov.cn/n147413/c178106/content.html) · [Worked example through Wuhan and Guangzhou](../destinations/wuhan.md#check-entry-before-buying-flights)
 

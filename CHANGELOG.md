@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Shanghai entry example for Australian and Indonesian passport holders traveling together. It compares a Sydney round trip with a Hong Kong departure, explains mainland connections and permitted side trips, and links the Sydney tourist visa checklist.
+
 - Corrected Guilin and Yangshuo’s day count to include arrival and departure, added a one-hotel route with late-arrival and early-flight backups, and compared it with staying in Lijiang or Kunming for a week including flights.
 
 - Added a two-night Datong guide from Beijing with exact rail stations, Yungang’s passport kiosks and winter fares, separate family and adult routes, an Old City museum fallback, Hanging Temple climbing tickets, and a credited Cave 20 photo.
