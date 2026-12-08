@@ -47,6 +47,8 @@ With a **Malaysian ordinary passport**, the China–Malaysia agreement requires 
 
 The NIA’s current policy includes ordinary passports from **57 countries** and **65 designated ports** in **24 provincial-level regions**. The latest published nationality additions are Kyrgyzstan and Vietnam, effective 20 August 2026. Permitted areas cover particular territories within those regions. Check the table for your exact itinerary. [Current NIA policy and port table](https://en.nia.gov.cn/n147418/n147463/c183412/content.html) · [NIA August update](https://en.nia.gov.cn/n147418/n147468/c217849/content.html)
 
+For a **Vietnamese ordinary passport**, [compare an exit to Hong Kong with flying straight back to Vietnam](vietnamese-passport-via-hong-kong.md#decide-before-paying). The West Kowloon route requires separate Hong Kong permission before you can use it for the overnight visit.
+
 ### Before paying and at check-in
 
 1. Check that your nationality is listed, your ordinary passport has at least **three months** of remaining validity, and you meet the entry requirements for the next country or region. Check the exact mainland entry and departure ports and the allowed areas for **all** mainland stops.

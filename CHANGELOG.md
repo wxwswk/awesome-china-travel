@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Vietnamese passport example for Guangzhou and Shenzhen with a Hong Kong rail exit, advance Hong Kong visitor permission, a dated onward ticket, and the mainland tourist visa needed for a direct return to Vietnam.
+
 - Added a six-night Shanghai plan for May Day 2027 with separate family and adults-only outings, one optional day trip, child rail and aquarium tickets, and a rain fallback for the holiday Monday.
 
 - Added a Kunming Changshui T1 night-arrival route to Old Street with the 24-hour visitor desk and ATM, the official taxi rank, a conditional coach, and a morning metro fallback. The seven-day Yunnan plan explains how to hold the first hotel night and keep both rail transfers after a flight delay.
