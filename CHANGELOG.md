@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Redesigned the GitHub homepage with a photo preview, a shorter first-trip checklist, routes by duration and travel group, and direct destination links above the expandable gallery.
+
 - Added overseas passport booking, a worked family ticket example, winter sessions, and gate-specific routes for the Chengdu Panda Base. Split the first two days in Chengdu into family and adults-only routes with sold-out and rain options.
 
 - Added a Guangzhou Baiyun to Hong Kong rail example for 240-hour transit. It explains what to book before train sales open, the West Kowloon arrival and departure checkpoints, and which entry checks apply to a later trip back to Shenzhen.

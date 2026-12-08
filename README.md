@@ -1,89 +1,67 @@
 # Awesome China Travel
 
-**English-language routes, destination guides, and official resources for visiting mainland China on a foreign passport.**
+**An English-language travel guide to mainland China for visitors using foreign passports.** Plan your route, check entry rules, and get from your first airport to your hotel.
 
-[Start here](#start-here) · [Cultural differences](docs/essentials/cultural-differences.md) · [Trip cases](#trip-cases) · [Destinations](#destinations) · [Travel resources](#travel-resources) · [Contribute](#contribute)
+[Start here](#start-here) · [Cultural differences](#cultural-differences) · [Trip cases](#trip-cases) · [Destinations](#destinations) · [Travel resources](#travel-resources) · [Contribute](#contribute)
+
+<p align="center">
+  <a href="docs/destinations/beijing.md"><img src="assets/destinations/beijing.jpg" width="32%" alt="Beijing: the blue-roofed Temple of Heaven above marble terraces"></a>
+  <a href="docs/destinations/guilin-yangshuo.md"><img src="assets/destinations/guilin-yangshuo.jpg" width="32%" alt="Guilin and Yangshuo: boats on the Li River beneath karst hills"></a>
+  <a href="docs/destinations/shenzhen.md"><img src="assets/destinations/shenzhen.jpg" width="32%" alt="Shenzhen: Civic Center and the Futian skyline"></a>
+</p>
 
 ## Start here
 
-| Where you are | What to do |
-| --- | --- |
-| **I have no plan yet** | [Start from scratch](docs/planning/start-here.md). Check what your passport may qualify for, then compare cities by interests and usable days. |
-| **I’m comparing flights** | [Check visas and visa-free entry](docs/essentials/entry.md) for each passport and route. See how to count the stay, what to show at check-in, and where to go on arrival. |
-| **I want an itinerary I can adapt** | [Choose a trip case](#trip-cases), then copy the [private booking and budget worksheet](docs/planning/trip-worksheet.md). |
-| **I’m flying soon** | [Set up payment and mobile data](docs/essentials/money-connectivity.md#set-up-payments-before-departure), then save the [first 24 hours](docs/essentials/first-24-hours.md) and [English–Chinese travel card](docs/essentials/travel-card.md) offline. |
+- **Before paying for flights** · [Check how you can enter](docs/essentials/entry.md) with your passport and exact route. Compare tourist visas, visa waivers, and visa-free transit.
+- **If you have no plan yet** · [Start from scratch](docs/planning/start-here.md) and [compare cities by interests and days available](docs/planning/start-here.md#2-choose-one-base-first).
+- **When you’re ready to book** · [Choose a trip case](#trip-cases), then copy the [private booking and budget worksheet](docs/planning/trip-worksheet.md) for tickets and reservations.
+- **Before you fly** · [Set up payments and mobile data](docs/essentials/money-connectivity.md#set-up-payments-before-departure). Save the [first 24 hours](docs/essentials/first-24-hours.md) and [English–Chinese travel card](docs/essentials/travel-card.md) offline.
 
 ## Cultural differences
 
-Know what to expect at crowded metro gates, at a shared meal, and around cameras in public spaces. Prepare for passport and possible device checks, learn how to handle a service charge, and save phrases for your first trip. [First-day preview](docs/essentials/cultural-differences.md#picture-your-first-day) · [Street safety](docs/essentials/cultural-differences.md#street-safety-and-getting-help) · [Cameras and privacy](docs/essentials/cultural-differences.md#public-cameras-privacy-and-photography) · [Offline English–Chinese phrases](docs/essentials/travel-card.md#everyday-etiquette-and-privacy)
+The [culture guide](docs/essentials/cultural-differences.md) prepares you for queues and personal space, shared meals and tipping, street safety, and cameras in public spaces. [Picture your first day](docs/essentials/cultural-differences.md#picture-your-first-day) · [Street safety](docs/essentials/cultural-differences.md#street-safety-and-getting-help) · [Cameras and privacy](docs/essentials/cultural-differences.md#public-cameras-privacy-and-photography) · [Phrases to save offline](docs/essentials/travel-card.md#everyday-etiquette-and-privacy)
 
 ## Trip cases
 
-### Shanghai in 4 days
+[Traveling with children or adults only?](#with-children-or-adults-only)
 
-**One base · Three nights · Two sightseeing days.** Start here if you fly into and out of Shanghai, want a shorter trip, or prefer to stay in one hotel. Use the Bund and the old city as your anchors, with a museum or a neighborhood day as another option. [Open the four-day case and worked plan](docs/itineraries/four-days-shanghai.md)
+### Pick a route by trip length
 
-### Beijing and Shanghai in 7 days
+| Days | Route and what it suits |
+| --- | --- |
+| **4** | [Shanghai](docs/itineraries/four-days-shanghai.md) · One hotel for the Bund, old city, and a museum or neighborhood. |
+| **4** | [Guangzhou](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay) · One hotel for Cantonese food, historic Liwan, and the Pearl River. |
+| **6** | [Guangzhou and Shenzhen](docs/itineraries/guangzhou-shenzhen.md) · Two bases and one train, with an option to continue to Hong Kong or Macao. |
+| **7** | [Beijing and Shanghai](docs/itineraries/first-week.md) · The Palace Museum, a Great Wall day, and time on the Shanghai waterfront. |
+| **8–10** | [Chengdu and Chongqing](docs/destinations/chengdu.md#choose-a-second-base-after-chengdu) · Pandas and Sichuan food, then river views and a monorail ride. |
+| **14** | [Beijing, Xi’an, Chengdu, and Shanghai](docs/itineraries/two-weeks.md) · Four bases for imperial sites, Qin archaeology, pandas, and city walks. |
 
-**Two bases · One intercity transfer.** Put the Palace Museum, a separate Great Wall outing, and Shanghai’s waterfront into one week. The case includes options for returning to Beijing to fly home. [Open the seven-day case](docs/itineraries/first-week.md) · [Family booking calendar](docs/itineraries/first-week.md#booking-calendar-for-a-family)
+### With children or adults only
 
-### Beijing with kids or on an adults-only trip
+- [Beijing in 3 days](docs/itineraries/beijing-with-kids-or-adults.md) · Shorter walks and hands-on stops with children, or more time for architecture and galleries. [Beijing attraction reservations](docs/destinations/beijing.md#book-the-sites-that-anchor-your-plans) · [Beijing and Shanghai family booking calendar](docs/itineraries/first-week.md#booking-calendar-for-a-family)
+- [Chengdu in 2 full days](docs/destinations/chengdu.md#plan-two-to-four-days) · Panda watching and puppets with children, or conservation exhibits and Three Kingdoms history. [Panda tickets for families](docs/destinations/chengdu.md#reserve-from-abroad-with-passports)
+- [Guilin and Yangshuo in 4–5 days](docs/itineraries/guilin-yangshuo.md) · Choose shorter village walks or longer river and countryside outings.
 
-**One base · Two three-day routes.** Choose shorter walks and child-focused stops, or spend longer on architecture, galleries, and food. Check the booking order before choosing dates. [Compare the two routes](docs/itineraries/beijing-with-kids-or-adults.md) · [Beijing attraction reservations](docs/destinations/beijing.md#book-the-sites-that-anchor-your-plans)
+### Add a side trip or rail stop
 
-### Chengdu and Chongqing in 8–10 days
-
-**Two bases for pandas, regional food, and a river skyline.** Keep two full days for Chengdu, take a daytime train, then give Chongqing time for its monorail and neighborhoods. Compare a round trip through Chengdu with flying home from Chongqing. [Open the route and compare second bases](docs/destinations/chengdu.md#choose-a-second-base-after-chengdu) · [Panda tickets for families](docs/destinations/chengdu.md#reserve-from-abroad-with-passports) · [Chongqing guide](docs/destinations/chongqing.md)
-
-### Beijing, Xi’an, Chengdu, and Shanghai in 14 days
-
-**Four bases · Three intercity transfers.** Follow a route through imperial landmarks, Qin archaeology, Sichuan parks and food, and the Huangpu waterfront. The case shows what to change if you decide to skip a city. [Open the fourteen-day case](docs/itineraries/two-weeks.md)
-
-### Luoyang between Xi’an and Beijing
-
-**Three nights for two full sightseeing days.** See Longmen’s Buddhist cliff carvings, then choose historic canal boats with children or tomb murals and the palace gate. Check both trains and book the indoor visit separately. [Compare the two routes](docs/destinations/luoyang.md#plan-two-full-days) · [Find the exact rail stations](docs/destinations/luoyang.md#book-the-two-rail-legs)
-
-### Hangzhou or Suzhou from Shanghai
-
-**One day or one night away.** Compare West Lake and Lingyin with Suzhou’s gardens and canals. Check your stations and book a timed visit that fits your trains. [Compare the side trips](docs/itineraries/shanghai-side-trips.md) · [Hangzhou guide](docs/destinations/hangzhou.md) · [Suzhou guide](docs/destinations/suzhou.md)
-
-### Guilin and Yangshuo in 4–5 days
-
-**City lakes and a countryside stay.** Plan a first night in central Guilin, then choose the Li River cruise or a road transfer to Yangshuo. The family and adults-only routes give different amounts of time to walks, rafts, and villages. [Open the countryside route](docs/itineraries/guilin-yangshuo.md) · [Guilin and Yangshuo guide](docs/destinations/guilin-yangshuo.md)
-
-### Kunming in 3 full days
-
-**One base in Yunnan.** Pair Green Lake and the old streets with a full Stone Forest outing. Choose a family or adults-only plan, and verify the onward train separately if you are continuing to Laos. [Open the Kunming plan](docs/destinations/kunming.md#plan-three-full-days) · [China–Laos Railway](docs/destinations/kunming.md#continue-to-laos-by-train)
-
-### Dali in 2 full days
-
-**One base for Erhai and Bai heritage.** Stay near the Old Town for a short lakeside outing with kids or a longer walk and architecture stops on an adults-only trip. [Compare the two routes](docs/destinations/dali.md#plan-two-full-days) · [Rail and hotel booking without a mainland number](docs/destinations/dali.md#book-the-train-and-hotel-without-a-mainland-number)
-
-### Lijiang in 2 full days
-
-**One base for Naxi culture and mountain scenery.** Try Dongba pictograph painting with children or spend more time on the historic lanes and a reserved mountain outing. Keep a town day available for wind, altitude concerns, or sold-out ropeways. [Compare the two routes](docs/destinations/lijiang.md#plan-two-full-days) · [Book Jade Dragon Snow Mountain](docs/destinations/lijiang.md#book-jade-dragon-snow-mountain)
-
-### Harbin in 2 full winter days
-
-**One base for ice, snow, and historic streets.** Choose a short outdoor visit with warm breaks for children, or stay for the ice lights and spend more time on local architecture. Check your entry route and the park’s operating dates before buying travel. [Verify entry before paying](docs/destinations/harbin.md#verify-entry-before-buying-flights) · [Compare the two routes](docs/destinations/harbin.md#plan-two-full-winter-days) · [Check dates and book Ice and Snow World](docs/destinations/harbin.md#check-the-season-and-book-ice-and-snow-world)
-
-### Shenyang between Harbin and Beijing
-
-**One overnight stop or two full sightseeing days.** Book the two rail legs separately. Choose the former Qing palace and a hands-on science museum with children, or spend longer on architecture and regional collections. [Compare the two routes](docs/destinations/shenyang.md#plan-your-time-in-shenyang) · [Book the palace with a passport](docs/destinations/shenyang.md#book-shenyang-imperial-palace)
-
-### Wuhan between Beijing and Guangzhou
-
-**Three nights for two sightseeing days on the Yangtze.** See Yellow Crane Tower, then choose fossils with children or spend longer on ancient bronzes and East Lake. Check the exact rail stations and the Hubei Provincial Museum’s passport reservation before setting dates. [Compare the two routes](docs/destinations/wuhan.md#plan-two-full-days) · [Wuhan–Guangzhou visa-free transit example](docs/destinations/wuhan.md#check-entry-before-buying-flights)
-
-### Guangzhou in 4 days
-
-**One base in southern China.** Explore Cantonese food and historic Liwan, then visit the Pearl River waterfront. The guide covers airport terminals, passport reservations and how to start planning a Hong Kong or Macao connection. [Open the four-day Guangzhou stay](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay)
-
-### Guangzhou and Shenzhen in 6 days
-
-**Two bases · One intercity move.** Combine Guangzhou’s old city with Shenzhen’s parks or coast. Use the last day to fly from Shenzhen or cross into Hong Kong or Macao. [Open the six-day route](docs/itineraries/guangzhou-shenzhen.md) · [Shenzhen guide](docs/destinations/shenzhen.md)
+- **From Shanghai** · [Hangzhou or Suzhou](docs/itineraries/shanghai-side-trips.md) compares West Lake and temples with gardens and canals for a day trip or overnight.
+- **Between Xi’an and Beijing** · [Luoyang](docs/destinations/luoyang.md#plan-two-full-days) pairs Buddhist cliff carvings with canal boats or tomb murals. [Exact rail stations](docs/destinations/luoyang.md#book-the-two-rail-legs)
+- **Between Beijing and Guangzhou** · [Wuhan](docs/destinations/wuhan.md#plan-two-full-days) pairs Yangtze views with fossils or early bronze collections. [Transit example](docs/destinations/wuhan.md#check-entry-before-buying-flights)
+- **In the northeast** · [Harbin in winter](docs/destinations/harbin.md#plan-two-full-winter-days) for ice and snow. [Entry before paying](docs/destinations/harbin.md#verify-entry-before-buying-flights) · [Ice and Snow World tickets](docs/destinations/harbin.md#check-the-season-and-book-ice-and-snow-world). [Shenyang](docs/destinations/shenyang.md#plan-your-time-in-shenyang) fits between Harbin and Beijing. [Imperial Palace tickets](docs/destinations/shenyang.md#book-shenyang-imperial-palace)
+- **In Yunnan** · [Kunming](docs/destinations/kunming.md#plan-three-full-days) for the Stone Forest and [rail to Laos](docs/destinations/kunming.md#continue-to-laos-by-train). [Dali](docs/destinations/dali.md#plan-two-full-days) for Erhai and Bai heritage, with [rail and hotel booking](docs/destinations/dali.md#book-the-train-and-hotel-without-a-mainland-number). [Lijiang](docs/destinations/lijiang.md#plan-two-full-days) for Naxi culture and [Jade Dragon Snow Mountain](docs/destinations/lijiang.md#book-jade-dragon-snow-mountain).
 
 ## Destinations
+
+[Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Browse the mainland regional index](docs/destinations/index.md)
+
+- **North and northeast** · [Beijing](docs/destinations/beijing.md) · [Harbin](docs/destinations/harbin.md) · [Shenyang](docs/destinations/shenyang.md)
+- **East** · [Shanghai](docs/destinations/shanghai.md) · [Hangzhou](docs/destinations/hangzhou.md) · [Suzhou](docs/destinations/suzhou.md)
+- **Central and northwest** · [Luoyang](docs/destinations/luoyang.md) · [Wuhan](docs/destinations/wuhan.md) · [Xi’an](docs/destinations/xian.md)
+- **South** · [Guangzhou](docs/destinations/guangzhou.md) · [Shenzhen](docs/destinations/shenzhen.md) · [Guilin and Yangshuo](docs/destinations/guilin-yangshuo.md)
+- **Southwest** · [Chengdu](docs/destinations/chengdu.md) · [Chongqing](docs/destinations/chongqing.md) · [Kunming](docs/destinations/kunming.md) · [Dali](docs/destinations/dali.md) · [Lijiang](docs/destinations/lijiang.md)
+
+<details>
+<summary>Explore the destination photo gallery</summary>
 
 <table role="presentation">
   <tr>
@@ -171,21 +149,17 @@ Know what to expect at crowded metro gates, at a shared meal, and around cameras
     </td>
   </tr>
   <tr>
-    <td valign="top">
+    <td colspan="2" align="center">
       <a href="docs/destinations/luoyang.md"><strong>Luoyang</strong><br>
       <img src="assets/destinations/luoyang.jpg" width="400" alt="The seated Vairocana Buddha and attendant figures carved from limestone at Longmen’s Fengxian Temple"></a><br>
       Buddhist grottoes, canal boats, and tomb murals.
     </td>
-    <td valign="top">
-      <p><a href="docs/destinations/hangzhou.md"><strong>Hangzhou</strong></a><br>
-      West Lake, temples, and Longjing tea.</p>
-      <p><a href="docs/destinations/suzhou.md"><strong>Suzhou</strong></a><br>
-      Classical gardens, old canals, and silk.</p>
-    </td>
   </tr>
 </table>
 
-[Compare bases for a first trip](docs/planning/start-here.md#2-choose-one-base-first) · [Mainland regional index](docs/destinations/index.md) · [Photo credits](assets/destinations/README.md)
+[Photo credits](assets/destinations/README.md)
+
+</details>
 
 ## Travel resources
 
