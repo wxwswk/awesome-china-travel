@@ -2,6 +2,10 @@
 
 Hangzhou 杭州 is a good base for lakeside walks, temple grottoes, tea gardens, and parts of China’s Grand Canal. With one full day, pick one side of West Lake and one nearby stop. With two days, keep the lakeshore and a temple, tea, or canal outing on separate days. West Lake’s protected landscape includes the lake, its causeways, islands, temples, and surrounding hills. [UNESCO’s West Lake listing](https://whc.unesco.org/en/list/1334/)
 
+![A stone footbridge and wooded shore at West Lake below Leifeng Pagoda](../../assets/destinations/hangzhou.jpg)
+
+*A West Lake footbridge with Leifeng Pagoda across the water.* [Photo credit](../../assets/destinations/README.md)
+
 Transport and Lingyin booking sources checked on 7 December 2026.
 
 ## Get there and choose a base

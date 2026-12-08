@@ -1,6 +1,12 @@
 # Shanghai 上海
 
-Allow **two to four full days**. Start with the west-bank streets and the Bund, then cross the Huangpu River for Pudong's skyline and museums. On a third day, slow down on the older streets around Wukang Road. Shanghai is also a rail gateway for day trips and for onward travel in the Yangtze River Delta. [Shanghai municipal tourism routes](https://english.shanghai.gov.cn/en-CityTour/20260521/4b118b5779a0485595391c90cc457747.html)
+Start by the stone façades of the Bund and look across the Huangpu to Pudong’s towers. Make time for a garden pond at Yu Garden or a long lunch in the lanes around Wukang Road. Allow **two to four full days**. Shanghai is also a rail gateway for day trips in the Yangtze River Delta. [Shanghai municipal tourism routes](https://english.shanghai.gov.cn/en-CityTour/20260521/4b118b5779a0485595391c90cc457747.html)
+
+[🧭 Plan your days](#plan-two-to-four-days) · [🍽️ Find a meal](#at-the-table) · [🎟️ Check venue bookings](#check-the-venue-and-branch-before-booking) · [🚇 Arrive and choose a base](#arrive-and-choose-a-base)
+
+![Lujiazui’s high-rises across the Huangpu River from the Bund](../../assets/destinations/shanghai.jpg)
+
+*Pudong’s Lujiazui skyline across the Huangpu.* [Photo credit](../../assets/destinations/README.md)
 
 Visitor information checked 7 December 2026.
 
@@ -36,6 +42,10 @@ For a connection between PVG and SHA, check the Airport Link Line 市域机场�
 [Shanghai city routes](https://english.shanghai.gov.cn/en-CityTour/20260521/4b118b5779a0485595391c90cc457747.html) · [Official Wukang Road walking guide](https://www.meet-in-shanghai.net/en/guide/roaming-and-savoring-the-leisurely-atmosphere-of-wukang-road-city-walk-974379/) · [Shanghai's Zhujiajiao guide](https://english.shanghai.gov.cn/en-CityTour/20240925/6a29a3c41f3947cfbb6538390b9f033d.html)
 
 The Dongjin ferry 东金线 between the Bund and Lujiazui is an option on a clear day. Check both pier names and the service notice, and use the metro if the ferry stops running before your return. If the weather keeps you indoors, put one museum with confirmed admission at the center of your day and plan lunch nearby. Use a street-level pickup or check elevator locations for metro stations if you need to limit stairs. [Shanghai's ferry guide](https://english.shanghai.gov.cn/en-Latest-WhatsNew/20261120/9bc15216333f460ea070fdc0720c8724.html) · [Current visit rules for both Shanghai Museum branches](https://www.shanghaimuseum.cn/mu/frontend/pg/m/en/visit)
+
+![A red tower and covered corridor reflected in the water of Yu Garden](../../assets/destinations/shanghai-yu-garden.jpg)
+
+*Tingtao Tower and the Jade Water Corridor in Yu Garden.* [Photo credit](../../assets/destinations/README.md#additional-guide-photos)
 
 ## Choose sights by interest and riverbank
 

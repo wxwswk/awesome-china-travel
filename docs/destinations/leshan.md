@@ -6,7 +6,7 @@
 
 ![Leshan Giant Buddha’s head beside a red sandstone cliff](../../assets/destinations/leshan.jpg)
 
-[Photo credit](../../assets/destinations/README.md)
+*The Giant Buddha at head level on the Leshan cliff.* [Photo credit](../../assets/destinations/README.md)
 
 ## Decide how much time to spend
 

@@ -1,6 +1,12 @@
 # Beijing 北京
 
-Allow **three to four full days** for the imperial center, a Great Wall outing, and a walk through a neighborhood of narrow lanes called *hutong* (胡同). Beijing's north–south Central Axis gives the first visit a clear structure. The Temple of Heaven, the Forbidden City, Jingshan Hill, and the Drum and Bell Towers illustrate different roles for architecture in the imperial capital. [UNESCO's Beijing Central Axis listing](https://whc.unesco.org/en/list/1714/)
+Look down on the Forbidden City’s roofs from Jingshan, or go to Shichahai for a lakeside walk and a meal in the *hutong* (胡同), Beijing’s narrow lanes. Give the watchtowers at Mutianyu their own day. Allow **three to four full days**. The Temple of Heaven, the Forbidden City, Jingshan Hill, and the Drum and Bell Towers lie along Beijing’s north–south Central Axis. [UNESCO’s Beijing Central Axis listing](https://whc.unesco.org/en/list/1714/)
+
+[🧭 Plan your days](#plan-three-or-four-days) · [🍽️ Find a meal](#at-the-table) · [🎟️ Book the sights](#book-the-sites-that-anchor-your-plans) · [🚇 Arrive and choose a base](#arrive-and-choose-a-base)
+
+![Blue tiled roof and marble terraces at the Temple of Heaven in Beijing](../../assets/destinations/beijing.jpg)
+
+*The Hall of Prayer for Good Harvests at the Temple of Heaven.* [Photo credit](../../assets/destinations/README.md)
 
 Visitor information checked 7 December 2026.
 
@@ -58,6 +64,10 @@ These are planning estimates for time on site. Add security queues and travel se
 - **A working Buddhist temple and lane cafés in northern Dongcheng · Yonghe Temple and Wudaoying, 2–3 hours.** Search 雍和宫 first and 武道营胡同 for lunch or a coffee afterward. If you enjoy carving, look for the tall sandalwood Maitreya in the last main hall. Check seasonal ticket sales before making the temple a late stop. If entry has ended, start with the lane and keep the temple for another morning. [Yonghe Temple visitor information](https://english.beijing.gov.cn/specials/strollthroughbeijing/templesandancientpagodas/202611/t20261110_4940048.html) · [Wudaoying Hutong](https://english.beijing.gov.cn/specials/cyclingroutes/route5/along/202306/t20230609_3129163.html)
 - **A lake and old lanes in Xicheng · Shichahai, 1–2 hours.** For street photography or a gentle first evening, start at Yandai Xiejie 烟袋斜街 and stop at Yinding Bridge 银锭桥. Choose one bank and turn back when you have had enough. This also gives you a late-afternoon option around the Drum Tower without adding its staircase. [Shichahai walking route](https://english.beijing.gov.cn/travellinginbeijing/hotroutes/202406/t20240627_3730281.html)
 - **Ridgeline views in Huairou · Mutianyu, 2–3 hours at the Wall.** Keep a full day free for the round trip and queues. For less climbing, take the enclosed cable car up and back from Watchtower 14, with a short walk in between. If you want a workout, the climb toward Watchtower 20 is a separate choice. If your group walks at different speeds, agree on a turnaround point before setting off. [Mutianyu cable car guide](https://en.mutianyugreatwall.com/article/4HihM4jA8Hk) · [Visitor discussion on Wall pacing](https://www.reddit.com/r/travelchina/comments/1x8ohk6/mutianyu_hiking_vs_lift/)
+
+![The Great Wall winding across autumn ridges at Mutianyu](../../assets/destinations/beijing-mutianyu.jpg)
+
+*Watchtowers trace the ridgeline at Mutianyu.* [Photo credit](../../assets/destinations/README.md#additional-guide-photos)
 
 ### When you need to change the plan
 

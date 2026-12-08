@@ -2,6 +2,10 @@
 
 Allow **two to four full days** for a panda conservation visit, Sichuan cooking and time in the city's teahouses. With an extra day, the Dujiangyan irrigation system shows how engineering shaped the farming landscape of the Chengdu Plain. [UNESCO on Chengdu's food culture](https://www.unesco.org/en/creative-cities/chengdu) · [UNESCO on Dujiangyan and Mount Qingcheng](https://whc.unesco.org/en/list/1001/)
 
+![Giant panda on a wooden platform at the Chengdu Panda Base](../../assets/destinations/chengdu.jpg)
+
+*A giant panda at the Chengdu Panda Base.* [Photo credit](../../assets/destinations/README.md)
+
 Visitor information checked 7 December 2026.
 
 ## Arrive and choose a base

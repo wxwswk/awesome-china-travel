@@ -2,6 +2,10 @@
 
 Book **three nights** for **two full days** in Lijiang, with arrival and departure on separate days. Spend one day in Dayan Old Town and keep the other for a mountain outing or a slower visit to Shuhe or Baisha. Stay near a road-accessible entrance to Dayan if you want to walk to dinner and keep the luggage transfer short.
 
+![A stone bridge and pavilion at Black Dragon Pool below Jade Dragon Snow Mountain](../../assets/destinations/lijiang.jpg)
+
+*Black Dragon Pool with Jade Dragon Snow Mountain in the distance.* [Photo credit](../../assets/destinations/README.md)
+
 Visitor information checked 7 December 2026.
 
 ## Arrive and choose a base

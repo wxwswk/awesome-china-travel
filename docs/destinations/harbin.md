@@ -2,6 +2,10 @@
 
 Book **three nights for two full winter sightseeing days**, with travel on separate days. Spend one day around Central Street and Sophia Square, and give the other to a seasonal ice or snow park across the Songhua River. Confirm the park is operating on your dates before booking the trip around it.
 
+![Colorful ice towers illuminated at an earlier Harbin Ice and Snow World](../../assets/destinations/harbin.jpg)
+
+*The ice towers at an earlier edition of Harbin Ice and Snow World.* [Photo credit](../../assets/destinations/README.md)
+
 Visitor information checked 7 December 2026.
 
 ## Verify entry before buying flights

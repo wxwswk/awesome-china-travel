@@ -2,6 +2,10 @@
 
 Wuhan sits where the Han River meets the Yangtze. Give it **two full sightseeing days** between Beijing and Guangzhou for old Wuchang around Yellow Crane Tower and the streets and riverfront of Hankou. Book three nights if your arrival and departure are on separate days. [Wuhan’s city guide](https://english.wuhan.gov.cn/H_1/NWP/202604/t20260430_2759310.shtml)
 
+![Yellow Crane Tower’s tiers of golden roofs above green trees](../../assets/destinations/wuhan.jpg)
+
+*Yellow Crane Tower in Wuhan.* [Photo credit](../../assets/destinations/README.md)
+
 Airport, metro, rail, transit permit, and attraction information checked **8 December 2026**.
 
 ## Arrive and choose a base

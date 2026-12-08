@@ -1,6 +1,6 @@
 # Destination photo credits
 
-Each 640 × 420 pixel preview was cropped and resized from the photograph linked below. The original photo licenses also apply to these previews.
+Each 640 × 420 pixel image was cropped and resized from the photograph linked below. The listed license also applies to the cropped version.
 
 | Destination | Photograph | Photographer | License |
 | --- | --- | --- | --- |
@@ -22,3 +22,12 @@ Each 640 × 420 pixel preview was cropped and resized from the photograph linked
 | [Shenyang](shenyang.jpg) | [Dazheng Hall at Shenyang Imperial Palace](https://commons.wikimedia.org/wiki/File:%E6%B2%88%E6%B2%B3_%E6%B2%88%E9%98%B3%E6%95%85%E5%AE%AB%E5%A4%A7%E6%94%BF%E6%AE%BF.jpg) | Liuxingy | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [Wuhan](wuhan.jpg) | [Yellow Crane Tower](https://commons.wikimedia.org/wiki/File:Yellow_Crane_Tower_61426-Wuhan_%2849150471556%29.jpg) | Xiquinho Silva | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | [Luoyang](luoyang.jpg) | [Fengxian Temple’s Vairocana Buddha at Longmen](https://commons.wikimedia.org/wiki/File:%E9%BE%99%E9%97%A8%E7%9F%B3%E7%AA%9F%E4%B8%BB%E7%AA%9F_-_panoramio_%281%29.jpg) | 江上清风1961 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+
+## Additional guide photos
+
+| Destination | Photograph | Photographer | License |
+| --- | --- | --- | --- |
+| [Beijing](beijing-mutianyu.jpg) | [Mutianyu Great Wall in autumn](https://commons.wikimedia.org/wiki/File:Mutianyu,_grande_muraglia_cinese,_veduta_%28autunno_2024%29_24.jpg) | Francesco Bini | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [Shanghai](shanghai-yu-garden.jpg) | [Tingtao Tower and Jade Water Corridor in Yu Garden](https://commons.wikimedia.org/wiki/File:View_in_Yu_Garden,_Shanghai.JPG) | Jpbowen | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [Guangzhou](guangzhou-har-gow.jpg) | [Har gow at Canal Luna](https://commons.wikimedia.org/wiki/File:Har_Gow_at_Canal_Luna_restaurant%2C_InterContinental_Guangzhou_Exhibition_Center_%2820180923125523%29.jpg) | N509FZ | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| [Shenzhen](shenzhen-dafen.jpg) | [Artists at work in Dafen Oil Painting Village](https://commons.wikimedia.org/wiki/File:Artists_at_work_in_Dafen_Oil_Painting_Village.jpg) | Mx. Granger | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |

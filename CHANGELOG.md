@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a first-outing shortlist with visual cues on the homepage, representative cover photos in all destination guides, and credited photos of Mutianyu, Yu Garden, Guangzhou dim sum, and Dafen’s painting studios.
+
 - Added a Shanghai day-trip booking calendar for Hangzhou and Suzhou. It explains when to wait for venue confirmation before buying rail, how to book with a child's passport, and which visits work if the main booking falls through.
 
 - Expanded the homepage into an annotated index of all 18 destination guides, with side-by-side itinerary choices and direct links to passport bookings, payment setup, and late-airport arrivals. Added credited photos for Hangzhou and Suzhou to the gallery.

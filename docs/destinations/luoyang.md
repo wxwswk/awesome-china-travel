@@ -2,6 +2,10 @@
 
 Stop in Luoyang between Xi’an and Beijing for the Buddhist carvings at the Longmen Grottoes and the palace remains and old streets around Yingtianmen. Book **three nights for two full sightseeing days**, with the trains on separate arrival and departure days. [UNESCO’s Longmen Grottoes listing](https://whc.unesco.org/en/list/1003/) · [Luoyang’s old-city sights, in Chinese](https://www.ly.gov.cn/public-jc/2024/06-13/6103.html)
 
+![Vairocana Buddha and attendants carved into the limestone of Fengxian Temple](../../assets/destinations/luoyang.jpg)
+
+*Longmen’s cliff-carved figures at Fengxian Temple.* [Photo credit](../../assets/destinations/README.md)
+
 Visitor information checked 8 December 2026.
 
 ## Arrive and choose a base

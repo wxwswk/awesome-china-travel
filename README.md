@@ -1,8 +1,8 @@
 # Awesome China Travel
 
-**An English-language guide to mainland China for travelers with foreign passports.** Explore 18 destination guides and ready-to-use itineraries, then check entry rules, book trains and attractions, and prepare for your first night.
+**An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 18 destination guides, then find the booking steps and local details to make the trip happen.
 
-[Check entry before paying](docs/essentials/entry.md) · [Compare itineraries](#itineraries) · [Explore destinations](#destinations)
+[🗺️ Choose a city](#destinations) · [🧭 Compare itineraries](#itineraries) · [🛂 Check entry before paying](docs/essentials/entry.md)
 
 <p align="center">
   <a href="docs/destinations/beijing.md"><img src="assets/destinations/beijing.jpg" width="31%" alt="Temple of Heaven’s blue roof above the marble terraces in Beijing"></a>
@@ -14,13 +14,20 @@
 
 [Start here](#start-here) · [Destinations](#destinations) · [Itineraries](#itineraries) · [Cultural differences](#cultural-differences) · [Travel resources](#travel-resources) · [Contribute](#contribute)
 
+## Pick a first outing
+
+- 🧱 **[Walk between watchtowers at Mutianyu](docs/itineraries/beijing-with-kids-or-adults.md#adults-only).** Take the cable car for a shorter climb, then give yourself time to stop and look back along the Great Wall.
+- 🥟 **[Spend a morning over dim sum in Liwan](docs/destinations/guangzhou.md#plan-two-or-three-sightseeing-days).** Share a few baskets and walk the shaded arcades of Enning Road. If you book Chen Clan Academy, look up at its roof figures.
+- 🛶 **[Follow the Yulong River between the hills](docs/destinations/guilin-yangshuo.md#pick-a-yulong-river-raft-or-a-shore-walk).** Take a raft if the route suits your group, or pick a stretch of the shore and stop in a village.
+- 🎨 **[Look into the studio lanes of Dafen](docs/destinations/shenzhen.md#painting-studios-in-longgang).** Walk past the easels and framed canvases, or ask a studio about a painting session.
+
 ## Start here
 
-- **Before paying for flights.** [Check how you can enter](docs/essentials/entry.md) with your passport and exact route. Compare [30-day and mutual waivers](docs/essentials/entry.md#2-ordinary-passport-visa-waivers), [240-hour visa-free transit](docs/essentials/entry.md#3-240-hour-visa-free-transit), and [a worked flight-connection example](docs/essentials/entry.md#compare-a-nonstop-exit-with-a-connection).
-- **Choose your pace.** [Plan from scratch](docs/planning/start-here.md), [count your usable days if flights take part of the week](docs/planning/start-here.md#if-you-have-one-calendar-week), and keep dates, costs, and deadlines in the [private trip worksheet](docs/planning/trip-worksheet.md).
-- **Book with your passport.** [Buy China Railway tickets and check child fares](docs/essentials/transport.md#book-a-china-railway-ticket). Check the booking steps for [Beijing’s Palace Museum and other timed sights](docs/destinations/beijing-booking.md) or the [Chengdu Panda Base](docs/destinations/chengdu.md#reserve-from-abroad-with-passports).
-- **Set up your phone and payments.** [Compare international roaming, travel eSIMs, and local SIMs](docs/essentials/money-connectivity.md#choose-a-plan-for-your-phone). Check [Telegram, Instagram, WhatsApp, YouTube, X, and other apps](docs/essentials/money-connectivity.md#use-your-usual-apps-in-mainland-china), [keep access to bank verification texts](docs/essentials/money-connectivity.md#set-up-data-calls-and-bank-texts-before-departure), and [set up Alipay or WeChat Pay](docs/essentials/money-connectivity.md#set-up-payments-before-departure).
-- **Get from the airport to your hotel.** Save the [first 24 hours](docs/essentials/first-24-hours.md) and the [English–Chinese travel card](docs/essentials/travel-card.md) offline. Learn to [buy a metro ticket](docs/essentials/transport.md#take-your-first-metro-ride) or [find your DiDi and message the driver](docs/essentials/transport.md#book-and-find-a-didi).
+- 🛂 **Before paying for flights.** [Check how you can enter](docs/essentials/entry.md) with your passport and exact route. Compare [30-day and mutual waivers](docs/essentials/entry.md#2-ordinary-passport-visa-waivers), [240-hour visa-free transit](docs/essentials/entry.md#3-240-hour-visa-free-transit), and [a worked flight-connection example](docs/essentials/entry.md#compare-a-nonstop-exit-with-a-connection).
+- 🗓️ **Choose your pace.** [Plan from scratch](docs/planning/start-here.md), [count your usable days if flights take part of the week](docs/planning/start-here.md#if-you-have-one-calendar-week), and keep dates, costs, and deadlines in the [private trip worksheet](docs/planning/trip-worksheet.md).
+- 🎟️ **Book with your passport.** [Buy China Railway tickets and check child fares](docs/essentials/transport.md#book-a-china-railway-ticket). Check the booking steps for [Beijing’s Palace Museum and other timed sights](docs/destinations/beijing-booking.md) or the [Chengdu Panda Base](docs/destinations/chengdu.md#reserve-from-abroad-with-passports).
+- 📱 **Set up your phone and payments.** [Compare international roaming, travel eSIMs, and local SIMs](docs/essentials/money-connectivity.md#choose-a-plan-for-your-phone). Check [Telegram, Instagram, WhatsApp, YouTube, X, and other apps](docs/essentials/money-connectivity.md#use-your-usual-apps-in-mainland-china), [keep access to bank verification texts](docs/essentials/money-connectivity.md#set-up-data-calls-and-bank-texts-before-departure), and [set up Alipay or WeChat Pay](docs/essentials/money-connectivity.md#set-up-payments-before-departure).
+- 🚇 **Get from the airport to your hotel.** Save the [first 24 hours](docs/essentials/first-24-hours.md) and the [English–Chinese travel card](docs/essentials/travel-card.md) offline. Learn to [buy a metro ticket](docs/essentials/transport.md#take-your-first-metro-ride) or [find your DiDi and message the driver](docs/essentials/transport.md#book-and-find-a-didi).
 
 **Landing after midnight without data or a working wallet?** Save the steps for [Beijing Daxing](docs/essentials/first-24-hours.md#beijing-daxing-after-midnight), [Shanghai Pudong T2](docs/essentials/first-24-hours.md#shanghai-pudong-t2-after-midnight), or [Guangzhou Baiyun T3](docs/essentials/first-24-hours.md#guangzhou-baiyun-t3-after-midnight).
 
@@ -62,7 +69,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 - **[Lijiang](docs/destinations/lijiang.md)** · Naxi old towns, canals, and mountain views. [Check Jade Dragon Snow Mountain tickets and access](docs/destinations/lijiang.md#book-jade-dragon-snow-mountain) before setting aside the day.
 
 <details>
-<summary>Destination photo gallery and credits</summary>
+<summary>📷 Destination photo gallery and credits</summary>
 
 <p>
   <a href="docs/destinations/beijing.md"><img src="assets/destinations/beijing.jpg" width="31%" alt="Hall of Prayer for Good Harvests at the Temple of Heaven"></a>

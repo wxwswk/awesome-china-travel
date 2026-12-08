@@ -2,6 +2,10 @@
 
 Give Yunnan’s capital **two full days** for Green Lake, the old streets, and time for a museum or a meal at an unhurried pace. Add a day for the Stone Forest. Stay downtown for a first visit and check which station your onward train uses before choosing the last night’s hotel.
 
+![Stone Forest limestone pinnacles reflected in a pond near Kunming](../../assets/destinations/kunming.jpg)
+
+*Limestone pinnacles at the Shilin Stone Forest.* [Photo credit](../../assets/destinations/README.md)
+
 Visitor information checked 7 December 2026.
 
 ## Arrive and choose a base

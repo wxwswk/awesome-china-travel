@@ -2,6 +2,10 @@
 
 Suzhou 苏州 combines walled classical gardens with canal-side streets in the old city. One visit can pair a garden with a walk around Pingjiang Road. An overnight stay gives you a quieter morning and room for another garden or the museum. The Humble Administrator’s Garden and the Lingering Garden are among the nine gardens listed by UNESCO. [Classical Gardens of Suzhou](https://whc.unesco.org/en/list/813/)
 
+![Classical pavilions and trees reflected in the pond at Master of the Nets Garden](../../assets/destinations/suzhou.jpg)
+
+*The pond at Suzhou’s Master of the Nets Garden.* [Photo credit](../../assets/destinations/README.md)
+
 Rail and admission guidance checked on 7 December 2026.
 
 ## Arrive and choose a base

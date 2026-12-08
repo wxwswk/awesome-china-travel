@@ -2,6 +2,10 @@
 
 Stay **three nights for two full sightseeing days**. Chongqing suits travelers who want river views, public transport as part of the visit, and meals built around noodles or hotpot. The city center sits on several levels. Allow extra time for hills and save one indoor stop for rain or low visibility.
 
+![Illuminated Qiansimen Bridge and Hongyadong beside the Jialing River](../../assets/destinations/chongqing.jpg)
+
+*Hongyadong and Qiansimen Bridge after dark.* [Photo credit](../../assets/destinations/README.md)
+
 Airport, rail, and attraction guidance checked on **7 December 2026**. Confirm ticket availability and temporary closures for your date.
 
 ## Arrive and choose a base

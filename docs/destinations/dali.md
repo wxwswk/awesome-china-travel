@@ -2,6 +2,10 @@
 
 Give Dali **two full days** for the Old Town beneath Cangshan and an outing along Erhai Lake. Add a third day for a mountain visit or more time in the villages. For a first stay, choose a hotel near an Old Town gate so you can walk to dinner after a day out.
 
+![Three Pagodas of Chongsheng Temple with Cangshan behind them](../../assets/destinations/dali.jpg)
+
+*Dali’s Three Pagodas below Cangshan.* [Photo credit](../../assets/destinations/README.md)
+
 Visitor information checked 7 December 2026.
 
 ## Arrive and choose a base

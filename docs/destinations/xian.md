@@ -2,6 +2,10 @@
 
 Allow **two to three full days** for Xi'an. Outside the city, the Terracotta Warriors were made for the mausoleum of Qin Shi Huang, the first emperor of a unified China. In town, the walls and gate towers frame the old center. The Big Wild Goose Pagoda belongs to the story of Tang-era Chang'an and its Buddhist connections along the Silk Roads. [UNESCO's mausoleum listing](https://whc.unesco.org/en/list/441/) · [China National Tourist Office's Xi'an guide](https://www.cnto.org.uk/wp-content/uploads/2025/03/xian-travel-guide.pdf)
 
+![Rows of terracotta figures standing in the excavation hall of Pit 1](../../assets/destinations/xian.jpg)
+
+*The Terracotta Warriors in Pit 1 outside Xi’an.* [Photo credit](../../assets/destinations/README.md)
+
 Visitor information checked 7 December 2026.
 
 ## Arrive and choose a base

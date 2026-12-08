@@ -26,7 +26,7 @@ Use an existing city page as a model and cover the following for a first-time vi
 
 Use the [travel case template](docs/project/travel-case-template.md) to propose a route. A case should name its intended traveler, usable sightseeing days, hotel changes, key bookings, and a smaller plan for when something falls through. For a new official resource, include the traveler task it supports, any access or language requirements, and the date you checked it.
 
-For a homepage photo, choose a recognizable landmark, streetscape, or landscape that represents the city. Crop it to **640 × 420 pixels** and match the other images in the gallery row. Check the subject and alignment at desktop and phone widths on GitHub. Credit the photographer, link the license, and note any crop or resize. [Photo credit format](assets/destinations/README.md)
+For a homepage or guide photo, choose a recognizable landmark, streetscape, meal, or landscape that helps the reader picture the outing. Use a source that permits redistribution and cropping. Crop it to **640 × 420 pixels**, write image descriptions for readers using screen readers, and check the subject and alignment at desktop and phone widths on GitHub. In guides, put the photo near the sight or meal it shows. Credit the photographer, link the license, and note any crop or resize. [Photo credit format](assets/destinations/README.md)
 
 ## Verify and submit
 

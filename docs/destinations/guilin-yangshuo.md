@@ -2,6 +2,10 @@
 
 Guilin is the easiest first stop after a late flight, with riverside walks in the city the next morning. Stay in Yangshuo for time among the karst hills, and decide whether you want the restaurants of West Street, a quieter Yulong River village, or Xingping’s stretch of the Li River.
 
+![Tour boats on the Li River under rows of karst hills](../../assets/destinations/guilin-yangshuo.jpg)
+
+*Boats threading between the karst hills along the Li River.* [Photo credit](../../assets/destinations/README.md)
+
 Airport, railway, and attraction sources checked on **7 December 2026**. [Four or five days in Guilin and Yangshuo](../itineraries/guilin-yangshuo.md)
 
 ## Arrive and choose a base

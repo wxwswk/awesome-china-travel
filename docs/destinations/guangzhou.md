@@ -1,6 +1,12 @@
 # Guangzhou
 
-Guangzhou 广州 pairs old arcaded streets and Cantonese teahouses with the Pearl River 珠江 skyline. Two sightseeing days give you time for Liwan’s historic streets and the riverfront. A third day adds Yuexiu’s parks and history or gives you room to move a timed visit. [Guangzhou’s visitor guide](https://www.eguangzhou.gov.cn/gzlatest/content/post_38721.html)
+Share a few baskets of dim sum in Liwan, then walk beneath Enning Road’s arcades. Save a second day to look across the Pearl River 珠江 at Canton Tower. With a third day in Guangzhou 广州, add Yuexiu’s parks and old streets or move a timed visit to suit your pace. [Guangzhou’s visitor guide](https://www.eguangzhou.gov.cn/gzlatest/content/post_38721.html)
+
+[🧭 Plan food and architecture days](#plan-two-or-three-sightseeing-days) · [🥟 Order your first meal](#at-the-table) · [🎟️ Book a museum or the tower](#reserve-the-museum-or-tower-you-want) · [🚇 Arrive and choose a base](#arrive-and-choose-a-base)
+
+![Canton Tower rising above the Pearl River and Guangzhou’s skyline](../../assets/destinations/guangzhou.jpg)
+
+*Canton Tower and the Pearl River skyline.* [Photo credit](../../assets/destinations/README.md)
 
 Airport, railway, and visitor booking sources checked on 7 December 2026.
 
@@ -71,6 +77,10 @@ Times are estimates for the visits themselves. Allow extra time for meals, trans
 Check each destination’s entry requirements and your basis for re-entering mainland China before booking. Keep border crossings off a day with a tight onward flight. [Visa-free transit from Baiyun to Hong Kong by rail](../itineraries/guangzhou-shenzhen.md#use-visa-free-transit-by-train-to-hong-kong) · [Entry on a foreign passport](../essentials/entry.md) · [Official border and transport lookups](../resources.md)
 
 ## At the table
+
+![Four har gow shrimp dumplings in a bamboo steamer in Guangzhou](../../assets/destinations/guangzhou-har-gow.jpg)
+
+*Har gow shrimp dumplings at Canal Luna in Guangzhou.* [Photo credit](../../assets/destinations/README.md#additional-guide-photos)
 
 Try a Cantonese morning tea meal 早茶 with dim sum, or order wonton noodles 云吞面 for a short lunch. In Liwan, compare the menu before you order a full serving of roast meat or a soup with several people. If ingredients matter, ask about fillings, broth, and sauces before ordering. [Guangzhou’s neighborhood dining guide](https://www.eguangzhou.gov.cn/gzspecialreports/139thCantonFair/content/post_42619.html) · [Offline travel card](../essentials/travel-card.md)
 

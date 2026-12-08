@@ -1,6 +1,12 @@
 # Shenzhen
 
-Shenzhen 深圳 is a useful base for a museum and skyline day in Futian, a waterfront or historic-street day in Nanshan, and onward travel to Hong Kong. Pick one district for a short stay. The city is spread out, so use a different day for a long transfer or a border crossing. [Shenzhen’s city walks](https://www.sz.gov.cn/en_szgov/news/latest/content/post_11574970.html)
+Browse paintings in Dafen’s studio lanes, take in the Futian skyline, or save an afternoon for the waterfront in Shekou. Shenzhen 深圳 is spread out, so choose one area for a short stay. Use a separate day for a long transfer or a crossing to Hong Kong. [Shenzhen’s city walks](https://www.sz.gov.cn/en_szgov/news/latest/content/post_11574970.html)
+
+[🧭 Plan a day or two](#plan-one-or-two-sightseeing-days) · [🎨 Visit the studio lanes](#painting-studios-in-longgang) · [🍽️ Find a meal](#at-the-table) · [🚇 Arrive and choose a base](#arrive-and-choose-a-base)
+
+![Civic Center’s broad roof and Futian’s high-rises in Shenzhen](../../assets/destinations/shenzhen.jpg)
+
+*Shenzhen Civic Center backed by Futian’s towers.* [Photo credit](../../assets/destinations/README.md)
 
 Airport, railway and museum sources checked on 7 December 2026.
 
@@ -44,6 +50,10 @@ Allow the time below for each visit, plus transfers and queues. For one sightsee
 ### Painting studios in Longgang
 
 - **Dafen Oil Painting Village 大芬油画村 (about 2 hours plus travel).** Take Line 3 to Dafen 大芬 for working studios and painting shops. Ask a specific studio about timing, price and materials if you want a hands-on session. Save **Dafen Art Museum 大芬美术馆** as an indoor option after checking that the exhibition you want is open. Give Dafen its own block and return to Futian for dinner. [Dafen transport and district guide](https://www.sz.gov.cn/en_szgov/life/cultural/cultural/content/post_10866778.html) · [Dafen museum and studio overview](https://www.sz.gov.cn/en_szgov/aboutsz/photos/content/post_12264255.html)
+
+![Artists working among framed paintings in an alley in Dafen](../../assets/destinations/shenzhen-dafen.jpg)
+
+*Artists at work in Dafen Oil Painting Village.* [Photo credit](../../assets/destinations/README.md#additional-guide-photos)
 
 ## Continue to Hong Kong or Macao
 

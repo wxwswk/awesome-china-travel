@@ -2,6 +2,10 @@
 
 Stop in Shenyang between Harbin and Beijing for the early Qing palace and the streets of the old city. Book **three nights for two full sightseeing days**, with your arrival and departure on separate days.
 
+![The red octagonal Dazheng Hall at Shenyang Imperial Palace under a blue sky](../../assets/destinations/shenyang.jpg)
+
+*Dazheng Hall in the Shenyang Imperial Palace.* [Photo credit](../../assets/destinations/README.md)
+
 Visitor information checked 7 December 2026.
 
 ## Arrive and choose a base
