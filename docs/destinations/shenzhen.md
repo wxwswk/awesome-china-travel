@@ -19,7 +19,9 @@ Airport, railway and museum sources checked on 7 December 2026.
 | **Stay in Futian 福田** | Choose a hotel near a station you will use for Civic Center, the history museum, or a Futian train. Check the metro exit and the street-level entrance to your hotel. |
 | **Stay in Nanshan 南山** | Consider Houhai 后海 for waterfront walks or Shekou 蛇口 if you have a confirmed ferry from Shekou Cruise Homeport. Check the time to cross town if your train leaves from Shenzhen North. |
 
-[Airport metro and service hours](https://www.szairport.com/szairporten/ditie/zlm_tt.shtml) · [City metro stations](https://www.sz.gov.cn/en_szgov/life/transport/metro/content/post_12870342.html) · [Shenzhen railway stations](https://www.sz.gov.cn/en_szgov/life/transport/trains/content/post_11538776.html) · [Offline arrival checklist](../essentials/first-24-hours.md)
+[Airport metro and service hours](https://www.szairport.com/szairporten/ditie/zlm_tt.shtml) · [City metro stations](https://www.sz.gov.cn/en_szgov/life/transport/metro/content/post_12870342.html) · [Shenzhen railway stations](https://www.sz.gov.cn/en_szgov/life/transport/trains/content/post_11538776.html)
+
+**Landing after midnight?** Save the [T3 route to Futian without data or a working wallet](../essentials/first-24-hours.md#shenzhen-baoan-t3-after-midnight). It gives the 24-hour help desk, ATMs, taxi queue, and first morning metro.
 
 ## Plan one or two sightseeing days
 

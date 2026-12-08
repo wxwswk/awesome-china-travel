@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Shenzhen Bao’an T3 arrival plan for travelers without data, a wallet, or RMB. It gives the 24-hour help desk, card-compatible ATM options, passport Wi-Fi, and late-night and morning routes to Futian.
+
 - Added a first-outing shortlist with visual cues on the homepage, representative cover photos in all destination guides, and credited photos of Mutianyu, Yu Garden, Guangzhou dim sum, and Dafen’s painting studios.
 
 - Added a Shanghai day-trip booking calendar for Hangzhou and Suzhou. It explains when to wait for venue confirmation before buying rail, how to book with a child's passport, and which visits work if the main booking falls through.
