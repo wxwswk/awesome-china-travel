@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a 24-hour Shanghai transit comparison for an Indian ordinary passport, with airline and border checks before paying, a temporary permit walkthrough for switching airports, and an overnight ground transfer fallback.
+
 - Added a four-full-day winter comparison for one-hotel trips in Harbin and Guangzhou, with January climate averages, child-friendly warm stops, and park and museum booking checks.
 
 - Added Dazu as a day trip from Chongqing, with a credited Baodingshan photo, rail and coach options, passport and child ticket steps, and separate family and adults-only routes.
