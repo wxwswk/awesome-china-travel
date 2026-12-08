@@ -41,6 +41,8 @@ Open the MFA agreement list, find the passport’s issuing country, and check **
 
 For example, **Thai ordinary passports** qualify for up to **30 days per stay** under the China–Thailand agreement, subject to **90 days in any 180-day period**. Save recent arrival and departure dates if you travel often. Use the eligibility terms of your own agreement at the staffed border counter and confirm the authorized period. [MFA agreement list](https://cs.mfa.gov.cn/lh/lhqz_149493/list/202607/t20260713_11981384.html) · [Thai MFA agreement notice](https://mfa.go.th/en/content/thcn280124) · [NIA explanation of cumulative stays](https://en.nia.gov.cn/n147418/n147463/c183401/content.html)
 
+With a **Malaysian ordinary passport**, the China–Malaysia agreement requires **six months of remaining passport validity** and allows up to **30 days per entry** within a rolling **90 days in any 180-day period**. [Compare an uninterrupted 34-day stay with a Hong Kong visit and two mainland entries](malaysian-passport-entry.md). [Chinese Embassy in Malaysia FAQ](https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm)
+
 ## 3. 240-hour visa-free transit
 
 The NIA’s current policy includes ordinary passports from **57 countries** and **65 designated ports** in **24 provincial-level regions**. The latest published nationality additions are Kyrgyzstan and Vietnam, effective 20 August 2026. Permitted areas cover particular territories within those regions. Check the table for your exact itinerary. [Current NIA policy and port table](https://en.nia.gov.cn/n147418/n147463/c183412/content.html) · [NIA August update](https://en.nia.gov.cn/n147418/n147468/c217849/content.html)

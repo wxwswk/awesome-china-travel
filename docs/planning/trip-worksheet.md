@@ -22,6 +22,12 @@ Choose a sample route to fill in the worksheet. [Four days in Shanghai with a wo
 | Payment methods, mobile data and offline backup |  |
 | Mobility or dietary needs to confirm with transport and hotels |  |
 
+If your trip leaves and re-enters mainland China, copy this row for each stay and traveler. Check admission for the place you visit in between and record it separately. For a cumulative visa-free limit, record previous mainland arrival and departure dates and how each stay was authorized. [Example with a Hong Kong visit between two mainland stays](../essentials/malaysian-passport-entry.md)
+
+| Traveler and stay | Entry port and date | Entry basis and prior days used if applicable | Planned exit port and date | Authorized departure deadline |
+| --- | --- | --- | --- | --- |
+|  |  |  |  |  |
+
 Verify each traveler's entry basis before paying for bookings with restrictive terms. Pick one date format for the entire trip, such as YYYY-MM-DD, and record ticket release and cancellation reminders in the operator's stated timezone. [Mainland entry guide](../essentials/entry.md) · [Tourist visa application example in Manila](../essentials/entry.md#apply-for-a-tourist-visa-in-manila) · [Compare nonstop and connecting exit flights](../essentials/entry.md#compare-a-nonstop-exit-with-a-connection) · [Mainland flight connections](../destinations/harbin.md#verify-entry-before-buying-flights) · [Payments and connectivity](../essentials/money-connectivity.md)
 
 ## Daily plan

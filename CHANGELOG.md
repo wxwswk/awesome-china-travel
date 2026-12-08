@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Malaysian passport entry example comparing a continuous 34-day visit with separate Shenzhen and Guangzhou stays around a Hong Kong visit. The worksheet can now record each mainland entry and departure deadline.
+
 - Added Nanjing’s museum, Ming city wall, and old-city routes with passport and family booking. The Shanghai side-trip comparison now covers Suzhou and Nanjing in one week, corrects the Suzhou Museum booking date, and gives a rainy Monday fallback.
 
 - Added a Shekou-to-Hong Kong Airport guide comparing the SkyPier ferry and Shenzhen Bay land crossing, with operating-carrier checks, checked baggage and timing for a 16:00 flight.
