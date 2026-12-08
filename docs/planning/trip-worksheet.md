@@ -12,6 +12,7 @@ Choose a sample route to fill in the worksheet. [Four days in Shanghai with a wo
 | Traveling with children or adults only, and preferred pace |  |
 | Passport nationality and document type for each traveler |  |
 | Entry basis, official source and date checked |  |
+| If applying for a visa, online submission, passport drop-off and collection dates |  |
 | First mainland border inspection port, terminal, local date and time |  |
 | Final mainland exit port, terminal, local date and time |  |
 | For visa-free transit, all segments and connections, including operating flight numbers and the countries or regions immediately before and after mainland China |  |
@@ -21,7 +22,7 @@ Choose a sample route to fill in the worksheet. [Four days in Shanghai with a wo
 | Payment methods, mobile data and offline backup |  |
 | Mobility or dietary needs to confirm with transport and hotels |  |
 
-Verify each traveler's entry basis before paying for bookings with restrictive terms. Pick one date format for the entire trip, such as YYYY-MM-DD, and record ticket release and cancellation reminders in the operator's stated timezone. [Mainland entry guide](../essentials/entry.md) · [Compare nonstop and connecting exit flights](../essentials/entry.md#compare-a-nonstop-exit-with-a-connection) · [Mainland flight connections](../destinations/harbin.md#verify-entry-before-buying-flights) · [Payments and connectivity](../essentials/money-connectivity.md)
+Verify each traveler's entry basis before paying for bookings with restrictive terms. Pick one date format for the entire trip, such as YYYY-MM-DD, and record ticket release and cancellation reminders in the operator's stated timezone. [Mainland entry guide](../essentials/entry.md) · [Tourist visa application example in Manila](../essentials/entry.md#apply-for-a-tourist-visa-in-manila) · [Compare nonstop and connecting exit flights](../essentials/entry.md#compare-a-nonstop-exit-with-a-connection) · [Mainland flight connections](../destinations/harbin.md#verify-entry-before-buying-flights) · [Payments and connectivity](../essentials/money-connectivity.md)
 
 ## Daily plan
 

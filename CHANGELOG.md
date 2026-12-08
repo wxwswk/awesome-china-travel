@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Beijing round-trip entry example for a Philippine ordinary passport, covering Manila’s tourist visa documents, online review, passport submission, and arrival steps.
+
 - Added a seven-day Yunnan round trip from Kunming that compares Dali and Lijiang, accounts for all six hotel nights and both rail legs, and works back from an early flight. Added a credited Erhai Lake photo.
 
 - Added a one-night Shaxi guide between Dali and Lijiang, with a Yujin Bridge photo, both road-booking steps, separate family and adult plans, and a fallback for a failed pickup.
