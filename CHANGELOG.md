@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added Shanghai cruise entry examples for U.S. passport holders comparing a Japan round trip with a fly-in and sail-out route to Busan. Includes group filing, onward cruise documents, arrival forms, and Wusongkou transfers.
+
 - Added a nine-day Beijing–Chengdu itinerary with one hotel move, a comparison with adding Xi’an, direct rail and airport choices, and separate family and adults-only days for the Great Wall and pandas.
 
 - Added two nights in Pingyao between Xi’an and Beijing, with separate entry checks, a Taiyuan South train fallback, gate pickups, passport ticket guidance, family and adult plans, and a credited market-street photo.
