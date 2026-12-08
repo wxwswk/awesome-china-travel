@@ -10,7 +10,7 @@ Search [China Railway 12306](https://www.12306.cn/en/) for **Shanghai Hongqiao �
 | --- | --- |
 | **Nanjing Railway Station 南京站** | This station is by the north side of Xuanwu Lake. For **Nanjing Museum**, take southbound Line 3 to **Daxinggong 大行宫** and change to eastbound Line 2 for **Minggugong 明故宫**. For the old city, stay on Line 3 as far as **Wudingmen 武定门** and walk toward Laomendong 老门东. |
 | **Nanjing South Railway Station 南京南站** | For the museum, take **Line 6 toward Qixiashan 栖霞山** directly to **Minggugong**. For the old city, take Line 3 toward **Linchang 林场** to **Wudingmen**. |
-| **Nanjing Lukou International Airport (NKG, 南京禄口国际机场)** | Follow Metro Line S1 to Nanjing South and check the display for Line 6 service if you’re continuing to Minggugong. The lines have through-running service. Compare the official taxi queue for a late arrival or several bags. |
+| **Nanjing Lukou International Airport (NKG, 南京禄口国际机场)** | Follow Metro Line S1 to Nanjing South and check the display for Line 6 service if you’re continuing to Minggugong. The lines have through-running service. For a late arrival, save the [T2 route to Xinjiekou without data or RMB](../essentials/first-24-hours.md#nanjing-lukou-t2-after-midnight). |
 
 [Railway station locations](https://english.nanjing.gov.cn/LivinginNanjing/Transportation/202405/t20240508_4661013.html) · [Line 6 and airport line service](https://www.nanjing.gov.cn/msxx/202609/t20260929_5919052.html) · [Metro route map](https://maps.amap.com/ssr/subway/nanjing-3201) · [Metro ticket payment](https://english.nanjing.gov.cn/LivinginNanjing/Transportation/202405/t20240508_4660988.html)
 

@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Nanjing Lukou T2 night-arrival route to Xinjiekou with offline airport help, foreign-card ATMs, the official taxi queue, a conditional coach, public overnight seating, and a morning metro connection.
+
 - Added a Sanxingdui day trip from Chengdu with passport and email booking, child fare checks, an afternoon rail return, separate family and adult routes, and a credited bronze-mask photo.
 
 - Added a Vietnamese passport example for Guangzhou and Shenzhen with a Hong Kong rail exit, advance Hong Kong visitor permission, a dated onward ticket, and the mainland tourist visa needed for a direct return to Vietnam.
