@@ -1,6 +1,6 @@
 # Awesome China Travel
 
-**An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 20 destination guides, then find the booking steps and local details to make the trip happen.
+**An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 21 destination guides, then find the booking steps and local details to make the trip happen.
 
 [🗺️ Choose a city](#destinations) · [🧭 Compare itineraries](#itineraries) · [🛂 Check entry before paying](docs/essentials/entry.md)
 
@@ -52,6 +52,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 - **[Xi’an](docs/destinations/xian.md)** · Qin archaeology, city walls, and noodle shops. [Book the Terracotta Warriors with passports](docs/destinations/xian.md#book-the-terracotta-warriors-with-a-passport).
 - **[Luoyang](docs/destinations/luoyang.md)** · Longmen’s Buddhist cliff carvings, Grand Canal collections, and tomb murals. [Pick an indoor backup](docs/destinations/luoyang.md#choose-an-indoor-or-shorter-outing) before choosing train dates.
 - **[Wuhan](docs/destinations/wuhan.md)** · Yangtze riverfront, ancient bronzes, and a walk-up fossil museum. [Compare the ticketed and walk-up options](docs/destinations/wuhan.md#plan-two-full-days) for a rail stop.
+- **[Changsha](docs/destinations/changsha.md)** · Han-dynasty silk and lacquerware, the Xiang River, and rice noodles. [Fit a two-night stop](docs/destinations/changsha.md#plan-two-nights) between Wuhan and Guangzhou.
 
 ### South
 
@@ -90,8 +91,13 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 <p>
   <a href="docs/destinations/xian.md"><img src="assets/destinations/xian.jpg" width="31%" alt="Rows of terracotta figures in Pit 1 outside Xi’an"></a>
   <a href="docs/destinations/luoyang.md"><img src="assets/destinations/luoyang.jpg" width="31%" alt="Limestone Buddha and figures carved at Longmen’s Fengxian Temple near Luoyang"></a>
+  <br><sub>Xi’an · Luoyang</sub>
+</p>
+
+<p>
   <a href="docs/destinations/wuhan.md"><img src="assets/destinations/wuhan.jpg" width="31%" alt="Golden roofs of Yellow Crane Tower above green trees in Wuhan"></a>
-  <br><sub>Xi’an · Luoyang · Wuhan</sub>
+  <a href="docs/destinations/changsha.md"><img src="assets/destinations/changsha.jpg" width="31%" alt="A boat on the Xiang River beside the tree-lined shore and towers of Changsha"></a>
+  <br><sub>Wuhan · Changsha</sub>
 </p>
 
 <p>
@@ -161,6 +167,7 @@ Count from the day you land in mainland China through the day you depart. [Compa
 - **From Chongqing** · [Walk past the cliff carvings at Dazu](docs/destinations/dazu.md), with staffed passport tickets, a short family visit, and an optional Beishan stop.
 - **Between Dali and Lijiang** · [Spend one night in Shaxi](docs/destinations/shaxi.md#decide-whether-to-stop) for the Tea Horse Road market and a river walk, or continue by direct train.
 - **Between major cities** · Stop for [Shenyang’s Imperial Palace](docs/destinations/shenyang.md#plan-your-time-in-shenyang) between Harbin and Beijing, [Luoyang’s grottoes](docs/destinations/luoyang.md#book-the-two-rail-legs) between Xi’an and Beijing, or [Wuhan’s museums](docs/destinations/wuhan.md#book-the-two-rail-legs) between Beijing and Guangzhou.
+- **Between Wuhan and Guangzhou** · [Spend two nights in Changsha](docs/destinations/changsha.md#book-both-rail-legs) for Mawangdui’s Han-dynasty collections and a Xiang River walk.
 - **Across a border** · Check the passport and transfer steps for [Hong Kong or Macao from the Pearl River Delta](docs/itineraries/guangzhou-shenzhen.md#choose-the-final-leg) or [Laos by train from Kunming](docs/destinations/kunming.md#continue-to-laos-by-train).
 
 ## Cultural differences

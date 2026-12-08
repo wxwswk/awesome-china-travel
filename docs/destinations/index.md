@@ -21,7 +21,7 @@ Use this index to find a published guide or identify a place to research. Each r
 | East | Shandong 山东 | Qingdao 青岛, Jinan 济南, Qufu 曲阜 |
 | Central | Henan 河南 | [Luoyang 洛阳](luoyang.md), Zhengzhou 郑州, Kaifeng 开封 |
 | Central | Hubei 湖北 | [Wuhan 武汉](wuhan.md), Yichang 宜昌 |
-| Central | Hunan 湖南 | Changsha 长沙, Zhangjiajie 张家界 |
+| Central | Hunan 湖南 | [Changsha 长沙](changsha.md), Zhangjiajie 张家界 |
 | South | Guangdong 广东 | [Guangzhou 广州](guangzhou.md), [Shenzhen 深圳](shenzhen.md), Chaozhou 潮州 |
 | South | Guangxi 广西 | [Guilin and Yangshuo 桂林和阳朔](guilin-yangshuo.md), Nanning 南宁 |
 | South | Hainan 海南 | Haikou 海口, Sanya 三亚 |

@@ -20,6 +20,8 @@ Airport, railway, and visitor booking sources checked on 7 December 2026.
 
 [Guangzhou Metro facility guide](https://www.gz.gov.cn/attachment/7/7792/7792275/10648239.pdf#page=5) · [Terminal 3 shuttle guide](https://www.eguangzhou.gov.cn/gzservice/content/post_42999.html) · [Terminal 1 closure and Terminal 3 connections](https://www.eguangzhou.gov.cn/gzservice/content/post_43023.html) · [China Railway 12306](https://www.12306.cn/en/) · [Offline arrival checklist](../essentials/first-24-hours.md)
 
+Coming south from Wuhan? Compare the direct train with a [two-night Changsha stop](changsha.md#book-both-rail-legs) before reserving hotels.
+
 - **Liwan 荔湾 near Yongqing Fang 永庆坊.** Choose this area for old streets and Cantonese food. For a late arrival, check where a car can stop if your hotel is on a pedestrian lane.
 - **Yuexiu 越秀 near Beijing Road 北京路.** Consider this base if you want the central old city and a short walk for an evening meal.
 - **Zhujiang New Town 珠江新城.** Stay here for Huacheng Square 花城广场, Guangdong Museum, and river views. Compare the transfer to the railway station on your departure ticket before booking a hotel.
