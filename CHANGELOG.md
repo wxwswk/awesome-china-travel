@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Beijing Capital T3 after-midnight plan for travelers without data, a working wallet, or RMB. It covers the 24-hour help desk, passport Wi-Fi, foreign-card ATMs, the overnight bus, and the first rail connection to Wangfujing.
+
 - Added a full-day Shanghai Disneyland option with foreign-passport ticketing, child fares, refund windows, metro directions, separate family and adult routes, and weather and sold-out alternatives.
 
 - Added a Beijing round-trip entry example for a Philippine ordinary passport, covering Manila’s tourist visa documents, online review, passport submission, and arrival steps.
