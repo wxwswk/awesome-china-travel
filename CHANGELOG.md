@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Sanxingdui day trip from Chengdu with passport and email booking, child fare checks, an afternoon rail return, separate family and adult routes, and a credited bronze-mask photo.
+
 - Added a Vietnamese passport example for Guangzhou and Shenzhen with a Hong Kong rail exit, advance Hong Kong visitor permission, a dated onward ticket, and the mainland tourist visa needed for a direct return to Vietnam.
 
 - Added a six-night Shanghai plan for May Day 2027 with separate family and adults-only outings, one optional day trip, child rail and aquarium tickets, and a rain fallback for the holiday Monday.

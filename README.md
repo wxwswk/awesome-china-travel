@@ -66,7 +66,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 
 ### Southwest
 
-- **[Chengdu](docs/destinations/chengdu.md)** · Pandas, teahouses, Sichuan food, and a choice of puppet displays or Three Kingdoms history. Compare Dujiangyan and Leshan as side trips.
+- **[Chengdu](docs/destinations/chengdu.md)** · Pandas, teahouses, Sichuan food, and a choice of puppet displays or Three Kingdoms history. [Book a day at Sanxingdui](docs/itineraries/sanxingdui-from-chengdu.md) for its ancient bronze masks.
 - **[Leshan](docs/destinations/leshan.md)** · The Giant Buddha from a river boat or cliff path. [Compare the two tickets and winter access](docs/destinations/leshan.md#choose-and-book-one-buddha-view).
 - **[Chongqing](docs/destinations/chongqing.md)** · River skylines, steep neighborhoods, hotpot, and a monorail ride. Choose where to stay before matching metro exits and hillside walks.
 - **[Dazu](docs/destinations/dazu.md)** · Carved cliff reliefs and a reclining Buddha. Keep your Chongqing hotel and [compare a family visit with a longer adults-only day](docs/destinations/dazu.md#plan-a-family-or-adults-only-day).
@@ -179,7 +179,7 @@ Count from the day you land in mainland China through the day you depart. [Plan 
 
 - **From Beijing** · [Spend two nights in Datong](docs/destinations/datong.md#get-there-and-choose-a-base) for the Yungang Grottoes, with direct trains and a short family route.
 - **From Shanghai** · [Compare Hangzhou, Suzhou, and Nanjing](docs/itineraries/shanghai-side-trips.md) for West Lake, classical gardens, or archaeology and city walls. [Choose one Jiangsu day with a child](docs/itineraries/shanghai-side-trips.md#choose-suzhou-or-nanjing-for-one-day) and [check bookings without a mainland number](docs/itineraries/shanghai-side-trips.md#compare-bookings-without-a-mainland-phone-number).
-- **From Chengdu** · [Choose a day at the Leshan Giant Buddha](docs/destinations/leshan.md), or compare it with [Dujiangyan’s irrigation works and old town](docs/destinations/chengdu.md#plan-two-to-four-days).
+- **From Chengdu** · [Book Sanxingdui’s bronze masks](docs/itineraries/sanxingdui-from-chengdu.md), [choose a day at the Leshan Giant Buddha](docs/destinations/leshan.md), or [see Dujiangyan’s irrigation works and old town](docs/destinations/chengdu.md#plan-two-to-four-days).
 - **From Chongqing** · [Walk past the cliff carvings at Dazu](docs/destinations/dazu.md), with staffed passport tickets, a short family visit, and an optional Beishan stop.
 - **Between Dali and Lijiang** · [Spend one night in Shaxi](docs/destinations/shaxi.md#decide-whether-to-stop) for the Tea Horse Road market and a river walk, or continue by direct train.
 - **Between Xi’an and Beijing** · [Stay two nights in Pingyao](docs/destinations/pingyao.md#check-your-mainland-entry-basis-first) for merchant courtyards and an evening inside the walls. Check both rail legs and your mainland entry basis before booking.
