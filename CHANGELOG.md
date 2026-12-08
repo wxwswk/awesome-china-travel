@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a two-night Datong guide from Beijing with exact rail stations, Yungang’s passport kiosks and winter fares, separate family and adult routes, an Old City museum fallback, Hanging Temple climbing tickets, and a credited Cave 20 photo.
+
 - Added a Chongqing Jiangbei T3A after-midnight plan with international arrivals help, an overseas-card ATM, a conditional airport bus, a public waiting area, and the first metro to Jiefangbei.
 
 - Added a sold-out train guide using a Beijing–Shanghai family booking. It covers 12306 waitlist verification, prepayment and cutoff, switching before a waitlist issues, and checking every passenger’s seat.

@@ -5,6 +5,7 @@ Each 640 × 420 pixel image was cropped and resized from the photograph linked b
 | Destination | Photograph | Photographer | License |
 | --- | --- | --- | --- |
 | [Beijing 北京](beijing.jpg) | [Hall of Prayer for Good Harvests at the Temple of Heaven](https://commons.wikimedia.org/wiki/File:Temple_of_Heaven_-_Hall_of_Prayer_for_Good_Harvests_01.jpg) | Xiquinho Silva | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| [Datong](datong.jpg) | [Cave 20 at the Yungang Grottoes](https://commons.wikimedia.org/wiki/File:Yungang_Grottoes_Cave_20_1.jpg) | Thebrainchamber1 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [Shanghai 上海](shanghai.jpg) | [Lujiazui skyline across the Huangpu River](https://commons.wikimedia.org/wiki/File:Shanghai,_China_skyline.jpg) | Quintin Soloviev | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | [Hangzhou](hangzhou.jpg) | [Leifeng Pagoda and West Lake](https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_and_West_Lake,_Hangzhou_120529_2.jpg) | Daniel Vorndran / DXR | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | [Suzhou](suzhou.jpg) | [Master of the Nets Garden](https://commons.wikimedia.org/wiki/File:Master_of_the_Nets_Garden_Suzhou.jpg) | xiquinhosilva | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |

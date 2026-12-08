@@ -1,6 +1,6 @@
 # Awesome China Travel
 
-**An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 21 destination guides, then find the booking steps and local details to make the trip happen.
+**An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 22 destination guides, then find the booking steps and local details to make the trip happen.
 
 [🗺️ Choose a city](#destinations) · [🧭 Compare itineraries](#itineraries) · [🛂 Check entry before paying](docs/essentials/entry.md)
 
@@ -38,6 +38,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 ### North and northeast
 
 - **[Beijing](docs/destinations/beijing.md)** · Imperial courtyards, hutong lanes, and a separate day at the Great Wall. Start with [the sights that need reservations](docs/destinations/beijing.md#book-the-sites-that-anchor-your-plans).
+- **[Datong](docs/destinations/datong.md)** · Carved Buddhist caves, timber halls, and knife-cut noodles. Spend two nights for the Yungang Grottoes and the Old City.
 - **[Shenyang](docs/destinations/shenyang.md)** · Early Qing architecture and local history. Pair the Imperial Palace with Middle Street or add a night on the way from Harbin to Beijing.
 - **[Harbin](docs/destinations/harbin.md)** · Ice sculptures, snow art, and old Central Street. Check [the winter festival dates and tickets](docs/destinations/harbin.md#check-the-season-and-book-ice-and-snow-world) before fixing flights.
 
@@ -76,9 +77,14 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 
 <p>
   <a href="docs/destinations/beijing.md"><img src="assets/destinations/beijing.jpg" width="31%" alt="Hall of Prayer for Good Harvests at the Temple of Heaven"></a>
+  <a href="docs/destinations/datong.md"><img src="assets/destinations/datong.jpg" width="31%" alt="Seated stone Buddha carved into the cliff at Yungang Cave 20 near Datong"></a>
+  <br><sub>Beijing · Datong</sub>
+</p>
+
+<p>
   <a href="docs/destinations/shenyang.md"><img src="assets/destinations/shenyang.jpg" width="31%" alt="Red octagonal Dazheng Hall at Shenyang Imperial Palace"></a>
   <a href="docs/destinations/harbin.md"><img src="assets/destinations/harbin.jpg" width="31%" alt="Illuminated ice buildings at an earlier Harbin Ice and Snow World"></a>
-  <br><sub>Beijing · Shenyang · Harbin</sub>
+  <br><sub>Shenyang · Harbin</sub>
 </p>
 
 <p>
@@ -164,6 +170,7 @@ Count from the day you land in mainland China through the day you depart. [Compa
 
 ### Add a side trip or rail stop
 
+- **From Beijing** · [Spend two nights in Datong](docs/destinations/datong.md#get-there-and-choose-a-base) for the Yungang Grottoes, with direct trains and a short family route.
 - **From Shanghai** · [Compare Hangzhou and Suzhou](docs/itineraries/shanghai-side-trips.md) for West Lake and temples or classical gardens and canals. [Check venue bookings without a mainland number](docs/itineraries/shanghai-side-trips.md#compare-bookings-without-a-mainland-phone-number).
 - **From Chengdu** · [Choose a day at the Leshan Giant Buddha](docs/destinations/leshan.md), or compare it with [Dujiangyan’s irrigation works and old town](docs/destinations/chengdu.md#plan-two-to-four-days).
 - **From Chongqing** · [Walk past the cliff carvings at Dazu](docs/destinations/dazu.md), with staffed passport tickets, a short family visit, and an optional Beishan stop.
