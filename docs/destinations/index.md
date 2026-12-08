@@ -7,7 +7,7 @@ Use this index to find a published guide or identify a place to research. Each r
 | North | Beijing 北京 | [Beijing 北京](beijing.md) |
 | North | Tianjin 天津 | Tianjin 天津 |
 | North | Hebei 河北 | Chengde 承德, Qinhuangdao 秦皇岛 |
-| North | Shanxi 山西 | Taiyuan 太原, [Datong 大同](datong.md), Pingyao 平遥 |
+| North | Shanxi 山西 | Taiyuan 太原, [Datong 大同](datong.md), [Pingyao 平遥](pingyao.md) |
 | North | Inner Mongolia 内蒙古 | Hohhot 呼和浩特, Hulunbuir 呼伦贝尔 |
 | Northeast | Liaoning 辽宁 | [Shenyang 沈阳](shenyang.md), Dalian 大连 |
 | Northeast | Jilin 吉林 | Changchun 长春, Yanji 延吉 |

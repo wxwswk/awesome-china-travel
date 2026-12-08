@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added two nights in Pingyao between Xi’an and Beijing, with separate entry checks, a Taiyuan South train fallback, gate pickups, passport ticket guidance, family and adult plans, and a credited market-street photo.
+
 - Added a Xi’an Xianyang T5 after-midnight arrival plan with staffed help, overseas debit card options, taxi and airport bus locations, and the first metro to Bell Tower.
 
 - Expanded Chengdu Panda Base booking for foreign passports with a January example, separate child admission and bus fares, help when the seller’s student ID terms are unclear, and a bus-first West Gate route.

@@ -1,6 +1,6 @@
 # Awesome China Travel
 
-**An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 22 destination guides, then find the booking steps and local details to make the trip happen.
+**An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 23 destination guides, then find the booking steps and local details to make the trip happen.
 
 [🗺️ Choose a city](#destinations) · [🧭 Compare itineraries](#itineraries) · [🛂 Check entry before paying](docs/essentials/entry.md)
 
@@ -39,6 +39,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 
 - **[Beijing](docs/destinations/beijing.md)** · Imperial courtyards, hutong lanes, and a separate day at the Great Wall. Start with [the sights that need reservations](docs/destinations/beijing.md#book-the-sites-that-anchor-your-plans).
 - **[Datong](docs/destinations/datong.md)** · Carved Buddhist caves, timber halls, and knife-cut noodles. Spend two nights for the Yungang Grottoes and the Old City.
+- **[Pingyao](docs/destinations/pingyao.md)** · Courtyard inns, draft banks, and a Ming-era wall. Allow two nights between Xi’an and Beijing and check that your entry basis covers the stop.
 - **[Shenyang](docs/destinations/shenyang.md)** · Early Qing architecture and local history. Pair the Imperial Palace with Middle Street or add a night on the way from Harbin to Beijing.
 - **[Harbin](docs/destinations/harbin.md)** · Ice sculptures, snow art, and old Central Street. Check [the winter festival dates and tickets](docs/destinations/harbin.md#check-the-season-and-book-ice-and-snow-world) before fixing flights.
 
@@ -78,7 +79,8 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 <p>
   <a href="docs/destinations/beijing.md"><img src="assets/destinations/beijing.jpg" width="31%" alt="Hall of Prayer for Good Harvests at the Temple of Heaven"></a>
   <a href="docs/destinations/datong.md"><img src="assets/destinations/datong.jpg" width="31%" alt="Seated stone Buddha carved into the cliff at Yungang Cave 20 near Datong"></a>
-  <br><sub>Beijing · Datong</sub>
+  <a href="docs/destinations/pingyao.md"><img src="assets/destinations/pingyao.jpg" width="31%" alt="A narrow market street framed by grey tiled roofs in Pingyao"></a>
+  <br><sub>Beijing · Datong · Pingyao</sub>
 </p>
 
 <p>
@@ -175,6 +177,7 @@ Count from the day you land in mainland China through the day you depart. [Plan 
 - **From Chengdu** · [Choose a day at the Leshan Giant Buddha](docs/destinations/leshan.md), or compare it with [Dujiangyan’s irrigation works and old town](docs/destinations/chengdu.md#plan-two-to-four-days).
 - **From Chongqing** · [Walk past the cliff carvings at Dazu](docs/destinations/dazu.md), with staffed passport tickets, a short family visit, and an optional Beishan stop.
 - **Between Dali and Lijiang** · [Spend one night in Shaxi](docs/destinations/shaxi.md#decide-whether-to-stop) for the Tea Horse Road market and a river walk, or continue by direct train.
+- **Between Xi’an and Beijing** · [Stay two nights in Pingyao](docs/destinations/pingyao.md#check-your-mainland-entry-basis-first) for merchant courtyards and an evening inside the walls. Check both rail legs and your mainland entry basis before booking.
 - **Between major cities** · Stop for [Shenyang’s Imperial Palace](docs/destinations/shenyang.md#plan-your-time-in-shenyang) between Harbin and Beijing, [Luoyang’s grottoes](docs/destinations/luoyang.md#book-the-two-rail-legs) between Xi’an and Beijing, or [Wuhan’s museums](docs/destinations/wuhan.md#book-the-two-rail-legs) between Beijing and Guangzhou.
 - **Between Wuhan and Guangzhou** · [Spend two nights in Changsha](docs/destinations/changsha.md#book-both-rail-legs) for Mawangdui’s Han-dynasty collections and a Xiang River walk.
 - **Across a border** · Check the passport and transfer steps for [Hong Kong or Macao from the Pearl River Delta](docs/itineraries/guangzhou-shenzhen.md#choose-the-final-leg) or [Laos by train from Kunming](docs/destinations/kunming.md#continue-to-laos-by-train).

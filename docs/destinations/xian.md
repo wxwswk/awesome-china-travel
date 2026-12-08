@@ -85,4 +85,6 @@ Continue to [Chengdu](chengdu.md) for Sichuan cuisine and pandas or to [Beijing]
 
 If you have two sightseeing days between Xi’an and Beijing, [stop in Luoyang for Longmen’s cliff carvings, canal history, or tomb murals](luoyang.md). Book both rail legs and check the child and passport rules before choosing your museum day.
 
+If you have two nights and want to sleep inside a walled town, [compare both rail legs and the entry rules for Pingyao](pingyao.md#check-your-mainland-entry-basis-first). Keep one full day for the merchant courtyards and book the pickup to your hotel’s gate.
+
 [Fourteen-day route through Xi’an](../itineraries/two-weeks.md) · [Private trip worksheet](../planning/trip-worksheet.md) · [Compare bases](../planning/start-here.md#2-choose-one-base-first)
