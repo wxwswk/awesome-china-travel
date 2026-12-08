@@ -61,6 +61,6 @@ Use the [worksheet](trip-worksheet.md) for your own bookings, or see the [worked
 
 ## 4. Save what you need for arrival
 
-Write down the first hotel’s name, Chinese address, phone number, and check-in arrangements. Save your passport-related documents, booking confirmations, and first transfer instructions somewhere you can open offline. [Choose mobile data for the apps you need](../essentials/money-connectivity.md#access-x-and-youtube-in-mainland-china) and [confirm bank verification and how to contact home](../essentials/money-connectivity.md#set-up-data-calls-and-bank-texts-before-departure). Prepare two ways to pay. Load the [first 24 hours](../essentials/first-24-hours.md) and the [bilingual travel card](../essentials/travel-card.md) before departure.
+Write down the first hotel’s name, Chinese address, phone number, and check-in arrangements. Save your passport-related documents, booking confirmations, and first transfer instructions somewhere you can open offline. [Choose mobile data for the apps you need](../essentials/money-connectivity.md#use-your-usual-apps-in-mainland-china) and [confirm bank verification and how to contact home](../essentials/money-connectivity.md#set-up-data-calls-and-bank-texts-before-departure). Prepare two ways to pay. Load the [first 24 hours](../essentials/first-24-hours.md) and the [bilingual travel card](../essentials/travel-card.md) before departure.
 
 [Official resources by task](../resources.md) · [Browse destinations](../destinations/index.md) · [Back to the collection](../../README.md)
