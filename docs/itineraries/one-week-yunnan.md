@@ -32,6 +32,8 @@ On a **9 December 2026** sample, faster direct services from Kunming took roughl
 
 If the round-trip trains do not fit, keep **one sightseeing base in Kunming**. With all six nights at a central hotel, Days 2–6 give you five full sightseeing days. Confirm an early car from that hotel or leave time to move near the airport on Day 6. [Kunming arrival and sightseeing options](../destinations/kunming.md)
 
+If you have five nights and want old-town walks, check flights that reach and leave **Lijiang Sanyi Airport (LJG)** on your two travel days. That gives you four full days at one Lijiang hotel if the flights and airport rides fit. [Compare a Lijiang base with Yangshuo](../planning/start-here.md#compare-yangshuo-and-yunnan)
+
 ## Three full days with children or adults only
 
 | Full day | With a school-age child | Adults only |

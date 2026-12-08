@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Corrected Guilin and Yangshuo’s day count to include arrival and departure, added a one-hotel route with late-arrival and early-flight backups, and compared it with staying in Lijiang or Kunming for a week including flights.
+
 - Added a two-night Datong guide from Beijing with exact rail stations, Yungang’s passport kiosks and winter fares, separate family and adult routes, an Old City museum fallback, Hanging Temple climbing tickets, and a credited Cave 20 photo.
 
 - Added a Chongqing Jiangbei T3A after-midnight plan with international arrivals help, an overseas-card ATM, a conditional airport bus, a public waiting area, and the first metro to Jiefangbei.

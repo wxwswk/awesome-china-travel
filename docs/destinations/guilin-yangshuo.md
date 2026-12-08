@@ -6,7 +6,7 @@ Guilin is the easiest first stop after a late flight, with riverside walks in th
 
 *Boats threading between the karst hills along the Li River.* [Photo credit](../../assets/destinations/README.md)
 
-Airport, railway, and attraction sources checked on **7 December 2026**. [Four or five days in Guilin and Yangshuo](../itineraries/guilin-yangshuo.md)
+Airport, railway, and attraction sources checked on **7 December 2026**. [Five- to seven-day route with a one-hotel option](../itineraries/guilin-yangshuo.md)
 
 ## Arrive and choose a base
 
@@ -16,7 +16,7 @@ Airport, railway, and attraction sources checked on **7 December 2026**. [Four o
 | **High-speed rail from Guangzhou or Shenzhen** | Start with **Guangzhou South 广州南** or **Shenzhen North 深圳北** in 12306. For a Guilin hotel, compare **Guilin 桂林站**, **Guilin North 桂林北站**, and **Guilin West 桂林西站**. For a Yangshuo-area hotel, also check **Yangshuo 阳朔站**. Confirm the exact station on your ticket and compare train time plus the road transfer to your hotel, especially if you arrive at the North or West station. [English 12306 timetable](https://www.12306.cn/en/left-ticket.html) · [Official list of stations and transfers, in Chinese](https://www.liriver.com.cn/page/article/lyfw.jtcx) |
 | **Yangshuo Railway Station 阳朔站** | The station is in **Xingping 兴坪**, and West Street in Yangshuo town requires a separate road transfer. Ask at the shuttle boarding area by the station exit for the Yangshuo town service **阳朔县城** or the Xingping service **兴坪**, as appropriate. Confirm the last departure and the drop-off. If the shuttle has finished, use the station taxi queue or a driver confirmed by your hotel. [Xingping shuttle and local buses](https://www.lijiangriver.com.cn/page/article/lyfw.jtcx) · [Station exit and transport options](https://www.chinanews.com/sh/2026/08-10/10675371.shtml) |
 
-**Landing late at KWL?** Spend the first night in central Guilin at a hotel with a staffed desk and confirmed late check-in. Follow the airport’s taxi signs **出租车上客点** or arrange a hotel pickup before you fly. Save the driver’s meeting point and phone number and the hotel’s full Chinese name, address and map pin offline. Show the address to the taxi driver and confirm you can pay in RMB cash before leaving if your payment app is unavailable. [Airport taxi pickup](https://gl.airport.gx.cn/html/jiaotongxinxi/tingchechang/chuzuche/) · [Offline arrival checklist](../essentials/first-24-hours.md)
+**Landing late at KWL?** If you have no confirmed ride and late check-in in Yangshuo, spend the first night in central Guilin at a staffed hotel that confirms it can receive you. Follow the airport’s taxi signs **出租车上客点** or arrange a hotel pickup before you fly. Save the driver’s meeting point and phone number and the hotel’s full Chinese name, address and map pin offline. Show the address to the taxi driver and confirm you can pay in RMB cash before leaving if your payment app is unavailable. [Airport taxi pickup](https://gl.airport.gx.cn/html/jiaotongxinxi/tingchechang/chuzuche/) · [Offline arrival checklist](../essentials/first-24-hours.md)
 
 - **Central Guilin 桂林市区.** Stay near the Two Rivers and Four Lakes 两江四湖, Elephant Trunk Hill 象鼻山, or East–West Alley 东西巷 for an easy first walk. Pick somewhere a taxi can reach and ask where the driver will drop you if the hotel is on a pedestrian lane.
 - **Yangshuo town 阳朔县城.** Stay a short walk from West Street 西街 for restaurants and simple evening plans. A nearby side street can be quieter. Ask which entrance a car can reach with luggage.

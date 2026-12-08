@@ -145,7 +145,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 
 ### Pick a route by trip length
 
-Count from the day you land in mainland China through the day you depart. [Compare single-city plans if you have one calendar week including flights](docs/planning/start-here.md#if-you-have-one-calendar-week) · [Compare Harbin and Guangzhou for four full winter days](docs/planning/start-here.md#choose-a-winter-base-for-four-full-days)
+Count from the day you land in mainland China through the day you depart. [Plan one calendar week including flights](docs/planning/start-here.md#if-you-have-one-calendar-week) · [Compare Yangshuo and Yunnan for river walks and old towns](docs/planning/start-here.md#compare-yangshuo-and-yunnan) · [Compare Harbin and Guangzhou for four full winter days](docs/planning/start-here.md#choose-a-winter-base-for-four-full-days)
 
 🏮 **Traveling during the 5–13 February 2027 holiday?** [Compare one-hotel plans for Spring Festival in Guangzhou and Shanghai](docs/itineraries/spring-festival-2027.md).
 
@@ -153,7 +153,7 @@ Count from the day you land in mainland China through the day you depart. [Compa
 | --- | --- | --- |
 | **4** | [Shanghai](docs/itineraries/four-days-shanghai.md) | One hotel for the Bund, old city, and a museum or neighborhood. |
 | **4** | [Guangzhou](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay) | Cantonese meals, historic Liwan, and the Pearl River from one base. |
-| **4–5** | [Guilin and Yangshuo](docs/itineraries/guilin-yangshuo.md) | A river or countryside day with separate family and adults-only options. |
+| **5–7 in the area** | [Guilin and Yangshuo](docs/itineraries/guilin-yangshuo.md) | Stay in Yangshuo for three full days with four nights, or split two hotels and add Guilin’s city walks and the one-way cruise. |
 | **6** | [Guangzhou and Shenzhen](docs/itineraries/guangzhou-shenzhen.md) | Two bases and one train, with an option to cross to Hong Kong or Macao. |
 | **7** | [Beijing and Shanghai](docs/itineraries/first-week.md) | The Palace Museum and Great Wall, then a train to the Shanghai waterfront. |
 | **7** | [Yunnan round trip from Kunming](docs/itineraries/one-week-yunnan.md) | Choose Dali’s lake paths or Lijiang’s old towns, with six hotel nights and a plan for an early return flight. |
