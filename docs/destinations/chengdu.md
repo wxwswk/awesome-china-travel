@@ -30,7 +30,7 @@ Visitor information checked 7 December 2026.
 | --- | --- |
 | **Two adults aged 19–59** | Two named adult tickets. The base lists **CNY 55** each. |
 | **A 5-year-old, 1.18 m tall** | Free entry without a reservation. Bring the child’s original passport and enter together. The base’s fare table covers children aged **6 or younger** or **under 1.3 m**. |
-| **An enrolled 10-year-old, 1.43 m tall** | Reserve a named ticket for the adults’ session. The base lists a **CNY 27 student ticket**. The authorized seller says foreign children aged 7–18 can use the passport they booked with as ID. If the student product rejects the passport, confirm the correct fare and booking channel with the seller or base. |
+| **An enrolled 10-year-old, 1.43 m tall** | Reserve a named ticket for the adults’ session. The base lists a **CNY 27 student ticket**. The authorized seller’s family guide says foreign children aged 7–18 can use the passport they booked with as ID. If the selected ticket asks for a student card or rejects the passport, confirm which documents it accepts with the seller or base before paying. |
 
 [Base fare table](https://www.panda.org.cn/en/service/ticket/) · [Base notice on accompanied children, in Chinese](https://m.panda.org.cn/cn/news/notice/2026-09-16/8890.html) · [Authorized seller’s child ticket guide](https://www.trip.com/guide/attraction/chengdu-panda-base-with-kids.html)
 
