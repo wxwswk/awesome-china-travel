@@ -28,7 +28,9 @@ The [culture guide](docs/essentials/cultural-differences.md) covers queues and p
 
 ### Pick a route by trip length
 
-| Days | Route and what it suits |
+The table counts from the day you land in mainland China through the day you depart. If your week off includes an overnight flight to China, [count your full days and compare one-city options](docs/planning/start-here.md#if-you-have-one-calendar-week).
+
+| Days in China | Route and what it suits |
 | --- | --- |
 | **4** | [Shanghai](docs/itineraries/four-days-shanghai.md) · One hotel for the Bund, old city, and a museum or neighborhood. |
 | **4** | [Guangzhou](docs/destinations/guangzhou.md#turn-this-into-a-four-day-stay) · One hotel for Cantonese food, historic Liwan, and the Pearl River. |

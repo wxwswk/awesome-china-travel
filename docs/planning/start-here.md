@@ -6,7 +6,7 @@ Picture your first hotel check-in, metro ride, and meal before you choose your p
 
 ## 1. Check your passport before you pick flights
 
-Find out whether your passport type may qualify for a visa waiver, whether you will likely need to apply for a visa, and how much time you should set aside. Check your reason for travel and any waiver dates. Keep a simple round trip and an open-jaw trip on your shortlist if both suit you. An open-jaw trip lands in one city and flies home from another.
+Find out whether your passport type may qualify for a visa waiver, whether you will likely need to apply for a visa, and how much time you should set aside. Check your reason for travel and any waiver dates. Keep a simple round trip and an open-jaw trip on your shortlist if both suit you. An open-jaw trip arrives in one city and departs from another.
 
 A visa-free transit plan needs an eligible passport and a qualifying onward route. Check the ports, permitted places, and every flight segment before relying on it. Once you choose specific flights, verify your entry basis again against the exact route and dates before paying for nonrefundable tickets. [Mainland entry decision guide](../essentials/entry.md)
 
@@ -18,6 +18,7 @@ Count sightseeing days after subtracting the time you need to arrive, depart, an
 | --- | --- | --- |
 | Palaces, hutong lanes, and a Great Wall outing | [Beijing 北京](../destinations/beijing.md) | Give the Great Wall a separate day and check Palace Museum bookings before you set the itinerary. |
 | An urban waterfront and neighborhood walks | [Shanghai 上海](../destinations/shanghai.md) | Use one hotel and build around the neighborhood you want to explore. The city has two airports, so write the airport code next to both flights. |
+| Cantonese food, arcaded streets, and contemporary architecture | [Guangzhou 广州](../destinations/guangzhou.md) | Use one hotel for Liwan and the Pearl River. Check Chen Clan Academy reservations and keep a seated dim sum meal on the Liwan day. |
 | Archaeology and a compact old city | [Xi’an 西安](../destinations/xian.md) | Keep a separate day for the Terracotta Warriors and allow for the trip out of the center. |
 | Pandas, teahouses, and Sichuan food | [Chengdu 成都](../destinations/chengdu.md) | Keep the panda reservation and airport transfer separate from the slower neighborhood day. With 8–10 days, [compare Chongqing and Xi’an as second bases](../destinations/chengdu.md#choose-a-second-base-after-chengdu). |
 | Limestone hills, river views, and village walks | [Guilin and Yangshuo 桂林和阳朔](../destinations/guilin-yangshuo.md) | Use central Guilin for a late first night and compare West Street and the Yulong River for lodging. [Four- or five-day countryside route](../itineraries/guilin-yangshuo.md) |
@@ -29,6 +30,18 @@ Count sightseeing days after subtracting the time you need to arrive, depart, an
 If your dates include a Monday or you need a walk-up indoor option, [compare Luoyang and Wuhan before booking](#compare-luoyang-and-wuhan-on-a-monday-and-tuesday).
 
 Compare a [four-day Shanghai round trip](../itineraries/four-days-shanghai.md), a [seven-day Beijing–Shanghai route](../itineraries/first-week.md), and the [fourteen-day four-city route](../itineraries/two-weeks.md). Shorten a trip by removing a hotel change and its transfer, then recheck entry permission for the revised flights.
+
+### If you have one calendar week
+
+Write down the local dates on each flight, including the date you get home. For example, if you leave home **Saturday**, land in mainland China on **Sunday**, and fly out of China on **Friday**, you have **four full sightseeing days, Monday through Thursday**. Keep Sunday and Friday for airport transfers. A hotel change with an intercity train leaves **three full sightseeing days** plus whatever time you have after checking in. If Friday is when you need to be back home, check whether you need to depart China earlier.
+
+| Choose one base for | How to use the full days |
+| --- | --- |
+| **Beijing for imperial architecture** | Give one day to the Palace Museum and one to the Great Wall. Use another for the Temple of Heaven and a roast-duck meal near Qianmen, with the fourth free for a garden or a booking swap. Check which days the palace opens before buying flights. [Beijing’s four-day plan](../destinations/beijing.md#plan-three-or-four-days) · [Adult temple and food day](../itineraries/beijing-with-kids-or-adults.md#adults-only) |
+| **Guangzhou for food and architectural detail** | Pair Chen Clan Academy with dim sum in Liwan. On a different day, see the opera house exterior and modern buildings around Huacheng Square. Leave the other days for a slow meal, one old neighborhood, or a rain backup. [Guangzhou’s food and design days](../destinations/guangzhou.md#plan-two-or-three-sightseeing-days) |
+| **Shanghai for waterfront architecture and neighborhood meals** | Give the historic Bund and the Pudong riverfront separate outings. Keep time for lunch and a short street walk in Xuhui or one museum, with a day you can move around. [Shanghai’s two- to four-day plan](../destinations/shanghai.md#plan-two-to-four-days) |
+
+For two cities, try laying out the [Beijing–Shanghai itinerary](../itineraries/first-week.md#day-by-day) from the date you actually land. It needs **seven days in China**, including the transfer. If your flights give you six, either drop one sightseeing day or choose one base. Before paying, verify the revised flights against your [passport and entry rules](../essentials/entry.md). For 240-hour transit, changing a flight can change the last region before mainland entry or the first one after mainland departure. [Compare route structures](../essentials/entry.md#3-240-hour-visa-free-transit)
 
 ### Choose a route for your travel group
 

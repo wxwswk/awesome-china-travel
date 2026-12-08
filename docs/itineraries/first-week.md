@@ -2,6 +2,8 @@
 
 Start in Beijing for the imperial capital and the Great Wall. Take a train to Shanghai for the Huangpu waterfront, historic streets and museums. This route spends three nights in each city and keeps arrival, transfer and departure days light. Day 1 means the day you land in mainland China, even if your flight left home the day before.
 
+If your week off includes an overnight flight and leaves fewer than seven days in China, [count your full sightseeing days and compare one-city options](../planning/start-here.md#if-you-have-one-calendar-week) before choosing your flights.
+
 **Route** Beijing 北京 → Shanghai 上海. Fly into Beijing and out of Shanghai when the fares and entry conditions suit your trip. See the return-to-Beijing version below if you already have a round-trip ticket.
 
 Check what your own passport and route allow before paying for flights. If you plan to use the 240-hour transit exemption, confirm your nationality, entry and exit ports, permitted areas and confirmed onward travel to a third country or region. Recheck the requirements if you change an international flight. [Mainland entry guide](../essentials/entry.md) · [National Immigration Administration transit rules](https://en.nia.gov.cn/n147418/n147463/c183412/content.html)
