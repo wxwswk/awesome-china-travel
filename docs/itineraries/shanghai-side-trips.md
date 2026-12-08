@@ -10,6 +10,8 @@ If you have one free day from Shanghai, choose one city. A night away is worth c
 
 For the [four-day Shanghai trip](four-days-shanghai.md), a day trip replaces one of the two sightseeing days. If you want to keep both days or have a fixed departure, allow an extra day before adding a side trip.
 
+If you want nights in both cities, [take a train from Suzhou to Hangzhou](../destinations/suzhou.md#continue-to-hangzhou-by-train). The station and hotel transfers can make a convenient one-train option quicker door to door than two separate trips from Shanghai.
+
 For dates around **1–5 May 2027**, [check the May Day rail and holiday venue plan](may-day-2027-shanghai.md#stay-in-shanghai-or-take-one-day-trip) before applying the ordinary-week example below.
 
 ## Choose Suzhou or Nanjing for one day

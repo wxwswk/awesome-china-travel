@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Suzhou-to-Hangzhou rail plan with exact stations, passport and child-seat booking, a sold-out fallback, offline West Lake transfers, and separate family and adults-only transfer days.
+
 - Added a Nanjing Lukou T2 night-arrival route to Xinjiekou with offline airport help, foreign-card ATMs, the official taxi queue, a conditional coach, public overnight seating, and a morning metro connection.
 
 - Added a Sanxingdui day trip from Chengdu with passport and email booking, child fare checks, an afternoon rail return, separate family and adult routes, and a credited bronze-mask photo.

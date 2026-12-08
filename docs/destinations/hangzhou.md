@@ -13,6 +13,7 @@ Transport and Lingyin booking sources checked on 7 December 2026.
 | Arrival | What to do |
 | --- | --- |
 | Train from Shanghai | Search Shanghai Hongqiao 上海虹桥站 → Hangzhou East 杭州东站 as a first option. Check your actual departure and arrival stations before paying. Hangzhou West 杭州西站 is a separate station. Compare the full journey to the lakeshore and confirm both directions on 12306 before you plan a day trip. |
+| Train from Suzhou | Start with Suzhou Railway Station 苏州站 → Hangzhou East 杭州东站 for a hotel near Hubin. Compare [one-train options and metro or taxi transfers to West Lake](suzhou.md#continue-to-hangzhou-by-train) before choosing a different station. |
 | Flight to Hangzhou | Hangzhou Xiaoshan International Airport (HGH, 杭州萧山国际机场) lists Metro Lines 1, 7, and 19. Line 1 runs to Longxiangqiao 龙翔桥 near West Lake. For a late international arrival, save your Chinese hotel address and the [T4 after-midnight plan](../essentials/first-24-hours.md#hangzhou-xiaoshan-t4-after-midnight) for cash, the official taxi queue and overnight waiting. |
 
 [China Railway 12306](https://www.12306.cn/en/) · [Shanghai–Hangzhou rail corridor](https://ehangzhou.gov.cn/2026-12/04/c_299890.htm) · [Hangzhou airport metro guide](https://www.hzairport.com/en/guide/metro.html) · [Offline arrival checklist](../essentials/first-24-hours.md)

@@ -48,7 +48,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 
 - **[Shanghai](docs/destinations/shanghai.md)** · The Bund, neighborhood meals, gardens, and museums from one base. Match your flight to the right airport and your museum ticket to the right branch.
 - **[Hangzhou](docs/destinations/hangzhou.md)** · West Lake, hills, and temple courtyards. Choose a lake day or [reserve Lingyin and Feilai Peak](docs/destinations/hangzhou.md#reserve-lingyin-and-feilai-peak-before-traveling-out).
-- **[Suzhou](docs/destinations/suzhou.md)** · Classical gardens, canals, and a museum designed by I. M. Pei. [Choose a garden and book the museum separately](docs/destinations/suzhou.md#book-the-garden-and-museum-separately).
+- **[Suzhou](docs/destinations/suzhou.md)** · Classical gardens, canals, and a museum designed by I. M. Pei. [Book a garden or museum](docs/destinations/suzhou.md#book-the-garden-and-museum-separately) or [continue by train to Hangzhou](docs/destinations/suzhou.md#continue-to-hangzhou-by-train).
 - **[Nanjing](docs/destinations/nanjing.md)** · Jiangsu archaeology, the Ming city wall, and old Qinhuai lanes. [Reserve Nanjing Museum with passports](docs/destinations/nanjing.md#reserve-nanjing-museum-with-passports) or choose a short wall and lake outing.
 
 ### Central and northwest
