@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a four-full-day winter comparison for one-hotel trips in Harbin and Guangzhou, with January climate averages, child-friendly warm stops, and park and museum booking checks.
+
 - Added Dazu as a day trip from Chongqing, with a credited Baodingshan photo, rail and coach options, passport and child ticket steps, and separate family and adults-only routes.
 
 - Added a Shenzhen Bao’an T3 arrival plan for travelers without data, a wallet, or RMB. It gives the 24-hour help desk, card-compatible ATM options, passport Wi-Fi, and late-night and morning routes to Futian.

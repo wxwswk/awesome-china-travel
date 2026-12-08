@@ -131,7 +131,7 @@ Pick a city for what you want to see, then open its guide for lodging areas, tra
 
 ### Pick a route by trip length
 
-Count from the day you land in mainland China through the day you depart. [Compare single-city plans if you have one calendar week including flights](docs/planning/start-here.md#if-you-have-one-calendar-week).
+Count from the day you land in mainland China through the day you depart. [Compare single-city plans if you have one calendar week including flights](docs/planning/start-here.md#if-you-have-one-calendar-week) · [Compare Harbin and Guangzhou for four full winter days](docs/planning/start-here.md#choose-a-winter-base-for-four-full-days)
 
 | Days in China | Route | What you get |
 | --- | --- | --- |
