@@ -2,7 +2,7 @@
 
 **An English-language guide to mainland China for travelers with foreign passports.** Walk the Great Wall, linger over dim sum in Guangzhou, or follow a river through Yangshuo’s karst hills. Explore 18 destination guides, then find the booking steps and local details to make the trip happen.
 
-[🗺️ Choose a city](#destinations) · [🧭 Compare itineraries](#itineraries) · [🛂 Check entry before paying](docs/essentials/entry.md)
+[🗺️ Choose a city](#destinations) · [🧭 Compare itineraries](#itineraries) · [🛂 Check entry before paying](docs/essentials/entry.md)
 
 <p align="center">
   <a href="docs/destinations/beijing.md"><img src="assets/destinations/beijing.jpg" width="31%" alt="Temple of Heaven’s blue roof above the marble terraces in Beijing"></a>
