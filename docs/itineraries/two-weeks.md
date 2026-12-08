@@ -48,7 +48,7 @@ Shanghai's municipal travel guide describes air and rail options between Shangha
 
 1. Confirm the entry basis and both international flights. Hold rooms for all four cities with workable change and cancellation terms.
 2. Put the three intercity legs on the calendar and note sale openings. Track the Chengdu–Shanghai fallback earlier if your departure date is fixed.
-3. Check the official reservation rules for the Palace Museum, Terracotta Warriors and panda base. Keep each priority visit off transfer days and save the exact entrance, date and time slot after you book.
+3. Check the reservation rules for the Palace Museum, Terracotta Warriors and [Chengdu Panda Base](../destinations/chengdu.md#reserve-from-abroad-with-passports). Keep each priority visit off transfer days and save the exact entrance, date and time slot after you book.
 4. For travel near Spring Festival, May Day or National Day, check the published dates for your year and compare availability on either side of the holiday. Keep a same-city alternative for days when your preferred trip or site is full. [State Council calendar for 2027](https://english.www.gov.cn/policies/latestreleases/202611/06/content_WS6aed74dcc6d00ca5f9a0e22e.html)
 5. Save your hotel names and addresses in Chinese, confirmations and travel details offline. Keep your first and last airport transfers in the plan along with your mobile data and payment backup. [Payments and connectivity](../essentials/money-connectivity.md)
 

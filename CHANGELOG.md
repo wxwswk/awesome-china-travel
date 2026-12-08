@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Expanded Chengdu Panda Base booking for foreign passports with a January example, separate child admission and bus fares, help when the seller’s student ID terms are unclear, and a bus-first West Gate route.
+
 - Added a Shanghai entry example for Australian and Indonesian passport holders traveling together. It compares a Sydney round trip with a Hong Kong departure, explains mainland connections and permitted side trips, and links the Sydney tourist visa checklist.
 
 - Corrected Guilin and Yangshuo’s day count to include arrival and departure, added a one-hotel route with late-arrival and early-flight backups, and compared it with staying in Lijiang or Kunming for a week including flights.
