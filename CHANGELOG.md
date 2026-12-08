@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Expanded the Shenzhen Bao’an night-arrival route with help for English-only hotel bookings, night coach payment checks, and staffed metro ticket purchases when a physical card cannot tap at the gate.
+
 - Added Guangzhou’s two-day museum plan with separate family and adult days, closure and booking dates, child tickets, foreign-passport help, and alternatives when slots sell out.
 
 - Added a Malaysian passport entry example comparing a continuous 34-day visit with separate Shenzhen and Guangzhou stays around a Hong Kong visit. The worksheet can now record each mainland entry and departure deadline.
