@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Wuhan Tianhe T3 night-arrival route to Jianghan Road with an airport help point, a foreign-card ATM, taxi and coach payment checks, and a morning metro ticket fallback.
+
 - Added a Shanghai Astronomy Museum visit with separate passport admission and dome film release times, a child ticket check, the metro trip to Lin-gang, and central museums when tickets sell out.
 
 - Added a five-night Xi’an transit example for a U.S. ordinary passport, covering eligible flight segments, the Shaanxi stay area, and a separate Mount Hua day with passport tickets, rail, and cableway checks.
