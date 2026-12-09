@@ -173,6 +173,7 @@ Count from the day you land in mainland China through the day you depart. [Plan 
 
 - **[Beijing in three sightseeing days](docs/itineraries/beijing-with-kids-or-adults.md)** · With children, choose a shorter Great Wall walk and the dinosaur museum. For adults, add Palace Museum galleries, a ridge walk, and a roast-duck meal.
 - **[Shanghai Disneyland in one day](docs/itineraries/shanghai-disneyland.md)** · Book with each traveler’s passport. Give children time in Zootopia and Treasure Cove, or build an adults-only day around TRON and the castle show.
+- **[Shanghai Astronomy Museum and its dome film](docs/destinations/shanghai.md#book-shanghai-astronomy-museum-in-lin-gang)** · Use two booking windows, plan the train to Lin-gang, and choose a city museum backup if tickets sell out.
 - **[Chengdu in two full days](docs/destinations/chengdu.md#plan-two-to-four-days)** · With children, leave time for panda watching, a puppet display, and breaks. For adults, spend longer on conservation exhibits, teahouses, or Three Kingdoms history.
 - **[Leshan in one day](docs/destinations/leshan.md#plan-a-family-day-or-an-adults-only-day)** · Pick the boat and a lunch break with children, or give Lingyun Temple and the cliff walk more time.
 - **[Follow a family booking calendar](docs/itineraries/first-week.md#booking-calendar-for-a-family)** · See when train seats and attraction tickets open, what each child needs, and what to do if slots are gone.

@@ -15,6 +15,8 @@ For dates around **1–5 May 2027**, use the [May Day Shanghai plan](may-day-202
 
 If Disneyland is a priority, keep **Days 2 and 3** flexible until you have confirmed tickets. Give the park one full day and keep the other for the Bund and old city or your preferred museum outing. [Disneyland passport booking and day plans](shanghai-disneyland.md)
 
+If space is the priority, use **Day 3** for [Shanghai Astronomy Museum in Lin-gang](../destinations/shanghai.md#book-shanghai-astronomy-museum-in-lin-gang). Confirm admission for everyone and any separate dome film tickets before committing the full day. Keep the central museum or neighborhood plan if admission is sold out.
+
 Choose accommodation near People’s Square 人民广场 for the central part of this route, or check the [Shanghai guide](../destinations/shanghai.md) for other bases, bookings, and airport transfers.
 
 ## Example plan to copy

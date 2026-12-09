@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a Shanghai Astronomy Museum visit with separate passport admission and dome film release times, a child ticket check, the metro trip to Lin-gang, and central museums when tickets sell out.
+
 - Added a five-night Xi’an transit example for a U.S. ordinary passport, covering eligible flight segments, the Shaanxi stay area, and a separate Mount Hua day with passport tickets, rail, and cableway checks.
 
 - Added a five-night Shanghai or Guangzhou comparison for travelers who need shorter walks and seated breaks, with separate family and adult plans, museum entrances, and a Wednesday rain alternative.
