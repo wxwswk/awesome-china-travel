@@ -208,6 +208,8 @@ Use the [official resource directory](docs/resources.md) to look up [border rule
 - **If maps or translation go offline.** [Save your hotel address, entrances, and translation pack](docs/essentials/money-connectivity.md#make-a-map-and-translation-backup).
 - **If you're staying with a host.** [Check when and how to register accommodation](docs/essentials/entry.md#7-register-your-accommodation).
 
+- **Guangzhou city guides in English.** [Guangdong Local Travel](https://travel.guangdonglocal.com/guangzhou/travel-guide/) collects free visitor guides from a Guangzhou team: Cantonese food, wholesale markets, the Qingping herbal medicine market, payments and day trips.
+
 ## Contribute
 
 Suggest a local tip, correct a booking step, or share a route other travelers can use. [Contribution guide](CONTRIBUTING.md) · [Travel case template](docs/project/travel-case-template.md) · [Roadmap](ROADMAP.md) · [Updates](CHANGELOG.md)
